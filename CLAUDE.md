@@ -20,7 +20,7 @@
 ## ไฟล์หลัก
 - `index.html` หน้า dashboard HTML5 ไฟล์เดียว
 - `data.json` สำเนาข้อมูล: `year71`, `research`, `council`, `issues`, `metrics`, `distributors_data` (companies, equipment_matrix, items_55, summary)
-- `infographic/` สไลด์จาก Canva (PNG และ PPTX) อัปเดตล่าสุด 6 พ.ย. 69 ตัวเลขบนสไลด์ไม่คำนวณอัตโนมัติ ถ้าข้อมูลเปลี่ยนต้องแก้ใน Canva แล้ว export ทับไฟล์เดิม
+- `infographic/` สไลด์จาก Canva (PNG และ PPTX) อัปเดตล่าสุด 9 พ.ย. 69 ตัวเลขบนสไลด์ไม่คำนวณอัตโนมัติ ถ้าข้อมูลเปลี่ยนต้องแก้ใน Canva แล้ว export ทับไฟล์เดิม
 - `curriculum_explorer.html`, `booklet.html` และไฟล์ `curriculum_*` หน้าหลักสูตร
 - ไฟล์ docx/xlsx/pdf รายชื่อ vendor เป็นเอกสารประกอบ ไม่ได้อัปเดตตามข้อมูล SA อัตโนมัติ
 
