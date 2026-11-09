@@ -1,5 +1,5 @@
 {
-  "generated_at": "ปรับปรุงล่าสุด 6 พ.ย. 2569 (รวมไฟล์ SA 5 พ.ย.) ตัวเลขในหน้านี้คำนวณจากชีตรายละเอียด ปรับสถานะในชีตแล้วยอดจะเปลี่ยนตาม",
+  "generated_at": "ปรับปรุงล่าสุด 9 พ.ย. 2569 (รวมไฟล์ส่ง vendor) ตัวเลขในหน้านี้คำนวณจากชีตรายละเอียด ปรับสถานะในชีตแล้วยอดจะเปลี่ยนตาม",
   "title": "เปรียบเทียบครุภัณฑ์คณะเภสัชศาสตร์: ปี 71, รายการตามความเชี่ยวชาญ และประกาศสภาเภสัชกรรม 7/2558",
   "metrics": {
     "research_total": {
@@ -28,7 +28,7 @@
       "na": 7,
       "fy70": 2,
       "unknown": 1,
-      "add": 5
+      "add": 3
     },
     "in_y70": 15,
     "in_y71": 34,
@@ -214,9 +214,9 @@
       }
     },
     "council_y70": 61,
-    "y71_rows": 103,
-    "y71_matched": 52,
-    "y71_noted": 31,
+    "y71_rows": 101,
+    "y71_matched": 50,
+    "y71_noted": 29,
     "y71_groups": [
       [
         "ตรงกับความต้องการวิจัย",
@@ -252,9 +252,9 @@
       ]
     ],
     "issues_by_priority": {
-      "สูง": 8,
-      "กลาง": 16,
-      "ต่ำ": 3
+      "สูง": 9,
+      "กลาง": 18,
+      "ต่ำ": 2
     },
     "ns_specs_count": 26,
     "ns_specs_min": 108804167.0,
@@ -263,8 +263,9 @@
     "enriched_sa": 23,
     "courses_tagged": 8,
     "lab_gap": 2,
-    "sa_checked": 43,
-    "sa_vendor_pending": 15
+    "sa_checked": 41,
+    "sa_vendor_pending": 12,
+    "vendor_list_missing": 3
   },
   "notes": [
     "รายการปี 71: ชีต \"71update03112026\" ไฟล์ 25690811_รายละเอียดครุภัณฑ์คณะเภสัชศาสตร์.xlsx (ฉบับ update 3 พ.ย. 69 ในต้นฉบับ/ ฉบับก่อนหน้าอยู่ใน ต้นฉบับ/ฉบับก่อน/) แถวและชื่อเหมือนชีต \"ขอใบเสนอราคา71\" ทุกแถว ต่างกันที่คอลัมน์ป้ายรายวิชา/Hold/NA",
@@ -278,7 +279,8 @@
     "จำนวนที่ขอคิดจาก Grouping: แถวซ้ำในกลุ่มเดียวกันนับครั้งเดียว แถวต่างกลุ่มหรือต่างห้องรวมกัน",
     "ราคารายการวิจัยใช้ค่าต่ำสุดและสูงสุดที่ผู้ขอระบุ บางแถวเป็นราคาขั้นต่ำ (≥) หรือโดยประมาณ (~) ไม่ทราบว่ารวม VAT หรือไม่ และยอดรวมยังไม่รวมรายการที่ไม่มีราคา",
     "ยอดรายการที่ไม่มีในแผนอาจสูงกว่าจริง เพราะ high-content imaging, high-content screening และ high-throughput screening อาจซ้ำกัน",
-    "ยี่ห้อ รุ่น จำนวน และ vendor ของรายการสาย molecular มาจากไฟล์ ครุภัณฑ์71_moleculuar related equipment_SA_05112026.xlsx (SA ตรวจ 5 พ.ย. 69) รายการที่ไฟล์ระบุ NA คงค่าเดิมไว้ รายการ Add 1-5 เป็นข้อเสนอเพิ่ม ยังไม่อยู่ในไฟล์หลัก"
+    "ยี่ห้อ รุ่น จำนวน และ vendor ของรายการสาย molecular มาจากไฟล์ ครุภัณฑ์71_moleculuar related equipment_SA_05112026.xlsx (SA ตรวจ 5 พ.ย. 69) รายการที่ไฟล์ระบุ NA คงค่าเดิมไว้ รายการ Add 1-5 เป็นข้อเสนอเพิ่ม ยังไม่อยู่ในไฟล์หลัก",
+    "รายการสาย molecular ปรับตามไฟล์ ครุภัณฑ์71_moleculuar related equipment-update.xlsx (รายการส่ง vendor แก้ไขล่าสุด 9 พ.ย. 69) ไฟล์นี้ไม่ระบุยี่ห้อและรุ่น ยกเว้น InBody แดชบอร์ดจึงคงยี่ห้อและรุ่นจากไฟล์ SA 5 พ.ย."
   ],
   "canva_url": "https://www.canva.com/design/DAHZ1UIFJBs/view",
   "canva_edit_url": "https://www.canva.com/d/TS0AGFphe0VqtDn",
@@ -933,15 +935,15 @@
         "PL"
       ],
       "need_qty": 3,
-      "plan_qty": 7,
-      "qty_compare": "พอ",
+      "plan_qty": 2,
+      "qty_compare": "ต้องยืนยันจำนวน",
       "min_price": null,
       "max_price": null,
-      "y71_desc": "Add 4 · เครื่องดูดจ่ายสารละลายอัตโนมัติ ×7 · เพิ่มใหม่ (SA 5 พ.ย.)",
+      "y71_desc": "ลำดับ 36 · folder 113 · ไมโครปิเปตแบบปรับปริมาตรได้ พร้อม pipette gun 2 ตัว · รวมจาก Add 4 (ไฟล์ส่ง vendor 9 พ.ย.)",
       "y70_desc": null,
       "council_clause": null,
       "plan_5y_price": null,
-      "note": "รายการเพิ่มใหม่ Add 4 ในไฟล์ SA 5 พ.ย. 69 (เดิมสถานะ \"ไม่มีในแผน\") อุปกรณ์ขนาดเล็ก พิจารณาซื้อจากงบวัสดุแทนได้",
+      "note": "รวมในชุดไมโครปิเปตลำดับ 36 (pipette gun 2 ตัว) ตามไฟล์ส่ง vendor 9 พ.ย. 69 (เดิมสถานะ \"ไม่มีในแผน\") อุปกรณ์ขนาดเล็ก พิจารณาซื้อจากงบวัสดุแทนได้",
       "user_prices": null,
       "in_y70": false,
       "in_y71": true,
@@ -1357,11 +1359,11 @@
         "SA"
       ],
       "need_qty": 2,
-      "plan_qty": 2,
-      "qty_compare": "พอ",
+      "plan_qty": 1,
+      "qty_compare": "ขาด 1",
       "min_price": 72723.01960000001,
       "max_price": 72723.01960000001,
-      "y71_desc": "ลำดับ 47 · folder 132 · ชุดเครื่องปั๊มแรงดันสุญญากาศ ×2 · CHPD1107",
+      "y71_desc": "ลำดับ 47 · folder 132 · ชุดเครื่องปั๊มแรงดันสุญญากาศ ×1 · CHPD1107",
       "y70_desc": null,
       "council_clause": null,
       "plan_5y_price": "35,000",
@@ -1639,11 +1641,11 @@
         "PL"
       ],
       "need_qty": 2,
-      "plan_qty": 5,
+      "plan_qty": 4,
       "qty_compare": "พอ",
       "min_price": null,
       "max_price": null,
-      "y71_desc": "Add 5 · เครื่องวัดความเป็นกรด-ด่าง แบบตั้งโต๊ะ พร้อมอุปกรณ์ครบชุด ×2 · เพิ่มใหม่ (SA 5 พ.ย.)",
+      "y71_desc": "Add 5 · เครื่องวัดความเป็นกรด-ด่าง แบบตั้งโต๊ะ พร้อมอุปกรณ์ครบชุด ×1 · เพิ่มใหม่ (SA 5 พ.ย.)",
       "y70_desc": "pH/conductivity meter ×3",
       "council_clause": "43",
       "plan_5y_price": null,
@@ -1890,11 +1892,11 @@
         "SA"
       ],
       "need_qty": 2,
-      "plan_qty": 6,
+      "plan_qty": 4,
       "qty_compare": "พอ",
       "min_price": 465485.6800000001,
       "max_price": 465485.6800000001,
-      "y71_desc": "ลำดับ 42 · folder 122 · ตู้แช่เย็นและแช่แข็งสำหรับห้องปฏิบัติการ ×4 · CHPD1107",
+      "y71_desc": "ลำดับ 42 · folder 122 · ตู้แช่เย็นและแช่แข็งสำหรับห้องปฏิบัติการ ×2 · CHPD1107",
       "y70_desc": "ตู้ทำความเย็น 4-8°C ×2",
       "council_clause": "47",
       "plan_5y_price": "577,800",
@@ -2016,11 +2018,11 @@
         "SA"
       ],
       "need_qty": 2,
-      "plan_qty": 13,
+      "plan_qty": 6,
       "qty_compare": "พอ",
       "min_price": 390829.6656000001,
       "max_price": 390829.6656000001,
-      "y71_desc": "ลำดับ 39 · folder 118 · ถังบรรจุไนโตรเจนเหลว ×12 · CHPD1107\nลำดับ 40 · folder 119 · ถังบรรจุไนโตรเจนเหลว ×1 · CHPD1107",
+      "y71_desc": "ลำดับ 39 · folder 118 · ถังบรรจุไนโตรเจนเหลว ×4 · CHPD1107\nลำดับ 40 · folder 119 · ถังบรรจุไนโตรเจนเหลว ×2 · CHPD1107",
       "y70_desc": null,
       "council_clause": null,
       "plan_5y_price": "642,000–700,000 (≥120 L)",
@@ -2055,11 +2057,11 @@
         "PL"
       ],
       "need_qty": 1,
-      "plan_qty": 2,
+      "plan_qty": 1,
       "qty_compare": "พอ",
       "min_price": 327000.0,
       "max_price": 327000.0,
-      "y71_desc": "ลำดับ 61 · folder 150 · เครื่องวัดปริมาณสารพันธุกรรมชนิดละเอียด ×2 · CHPD1107",
+      "y71_desc": "ลำดับ 61 · folder 150 · เครื่องวัดปริมาณสารพันธุกรรมชนิดละเอียด ×1 · CHPD1107",
       "y70_desc": null,
       "council_clause": null,
       "plan_5y_price": "600,000",
@@ -2215,7 +2217,7 @@
       "qty_compare": "พอ",
       "min_price": 51205.451,
       "max_price": 51205.451,
-      "y71_desc": "ลำดับ 65 · folder 155 · ชุดวิเคราะห์สารพันธุกรรม (all-in-one) ×6 · CHPD1107\nAdd 1 · เครื่องจ่ายกระแสไฟฟ้าสำหรับงานอิเล็กโทรโฟรีซิส ×12 · เพิ่มใหม่ (SA 5 พ.ย.)",
+      "y71_desc": "ลำดับ 65 · folder 155 · ชุดวิเคราะห์สารพันธุกรรม (all-in-one) ×6 · CHPD1107",
       "y70_desc": null,
       "council_clause": null,
       "plan_5y_price": "65,000",
@@ -5079,7 +5081,7 @@
       "seq": 35,
       "folder": 112,
       "name_th": "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต",
-      "name_en": "Biological safety cabinet (BSC class II)",
+      "name_en": "Biological safety cabinet (BSC class II) 4 ฟุต",
       "year": "2571",
       "work": "cell culture",
       "qty": 5,
@@ -5112,7 +5114,7 @@
         "coordinator": "JM",
         "spec_check": "Y",
         "vendor_contacted": "N",
-        "condition": "ฝาก JM เช็คบริษัทนะคะ",
+        "condition": null,
         "link": null,
         "link_text": "ESCO : Labculture® G4 Class II Type B2 Biological Safety Cabinet, 6ft/1.8m",
         "price": null,
@@ -5124,20 +5126,23 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "2",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 36,
       "folder": 113,
       "name_th": "ไมโครปิเปตแบบปรับปริมาตรได้",
-      "name_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand",
+      "name_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand +tip+ pipette gun 2 ตัว",
       "year": "2571",
       "work": "gen",
       "qty": 15,
       "unit": "ชุด",
       "has_research_need": true,
-      "matched_research": "R49 Micropipette set",
+      "matched_research": "R49 Micropipette set\nR17 Pipette gun",
       "requesters": "PL, SA",
       "group": "ตรงกับความต้องการวิจัย",
       "council_link": null,
@@ -5174,7 +5179,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "3",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5230,8 +5238,8 @@
       "name_en": "Liquid nitrogen storage tank (≥120 L) - สำหรับเก็บตัวอย่างแช่แข็ง ขนาดไม่น้อยกว่า 120 ลิตร + ที่วางถังแก๊ส พร้อมล้อเลื่อน",
       "year": "2571",
       "work": "cell culture",
-      "qty": 12,
-      "unit": "ถัง",
+      "qty": 4,
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R46 ถังไนโตรเจนเหลวเก็บเซลล์",
       "requesters": "PL, SA",
@@ -5270,8 +5278,12 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "4",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 12
     },
     {
       "seq": 40,
@@ -5280,8 +5292,8 @@
       "name_en": "Liquid nitrogen tank (10 L) -ขนาด 10 ลิตร + ที่วางถังแก๊ส พร้อมล้อเลื่อน",
       "year": "2571",
       "work": "DNA extraction, amplification, purification, documentation",
-      "qty": 1,
-      "unit": "ถัง",
+      "qty": 2,
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R46 ถังไนโตรเจนเหลวเก็บเซลล์",
       "requesters": "PL, SA",
@@ -5320,18 +5332,22 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "5",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 1
     },
     {
       "seq": 41,
       "folder": 121,
       "name_th": "ตู้แช่แข็งอุณหภูมิต่ำมาก (-80°C) ชนิดตั้งตรง",
-      "name_en": "Upright ultra-low freezer (-80°C) + true online UPS",
+      "name_en": "Upright ultra-low freezer (-80°C) + true online UPS+ racks +CO2 tank",
       "year": "2571",
       "work": "gen",
       "qty": 1,
-      "unit": "เครื่อง",
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R42 ตู้แช่แข็ง −80°C",
       "requesters": "PL, SA",
@@ -5370,7 +5386,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "6",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5380,8 +5399,8 @@
       "name_en": "Refrigerator 4°C, double door (≥50 cu.ft.) - ตู้เย็น 4 องศาเซลเซียส แบบ 2 ประตู ขนาดไม่น้อยกว่า 50 คิว",
       "year": "2571",
       "work": "gen",
-      "qty": 4,
-      "unit": "ตู้",
+      "qty": 2,
+      "unit": "เครื่อง",
       "has_research_need": true,
       "matched_research": "R43 ตู้เย็น 4°C",
       "requesters": "SA",
@@ -5416,8 +5435,12 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "7",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 4
     },
     {
       "seq": 43,
@@ -5427,7 +5450,7 @@
       "year": "2571",
       "work": "gen",
       "qty": 1,
-      "unit": "ชุด",
+      "unit": "เครื่อง",
       "has_research_need": true,
       "matched_research": "R50 อ่างน้ำควบคุมอุณหภูมิ",
       "requesters": "PL, SA",
@@ -5466,18 +5489,21 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "8",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 44,
       "folder": 124,
       "name_th": "เครื่องทำน้ำแข็งเกล็ด",
-      "name_en": "Flake ice machine",
+      "name_en": "Flake ice machine ขนาดมากกว่า 20 L",
       "year": "2571",
       "work": "gen",
       "qty": 1,
-      "unit": "ชุด",
+      "unit": "เครื่อง",
       "has_research_need": true,
       "matched_research": "R58 เครื่องทำน้ำแข็งเกล็ด",
       "requesters": "PL",
@@ -5514,14 +5540,17 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "9",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 45,
       "folder": 125,
       "name_th": "กล้องจุลทรรศน์หัวกลับ",
-      "name_en": "Inverted microscope",
+      "name_en": "Inverted microscope+ monitor",
       "year": "2571",
       "work": "cell culture",
       "qty": 1,
@@ -5564,14 +5593,17 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "10",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 46,
       "folder": 131,
-      "name_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ (ขนาดเล็ก)",
-      "name_en": "High-speed Refrigerated centrifuge - (ขอแถม spin-down 12 ตัว)",
+      "name_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ",
+      "name_en": "High-speed Refrigerated centrifuge แบบ compact (ขอแถม spin-down ขนาดเล็ก)",
       "year": "2571",
       "work": "gen",
       "qty": 2,
@@ -5603,7 +5635,7 @@
         "coordinator": "SA",
         "spec_check": "Y",
         "vendor_contacted": "N",
-        "condition": "เช็คอีกครั้งว่ามี rotor หลายแบบรวมในเซ็ต",
+        "condition": null,
         "link": null,
         "link_text": "Eppendorf Centrifuge 5430 R | Fast, Versatile, Compact",
         "price": null,
@@ -5614,7 +5646,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "11",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5624,7 +5659,7 @@
       "name_en": "Vacuum pump system (All in One / For cell culture aspiration)",
       "year": "2571",
       "work": "bacterial culture",
-      "qty": 2,
+      "qty": 1,
       "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R28 ระบบดูดสารทิ้งสุญญากาศ",
@@ -5659,8 +5694,12 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "12",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 2
     },
     {
       "seq": 48,
@@ -5709,7 +5748,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "13",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5720,7 +5762,7 @@
       "year": "2571",
       "work": "stand alone",
       "qty": 1,
-      "unit": "เครื่อง",
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R39 Flow cytometer",
       "requesters": "NS",
@@ -5754,7 +5796,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "14",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5804,7 +5849,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "15",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5815,7 +5863,7 @@
       "year": null,
       "work": null,
       "qty": 9,
-      "unit": "ถัง",
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R45 ตู้บ่ม CO₂\nR45 ตู้บ่ม CO₂",
       "requesters": "NS, PL, SA",
@@ -5848,7 +5896,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": true,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "16",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5898,7 +5949,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "17",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -5948,7 +6002,9 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": null,
+        "not_in_vendor_list": true
       }
     },
     {
@@ -5992,9 +6048,11 @@
         "link_text": "Solaris 6000 Incubated and Refrigerated Stackable Shaker Incubated and Refrigerated Stackable Shaker with clamp starter kit",
         "price": null,
         "candidates": [],
-        "vendor_pending": true,
+        "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": null,
+        "not_in_vendor_list": true
       }
     },
     {
@@ -6024,7 +6082,7 @@
       "seq": 56,
       "folder": 144,
       "name_th": "เครื่องเพิ่มปริมาณสารพันธุกรรมด้วยวิธีพีซีอาร์",
-      "name_en": "Basic PCR machine",
+      "name_en": "Basic PCR machine 3 หัวใน 1 เครื่อง + gradient temperature",
       "year": "2571",
       "work": "DNA extraction, amplification, purification, documentation",
       "qty": 6,
@@ -6067,7 +6125,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "18",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6117,14 +6178,17 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "19",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 58,
       "folder": 146,
       "name_th": "เครื่องอุ่นหลอดทดลอง",
-      "name_en": "Test tube heater + ชุดหัวเปลี่ยน (Heat Block for 2 mL tube)",
+      "name_en": "Test tube heater + ชุดเปลี่ยนหัว มีหลายช่องให้ความร้อน (Heat Block for 2 mL tube)",
       "year": "2571",
       "work": "protein",
       "qty": 2,
@@ -6167,7 +6231,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "20",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6212,7 +6279,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "21",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6242,11 +6312,11 @@
       "seq": 61,
       "folder": 150,
       "name_th": "เครื่องวัดปริมาณสารพันธุกรรมชนิดละเอียด",
-      "name_en": "DNA/RNA quantitation system - Nanodrop",
+      "name_en": "DNA/RNA quantitation system - Nanodrop +monitor",
       "year": "2571",
       "work": "DNA extraction, amplification, purification, documentation",
-      "qty": 2,
-      "unit": "เครื่อง",
+      "qty": 1,
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R47 NanoDrop / microvolume UV-Vis",
       "requesters": "NS, PL",
@@ -6283,18 +6353,22 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "22",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 2
     },
     {
       "seq": 62,
       "folder": 151,
       "name_th": "เครื่องถ่ายภาพเจลอิเล็คโตรโฟเล็คซิส",
-      "name_en": "GelDoc",
+      "name_en": "ChemiDoc + คอมพิวเตอร์",
       "year": "2571",
       "work": "DNA extraction, amplification, purification, documentation",
       "qty": 1,
-      "unit": "เครื่อง",
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R41 เครื่องถ่ายภาพเจล/เคมีลูมิเนสเซนซ์",
       "requesters": "NS, PL, SA",
@@ -6329,7 +6403,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "36",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6389,7 +6466,7 @@
       "seq": 65,
       "folder": 155,
       "name_th": "ชุดวิเคราะห์สารพันธุกรรมด้วยเทคนิคการแยกโมเลกุลที่มีประจุไฟฟ้า",
-      "name_en": "DNA electrophoresis system",
+      "name_en": "DNA electrophoresis system + power supplies",
       "year": "2571",
       "work": "DNA extraction, amplification, purification, documentation",
       "qty": 6,
@@ -6428,14 +6505,17 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "23",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 66,
       "folder": 156,
       "name_th": "ชุดเครื่องแยกและวิเคราะห์โปรตีนแบบแนวตั้ง",
-      "name_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set)",
+      "name_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set) + power supplies",
       "year": "2571",
       "work": "protein",
       "qty": 6,
@@ -6474,7 +6554,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "24",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6522,7 +6605,9 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": null,
+        "not_in_vendor_list": true
       }
     },
     {
@@ -6583,7 +6668,7 @@
       "year": "2571",
       "work": "cell culture",
       "qty": 1,
-      "unit": "เครื่อง",
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R57 Tissue homogenizer / sonicator",
       "requesters": "PL",
@@ -6624,7 +6709,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "25",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6699,7 +6787,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "1",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6824,7 +6915,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "26",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6895,7 +6989,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "30",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -6918,8 +7015,8 @@
       "courses": [
         "CHPD2302"
       ],
-      "brand": "InBody / Tanita",
-      "model": "InBody 770 Multi-Frequency Body Composition Analyzer",
+      "brand": "InBody",
+      "model": "270S, 380, BSM370",
       "primary_distributor": "บริษัท อินบอดี้ (ประเทศไทย) จำกัด",
       "primary_contact": "โทร: 0-2261-2680 | email: info@inbody.co.th | www.inbody.co.th",
       "distributors": [
@@ -6937,18 +7034,22 @@
         "price": null,
         "candidates": [],
         "vendor_pending": true,
-        "no_brand": true,
-        "source": "SA 05112026"
+        "no_brand": false,
+        "source": "SA 05112026",
+        "vendor_list": "31",
+        "not_in_vendor_list": false,
+        "warranty": 3,
+        "price_text": "390,550-572,450"
       }
     },
     {
       "seq": 80,
       "folder": 186,
-      "name_th": "หุ่นจำลอง Manikin (แขน)และค้อนเคาะเข่า",
-      "name_en": "Training manikin",
+      "name_th": "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+      "name_en": "Practice IV injection arm",
       "year": "2571",
       "work": "ฝึกฉีด",
-      "qty": 15,
+      "qty": 6,
       "unit": "ชุด",
       "has_research_need": false,
       "matched_research": null,
@@ -6986,8 +7087,12 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "32",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 15
     },
     {
       "seq": 81,
@@ -7210,14 +7315,17 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "27",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
       "seq": 88,
       "folder": 203,
-      "name_th": "ชุดเครื่องตรวจติดตามความดันโลหิตและระดับน้ำตาลในเลือดแบบต่อเนื่อง",
-      "name_en": "24-hour Blood Pressure Monitor และ Continuous Glucose Monitoring+ ชุดคอมพิวเตอร์",
+      "name_th": "ชุดเครื่องตรวจติดตามความดันโลหิต และชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง",
+      "name_en": "Blood Pressure Monitor ติดแขน + Continuous Glucose Monitoring ติดแขน",
       "year": null,
       "work": "pharm care",
       "qty": 30,
@@ -7253,7 +7361,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": true,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "33, 34",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -7296,7 +7407,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": true,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "35",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -7330,7 +7444,7 @@
       "year": null,
       "work": "DNA electrophoresis",
       "qty": 1,
-      "unit": "เครื่อง",
+      "unit": "ชุด",
       "has_research_need": false,
       "matched_research": null,
       "requesters": null,
@@ -7368,7 +7482,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "28",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -7444,7 +7561,10 @@
         ],
         "vendor_pending": false,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "29",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -7569,44 +7689,6 @@
       "distributors": []
     },
     {
-      "seq": 99,
-      "seq_label": "Add 1",
-      "folder": null,
-      "name_th": "เครื่องจ่ายกระแสไฟฟ้าสำหรับงานอิเล็กโทรโฟรีซิส",
-      "name_en": "Power supplies for Electrophoresis",
-      "year": "2571",
-      "work": null,
-      "qty": 12,
-      "unit": "เครื่อง",
-      "has_research_need": true,
-      "matched_research": "R51 ชุด gel electrophoresis แนวนอน + power supply",
-      "requesters": "PL, SA",
-      "group": "ตรงกับความต้องการวิจัย",
-      "council_link": null,
-      "note": "รายการเพิ่มใหม่จากไฟล์ SA 5 พ.ย. 69 ยังไม่อยู่ในชีต update 3 พ.ย.",
-      "tag": "เพิ่มใหม่ (Add 1)",
-      "tag_kind": "add",
-      "courses": [],
-      "brand": "Biorad",
-      "model": "PowerPac Universal Power Supply",
-      "primary_distributor": null,
-      "distributors": [],
-      "sa": {
-        "code": "S71_41",
-        "coordinator": "PL",
-        "spec_check": "Y",
-        "vendor_contacted": "N",
-        "condition": null,
-        "link": null,
-        "link_text": "PowerPac Universal Power Supply | Bio-Rad",
-        "price": null,
-        "candidates": [],
-        "vendor_pending": true,
-        "no_brand": false,
-        "source": "SA 05112026"
-      }
-    },
-    {
       "seq": 100,
       "seq_label": "Add 2",
       "folder": null,
@@ -7641,7 +7723,10 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "37",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -7653,7 +7738,7 @@
       "year": "2571",
       "work": null,
       "qty": 2,
-      "unit": "เครื่อง",
+      "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R32 ตู้แช่แข็ง −20°C",
       "requesters": "PL, SA",
@@ -7672,52 +7757,17 @@
         "coordinator": "PL",
         "spec_check": "Y",
         "vendor_contacted": "N",
-        "condition": "เช็คว่าให้ UPS มั้ย",
+        "condition": "เช็คว่าให้ UPS มั้ย (ถ้ามี UPS )",
         "link": "https://www.thermofisher.com/order/catalog/product/TSX2-3020FV",
         "link_text": null,
         "price": null,
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
-    },
-    {
-      "seq": 102,
-      "seq_label": "Add 4",
-      "folder": null,
-      "name_th": "เครื่องดูดจ่ายสารละลายอัตโนมัติ",
-      "name_en": "Filter Pipette (Pipette gun/ Pipette Boy)",
-      "year": "2571",
-      "work": null,
-      "qty": 7,
-      "unit": "ชุด",
-      "has_research_need": true,
-      "matched_research": "R17 Pipette gun",
-      "requesters": "PL",
-      "group": "ตรงกับความต้องการวิจัย",
-      "council_link": null,
-      "note": "รายการเพิ่มใหม่จากไฟล์ SA 5 พ.ย. 69 ยังไม่อยู่ในชีต update 3 พ.ย.",
-      "tag": "เพิ่มใหม่ (Add 4)",
-      "tag_kind": "add",
-      "courses": [],
-      "brand": "Thermo Scientific™",
-      "model": "S1 Pipet Fillers",
-      "primary_distributor": null,
-      "distributors": [],
-      "sa": {
-        "code": "S71_44",
-        "coordinator": "PL",
-        "spec_check": "Y",
-        "vendor_contacted": "N",
-        "condition": null,
-        "link": "https://www.thermofisher.com/order/catalog/product/9541?SID=srch-srp-9541",
-        "link_text": null,
-        "price": null,
-        "candidates": [],
-        "vendor_pending": true,
-        "no_brand": false,
-        "source": "SA 05112026"
+        "source": "SA 05112026",
+        "vendor_list": "38",
+        "not_in_vendor_list": false,
+        "warranty": 3
       }
     },
     {
@@ -7728,7 +7778,7 @@
       "name_en": "Ready-to-Use Benchtop pH Meter Set (pH Meter+ Electrode Stand & Arm Holder + pH Electrode + Electrode Storage Bottle + Calibration Buffers & Maintenance Solutions)",
       "year": "2571",
       "work": null,
-      "qty": 2,
+      "qty": 1,
       "unit": "ชุด",
       "has_research_need": true,
       "matched_research": "R37 pH meter",
@@ -7755,8 +7805,12 @@
         "candidates": [],
         "vendor_pending": true,
         "no_brand": false,
-        "source": "SA 05112026"
-      }
+        "source": "SA 05112026",
+        "vendor_list": "39",
+        "not_in_vendor_list": false,
+        "warranty": 3
+      },
+      "qty_sa": 2
     }
   ],
   "issues": [
@@ -7798,8 +7852,8 @@
     {
       "seq": 6,
       "priority": "สูง",
-      "title": "ถังไนโตรเจนเหลว 12 ถัง",
-      "finding": "ลำดับ 39 (≥120 L) ระบุ 12 ถัง (1107) ทั้งในไฟล์นี้และเล่มจัดตั้ง แต่รายการวิจัยขอ 2 ถัง",
+      "title": "ถังไนโตรเจนเหลว ≥120 L เหลือ 4 ชุด",
+      "finding": "ไฟล์ส่ง vendor 9 พ.ย. ลดลำดับ 39 (≥120 L) จาก 12 ถัง เหลือ 4 ชุด และเพิ่มลำดับ 40 (10 L) จาก 1 ถัง เป็น 2 ชุด เล่มจัดตั้งยังระบุ 12 ถัง รายการวิจัยขอ 2 ถัง",
       "action": "ยืนยันจำนวน ถ้าแก้ต้องแก้เล่มจัดตั้งด้วย"
     },
     {
@@ -7812,75 +7866,82 @@
     {
       "priority": "สูง",
       "title": "ตู้ชีวนิรภัย: รุ่นที่เสนอไม่ตรงชื่อรายการ",
-      "finding": "ลำดับ 35 (S71_2) ชื่อรายการ 4 ฟุต และรายการวิจัยขอ Class II Type A2 แต่รุ่น ESCO LB2-6B8 G4 ในไฟล์ SA เป็น Type B2 ขนาด 6 ฟุต SA ฝาก JM เช็คบริษัท",
+      "finding": "ลำดับ 35 (S71_2) ชื่อรายการ 4 ฟุต และรายการวิจัยขอ Class II Type A2 แต่รุ่น ESCO LB2-6B8 G4 ในไฟล์ SA เป็น Type B2 ขนาด 6 ฟุต SA ฝาก JM เช็คบริษัท · ไฟล์ส่ง vendor 9 พ.ย. ระบุ 4 ฟุตและนำเงื่อนไขนี้ออก แต่รุ่นที่บันทึกไว้ยังเป็นรุ่น 6 ฟุต",
       "action": "ยืนยันขนาดและ Type ก่อนขอใบเสนอราคา",
       "seq": 8
     },
     {
-      "seq": 9,
+      "priority": "สูง",
+      "title": "ไม่อยู่ในไฟล์ส่ง vendor 3 รายการ",
+      "finding": "ลำดับ 53 High-speed refrigerated centrifuge+ ชุดห | ลำดับ 54 Incubator shaker + ที่วางภาชนะที่เปลี่ยน | ลำดับ 67 Ultracentrifuge · แดชบอร์ดยังนับเป็นคำขอปี 71 ลำดับ 53 และ 54 รองรับความต้องการวิจัย R44 และ R54",
+      "action": "ยืนยันว่าตัดออก รวมกับรายการอื่น หรือส่ง vendor แยก",
+      "seq": 9
+    },
+    {
+      "seq": 10,
       "priority": "กลาง",
       "title": "รายการที่รวมอยู่ในชุดปี 70",
       "finding": "10 ข้อของประกาศสภาฯ ไม่มีแถวซื้อของตัวเอง แต่รวมใน folder 23, 32, 35, 47, 49, 65",
       "action": "ตรวจว่า TOR ระบุครบ เพื่อใช้แสดงหลักฐานกับสภาฯ"
     },
     {
-      "seq": 10,
+      "seq": 11,
       "priority": "กลาง",
       "title": "งบดำเนินการไม่ตรงกัน",
       "finding": "ไฟล์หลักติดป้ายงบดำเนินการ 8 รายการ แต่สไลด์ประชุมคณะทำงาน 27 ต.ค. 69 ระบุ 4 รายการ",
       "action": "ยืนยันรายการที่ใช้งบดำเนินการ"
     },
     {
-      "seq": 11,
+      "seq": 12,
       "priority": "กลาง",
       "title": "ตัวเครื่องเดียวกันแต่ราคาต่างกันมาก",
       "finding": "Flow cytometer: NS ~1.9 ล้าน แผน 5 ปี 7.8-10 ล้าน | ตู้ชีวนิรภัย: 481,500 กับ 1,847,059 | qPCR: 1.3 ล้าน กับ 2.99 ล้าน | Electroporator: ~405,000 กับ 850,000",
       "action": "ยืนยันสเปกก่อน แล้วค่อยขอใบเสนอราคา"
     },
     {
-      "seq": 12,
+      "seq": 13,
       "priority": "กลาง",
       "title": "FACS กับ MACS",
       "finding": "ลำดับ 74 MiniMACS ×6 (Hold) แผน 5 ปีเดิมตั้ง folder 174 ไว้ 13 ล้านบาท และ NS ขอ FACS ซึ่งยังไม่มีในแผน",
       "action": "ตัดสินใจว่าจะเอา MACS, FACS หรือทั้งคู่"
     },
     {
-      "seq": 13,
+      "seq": 14,
       "priority": "กลาง",
       "title": "แถวที่ยังขอแต่ข้อมูลไม่ครบ",
       "finding": "ไม่มีปีงบ 9 แถว: ลำดับ 51, 64, 69, 88, 89, 91, 92, 93, 95 | ไม่มีจำนวน 3 แถว: ลำดับ 64, 69, 92",
       "action": "เติมให้ครบก่อนส่งบริษัท"
     },
     {
-      "seq": 14,
+      "seq": 15,
       "priority": "กลาง",
       "title": "รายการซ้ำหน้าที่ในปี 71",
       "finding": "UV-Cabinet กับ UV Transilluminator | Gel imaging กับ Chemiluminescence imaging · คลี่คลายแล้ว: Basic PCR กับ Thermal Cycler (ลำดับ 94 เป็น NA) | PCR workstation กับ UV-Clean Workstation (ลำดับ 90 เป็น NA)",
       "action": "รวมให้เหลือรายการเดียวเมื่อหน้าที่ซ้ำกัน"
     },
     {
-      "seq": 15,
+      "seq": 16,
       "priority": "กลาง",
       "title": "แถวที่ป้ายระบุ FY 70 แต่ไม่อยู่ในรายการอนุมัติปี 70",
       "finding": "ลำดับ 30 folder 106 High shear homogenizer | ลำดับ 77 folder 182 Peak flow meter+ ชุดคอมพิวเตอร์ + True online UPS",
       "action": "ตรวจว่าซื้อในปี 70 ภายใต้ folder ใด แล้วตัดออกจากคำขอปี 71"
     },
     {
-      "seq": 16,
+      "seq": 17,
       "priority": "กลาง",
       "title": "แถวที่ป้ายยังไม่ชัด",
       "finding": "ลำดับ 63 ตู้แสงเหนือม่วง (?????)",
       "action": "ระบุรายวิชาที่ใช้ หรือ Hold"
     },
     {
-      "seq": 17,
+      "seq": 18,
       "priority": "กลาง",
       "title": "วิชาปฏิบัติการปี 1-2 ที่ยังไม่มีครุภัณฑ์ติดป้าย 2 วิชา",
       "finding": "CHPD2201 หลักการเคมีของยา 3 (2-3-4) เริ่มภาค 1/2572 | CHPD2301 หลักการส่งมอบยาและการให้คำปรึกษาด้านยา 1 (0-3-0) เริ่มภาค 1/2572",
       "action": "ตรวจว่าใช้ครุภัณฑ์ปี 70 หรือของวิชาอื่น หรือต้องเพิ่มในคำขอ"
     },
     {
-      "seq": 18,
+      "seq": 19,
       "priority": "กลาง",
       "title": "ตู้ชีวนิรภัย 5 กับ 4 ชุด",
       "finding": "ไฟล์นี้ 5 ชุด เล่มจัดตั้ง 4 ชุด ส่วนต่างอาจมาจากการรวม PCR workstation (ลำดับ 68)",
@@ -7888,48 +7949,62 @@
     },
     {
       "priority": "กลาง",
-      "title": "ยังไม่เลือก vendor 15 รายการ",
-      "finding": "ไฟล์ SA ไม่ระบุ candidate ของลำดับ 42, 47, 49, 51, 54, 59, 79, 88, 89, 62, Add 1, Add 2, Add 3, Add 4, Add 5 บางรายการเปลี่ยนยี่ห้อแล้ว vendor เดิมจึงอาจไม่ขายยี่ห้อใหม่ ชีต Contact ไฮไลต์แดงลำดับ 42, 47, 49, 51, 54",
+      "title": "ยังไม่เลือก vendor 12 รายการ",
+      "finding": "ไฟล์ SA ไม่ระบุ candidate ของลำดับ 42, 47, 49, 51, 59, 62, 79, 88, 89, Add 2, Add 3, Add 5 บางรายการเปลี่ยนยี่ห้อแล้ว vendor เดิมจึงอาจไม่ขายยี่ห้อใหม่",
       "action": "ผู้ประสานงานของแต่ละรายการเลือก vendor",
-      "seq": 19
-    },
-    {
-      "priority": "กลาง",
-      "title": "ตู้เย็นลำดับ 42 ความจุเปลี่ยน",
-      "finding": "ไฟล์ update 3 พ.ย. ระบุ ≥20 คิว ไฟล์ SA ระบุ ≥50 คิว รุ่น TSG5005CA จำนวน 4 ตู้",
-      "action": "ยืนยันความจุและพื้นที่วางก่อนขอราคา",
       "seq": 20
     },
     {
       "priority": "กลาง",
-      "title": "ยังไม่ระบุยี่ห้อ/รุ่น 4 รายการ",
-      "finding": "ไฟล์ SA เป็น NA ที่ลำดับ 51, 79, 88, 89 แดชบอร์ดคงยี่ห้อเดิมไว้",
-      "action": "ผู้ประสานงาน (NS, JM) ระบุยี่ห้อและรุ่น",
+      "title": "ตู้เย็นลำดับ 42 ความจุเปลี่ยน",
+      "finding": "ไฟล์ update 3 พ.ย. ระบุ ≥20 คิว ไฟล์ SA ระบุ ≥50 คิว รุ่น TSG5005CA ไฟล์ส่ง vendor 9 พ.ย. ลดจำนวนจาก 4 ตู้ เหลือ 2 เครื่อง",
+      "action": "ยืนยันความจุและพื้นที่วางก่อนขอราคา",
       "seq": 21
     },
     {
       "priority": "กลาง",
-      "title": "จำนวนเปลี่ยนจากไฟล์ update 3 พ.ย.",
-      "finding": "ลำดับ 51: ว่าง → 9 | ลำดับ 87: 2 → 1 | ลำดับ 91: ว่าง → 1 | ลำดับ 93: ว่าง → 2",
-      "action": "ยืนยันว่าจำนวนใน SA เป็นฉบับล่าสุด",
+      "title": "ยังไม่ระบุยี่ห้อ/รุ่น 3 รายการ",
+      "finding": "ลำดับ 51, 88, 89 ยังเป็น NA แดชบอร์ดคงยี่ห้อเดิมไว้",
+      "action": "ผู้ประสานงาน (NS, JM) ระบุยี่ห้อและรุ่น",
       "seq": 22
     },
     {
       "priority": "กลาง",
-      "title": "รายการเพิ่มใหม่ 5 รายการ (Add 1-5) ยังไม่มีเลข folder",
-      "finding": "Power supply ×12, Bench-top Rocker ×2, Freezer -20°C ×2, Pipette gun ×7, pH meter ×2 ยังไม่มีราคาและไม่อยู่ในไฟล์หลัก",
-      "action": "เพิ่มในไฟล์หลักและกำหนด folder",
+      "title": "จำนวนเปลี่ยนจากไฟล์ update 3 พ.ย. และไฟล์ส่ง vendor",
+      "finding": "ลำดับ 51: ว่าง → 9 | ลำดับ 87: 2 → 1 | ลำดับ 91: ว่าง → 1 | ลำดับ 93: ว่าง → 2 | ไฟล์ส่ง vendor 9 พ.ย.: 39: 12 → 4 | 40: 1 → 2 | 42: 4 → 2 | 47: 2 → 1 | 61: 2 → 1 | 80: 15 → 6 | Add 5: 2 → 1 · ลำดับ 47 เหลือ 1 ชุด ต่ำกว่าที่วิจัยขอ 2 ชุด",
+      "action": "ยืนยันจำนวนล่าสุดกับผู้ประสานงาน",
       "seq": 23
+    },
+    {
+      "priority": "กลาง",
+      "title": "รายการเพิ่มใหม่ 3 รายการ (Add 2, 3, 5) ยังไม่มีเลข folder",
+      "finding": "Bench-top Rocker ×2, Freezer -20°C ×2, pH meter ×1 ยังไม่มีราคาและไม่อยู่ในไฟล์หลัก",
+      "action": "เพิ่มในไฟล์หลักและกำหนด folder",
+      "seq": 24
     },
     {
       "priority": "กลาง",
       "title": "รายการวิชา CHPD1107 ที่ SA ยังไม่ได้ตรวจ 6 รายการ",
       "finding": "ลำดับ 64 Chemiluminescence imaging system ( | ลำดับ 68 PCR workstation | ลำดับ 69 Hybridization system | ลำดับ 71 Genome sequencing system (portable | ลำดับ 75 Electroporator+ ชุดคอมพิวเตอร์ + T | ลำดับ 92 Vertical shaker · ไฟล์ SA ข้ามรหัส S71_32 และ S71_34",
       "action": "ยืนยันว่าตัดออก รวมกับรายการอื่น หรือยังรอตรวจ",
-      "seq": 24
+      "seq": 25
     },
     {
-      "seq": 25,
+      "priority": "กลาง",
+      "title": "รายการที่รวมเข้าแถวหลัก ต้องยืนยันจำนวน",
+      "finding": "Add 1 Power supply ×12 รวมในลำดับ 65 และ 66 โดยไม่ระบุจำนวน | Add 4 Pipette gun ×7 รวมในลำดับ 36 เป็น 2 ตัว ไม่ชัดว่าต่อชุดหรือทั้งหมด รายการวิจัย R17 ขอ 3",
+      "action": "ยืนยันจำนวน power supply และ pipette gun",
+      "seq": 26
+    },
+    {
+      "priority": "กลาง",
+      "title": "ชื่อรายการเปลี่ยน ต้องตรวจรุ่นเดิม",
+      "finding": "ลำดับ 80 เปลี่ยนเป็นหุ่นแขนฝึกเจาะเลือดและให้สารน้ำ ×6 (เดิมรวมค้อนเคาะเข่า ×15) | ลำดับ 88 แยกเป็นเครื่องวัดความดันกับ CGM อย่างละ 30 ชุด",
+      "action": "ตรวจว่ารุ่นที่บันทึกยังตรง และยังต้องการค้อนเคาะเข่าหรือไม่",
+      "seq": 27
+    },
+    {
+      "seq": 28,
       "priority": "ต่ำ",
       "title": "รายการวิจัยต้นฉบับ",
       "finding": "Price = 0 คือยังไม่มีราคา แถว NS และ PL-specific หลายแถวไม่ระบุจำนวน แถว Common ซ้ำกับ Cell exp และ Grouping ไม่ได้ระบุ SA ในกล้องฟลูออเรสเซนซ์",
@@ -7940,14 +8015,7 @@
       "title": "vendor ใหม่ 7 รายยังไม่อยู่ในสมุดรายชื่อ",
       "finding": "Leica Microsystems (SEA) Pte Ltd. | Omega Scientific | Phoenix Scientific C | Tanaq Co., Ltd. | Tri Solution | บริษัท ยีนพลัส จำกัด (GenePlus) | บริษัท ไบโอเมด ไดแอกนอสติกส์ (ประเทศไทย) จำกัด · แสดงชื่อและช่องทางติดต่อตามไฟล์ SA ส่วนที่ไม่มีข้อมูลติดต่อยังว่างอยู่",
       "action": "เพิ่มในแท็บนามบัตร Vendor เมื่อได้ข้อมูลครบ",
-      "seq": 26
-    },
-    {
-      "priority": "ต่ำ",
-      "title": "รุ่นเครื่องปั่นเหวี่ยงสองแถวสลับกับเดิม",
-      "finding": "ลำดับ 46 เดิม 5810 R เปลี่ยนเป็น 5430 R ส่วนลำดับ 53 เดิม 5430 R เปลี่ยนเป็น 5810 R ลำดับ 53 ใช้กับหัวเปลี่ยนหลายแบบ",
-      "action": "ตรวจว่ารุ่นตรงกับแถวที่ตั้งใจ",
-      "seq": 27
+      "seq": 29
     }
   ],
   "trace": [
@@ -15819,7 +15887,7 @@
       "authorized_dealers_count": 42,
       "quote_vendors_count": 20,
       "genz_items_count": 26,
-      "year71_items_count": 103,
+      "year71_items_count": 101,
       "rep_contacts_count": 15,
       "pdf_reps_count": 10,
       "email_reps_count": 5,
@@ -15884,7 +15952,7 @@
           },
           {
             "item_th": "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต",
-            "item_en": "Biological safety cabinet (BSC class II)",
+            "item_en": "Biological safety cabinet (BSC class II) 4 ฟุต",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "112",
             "brand_model": "ESCO (LB2-6B8 G4)",
@@ -15928,7 +15996,7 @@
           },
           {
             "item_th": "เครื่องทำน้ำแข็งเกล็ด",
-            "item_en": "Flake ice machine",
+            "item_en": "Flake ice machine ขนาดมากกว่า 20 L",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Scotsman (AF103)",
@@ -15972,7 +16040,7 @@
           },
           {
             "item_th": "เครื่องอุ่นหลอดทดลอง",
-            "item_en": "Test tube heater + ชุดหัวเปลี่ยน (Heat Block for 2 mL tube)",
+            "item_en": "Test tube heater + ชุดเปลี่ยนหัว มีหลายช่องให้ความร้อน (Heat Block for 2 mL tube)",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific (Digital Dry Baths/Block Heaters (88870003))",
@@ -16060,7 +16128,7 @@
           },
           {
             "item_th": "ตู้แช่แข็งอุณหภูมิต่ำมาก (-80°C) ชนิดตั้งตรง",
-            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS",
+            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS+ racks +CO2 tank",
             "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (TDE60086FV-ULTS)",
@@ -16198,7 +16266,7 @@
           },
           {
             "item_th": "เครื่องทำน้ำแข็งเกล็ด",
-            "item_en": "Flake ice machine",
+            "item_en": "Flake ice machine ขนาดมากกว่า 20 L",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Scotsman (AF103)",
@@ -16209,7 +16277,7 @@
           },
           {
             "item_th": "กล้องจุลทรรศน์หัวกลับ",
-            "item_en": "Inverted microscope",
+            "item_en": "Inverted microscope+ monitor",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Leica (DMi1)",
@@ -16471,8 +16539,8 @@
             "match_label": "ร้านค้าคู่เทียบสเปก / ใบเสนอราคา"
           },
           {
-            "item_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ (ขนาดเล็ก)",
-            "item_en": "High-speed Refrigerated centrifuge - (ขอแถม spin-down 12 ตัว)",
+            "item_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ",
+            "item_en": "High-speed Refrigerated centrifuge แบบ compact (ขอแถม spin-down ขนาดเล็ก)",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Eppendorf™ (5430 R)",
@@ -16537,8 +16605,8 @@
             "match_label": "ตัวแทนจำหน่ายทางการ (Authorized Brand)"
           },
           {
-            "item_th": "หุ่นจำลอง Manikin (แขน)และค้อนเคาะเข่า",
-            "item_en": "Training manikin",
+            "item_th": "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+            "item_en": "Practice IV injection arm",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Medarchitect (MD03004)",
@@ -16548,8 +16616,8 @@
             "match_label": "ร้านค้าคู่เทียบสเปก / ใบเสนอราคา"
           },
           {
-            "item_th": "ชุดเครื่องตรวจติดตามความดันโลหิตและระดับน้ำตาลในเลือดแบบต่อเนื่อง",
-            "item_en": "24-hour Blood Pressure Monitor และ Continuous Glucose Monitoring+ ชุดคอมพิวเตอร์",
+            "item_th": "ชุดเครื่องตรวจติดตามความดันโลหิต และชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง",
+            "item_en": "Blood Pressure Monitor ติดแขน + Continuous Glucose Monitoring ติดแขน",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Abbott / Welch Allyn (FreeStyle Libre Pro CGM + ABPM 7100 24-hr Ambulatory BP)",
@@ -16712,7 +16780,7 @@
           },
           {
             "item_th": "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต",
-            "item_en": "Biological safety cabinet (BSC class II)",
+            "item_en": "Biological safety cabinet (BSC class II) 4 ฟุต",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "112",
             "brand_model": "ESCO (LB2-6B8 G4)",
@@ -16734,7 +16802,7 @@
           },
           {
             "item_th": "ตู้แช่แข็งอุณหภูมิต่ำมาก (-80°C) ชนิดตั้งตรง",
-            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS",
+            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS+ racks +CO2 tank",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (TDE60086FV-ULTS)",
@@ -16755,8 +16823,8 @@
             "match_label": "ร้านค้าคู่เทียบสเปก / ใบเสนอราคา"
           },
           {
-            "item_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ (ขนาดเล็ก)",
-            "item_en": "High-speed Refrigerated centrifuge - (ขอแถม spin-down 12 ตัว)",
+            "item_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ",
+            "item_en": "High-speed Refrigerated centrifuge แบบ compact (ขอแถม spin-down ขนาดเล็ก)",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Eppendorf™ (5430 R)",
@@ -16800,7 +16868,7 @@
           },
           {
             "item_th": "เครื่องอุ่นหลอดทดลอง",
-            "item_en": "Test tube heater + ชุดหัวเปลี่ยน (Heat Block for 2 mL tube)",
+            "item_en": "Test tube heater + ชุดเปลี่ยนหัว มีหลายช่องให้ความร้อน (Heat Block for 2 mL tube)",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific (Digital Dry Baths/Block Heaters (88870003))",
@@ -16811,7 +16879,7 @@
           },
           {
             "item_th": "เครื่องวัดปริมาณสารพันธุกรรมชนิดละเอียด",
-            "item_en": "DNA/RNA quantitation system - Nanodrop",
+            "item_en": "DNA/RNA quantitation system - Nanodrop +monitor",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (NDULTRAGL)",
@@ -16866,7 +16934,7 @@
           },
           {
             "item_th": "เครื่องเพิ่มปริมาณสารพันธุกรรมด้วยวิธีพีซีอาร์",
-            "item_en": "Basic PCR machine",
+            "item_en": "Basic PCR machine 3 หัวใน 1 เครื่อง + gradient temperature",
             "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "144",
             "brand_model": "Applied Biosystems™ (SimpliAmp™ Thermal Cycler #A35422)",
@@ -16877,7 +16945,7 @@
           },
           {
             "item_th": "ชุดวิเคราะห์สารพันธุกรรมด้วยเทคนิคการแยกโมเลกุลที่มีประจุไฟฟ้า",
-            "item_en": "DNA electrophoresis system",
+            "item_en": "DNA electrophoresis system + power supplies",
             "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (Owl™ D2 Wide-Gel Electrophoresis System)",
@@ -16962,7 +17030,7 @@
           },
           {
             "item_th": "เครื่องเพิ่มปริมาณสารพันธุกรรมด้วยวิธีพีซีอาร์",
-            "item_en": "Basic PCR machine",
+            "item_en": "Basic PCR machine 3 หัวใน 1 เครื่อง + gradient temperature",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "144",
             "brand_model": "Applied Biosystems™ (SimpliAmp™ Thermal Cycler #A35422)",
@@ -16984,7 +17052,7 @@
           },
           {
             "item_th": "ชุดวิเคราะห์สารพันธุกรรมด้วยเทคนิคการแยกโมเลกุลที่มีประจุไฟฟ้า",
-            "item_en": "DNA electrophoresis system",
+            "item_en": "DNA electrophoresis system + power supplies",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (Owl™ D2 Wide-Gel Electrophoresis System)",
@@ -16995,7 +17063,7 @@
           },
           {
             "item_th": "ชุดเครื่องแยกและวิเคราะห์โปรตีนแบบแนวตั้ง",
-            "item_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set)",
+            "item_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set) + power supplies",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "156",
             "brand_model": "Biorad (Mini-PROTEAN® Tetra Handcast Systems)",
@@ -17028,7 +17096,7 @@
           },
           {
             "item_th": "เครื่องถ่ายภาพเจลอิเล็คโตรโฟเล็คซิส",
-            "item_en": "GelDoc",
+            "item_en": "ChemiDoc + คอมพิวเตอร์",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "151",
             "brand_model": "Biorad (ChemiDoc™ Pro Imaging System with BR.io Advanced Image Analysis)",
@@ -17134,7 +17202,7 @@
           },
           {
             "item_th": "เครื่องเพิ่มปริมาณสารพันธุกรรมด้วยวิธีพีซีอาร์",
-            "item_en": "Basic PCR machine",
+            "item_en": "Basic PCR machine 3 หัวใน 1 เครื่อง + gradient temperature",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "144",
             "brand_model": "Applied Biosystems™ (SimpliAmp™ Thermal Cycler #A35422)",
@@ -17145,7 +17213,7 @@
           },
           {
             "item_th": "เครื่องวัดปริมาณสารพันธุกรรมชนิดละเอียด",
-            "item_en": "DNA/RNA quantitation system - Nanodrop",
+            "item_en": "DNA/RNA quantitation system - Nanodrop +monitor",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (NDULTRAGL)",
@@ -17156,7 +17224,7 @@
           },
           {
             "item_th": "ชุดวิเคราะห์สารพันธุกรรมด้วยเทคนิคการแยกโมเลกุลที่มีประจุไฟฟ้า",
-            "item_en": "DNA electrophoresis system",
+            "item_en": "DNA electrophoresis system + power supplies",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (Owl™ D2 Wide-Gel Electrophoresis System)",
@@ -17167,7 +17235,7 @@
           },
           {
             "item_th": "ชุดเครื่องแยกและวิเคราะห์โปรตีนแบบแนวตั้ง",
-            "item_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set)",
+            "item_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set) + power supplies",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "156",
             "brand_model": "Biorad (Mini-PROTEAN® Tetra Handcast Systems)",
@@ -17178,7 +17246,7 @@
           },
           {
             "item_th": "เครื่องถ่ายภาพเจลอิเล็คโตรโฟเล็คซิส",
-            "item_en": "GelDoc",
+            "item_en": "ChemiDoc + คอมพิวเตอร์",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "151",
             "brand_model": "Biorad (ChemiDoc™ Pro Imaging System with BR.io Advanced Image Analysis)",
@@ -17249,7 +17317,7 @@
         "matched_items": [
           {
             "item_th": "เครื่องเพิ่มปริมาณสารพันธุกรรมด้วยวิธีพีซีอาร์",
-            "item_en": "Basic PCR machine",
+            "item_en": "Basic PCR machine 3 หัวใน 1 เครื่อง + gradient temperature",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "144",
             "brand_model": "Applied Biosystems™ (SimpliAmp™ Thermal Cycler #A35422)",
@@ -17271,7 +17339,7 @@
           },
           {
             "item_th": "ชุดวิเคราะห์สารพันธุกรรมด้วยเทคนิคการแยกโมเลกุลที่มีประจุไฟฟ้า",
-            "item_en": "DNA electrophoresis system",
+            "item_en": "DNA electrophoresis system + power supplies",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (Owl™ D2 Wide-Gel Electrophoresis System)",
@@ -17282,7 +17350,7 @@
           },
           {
             "item_th": "ชุดเครื่องแยกและวิเคราะห์โปรตีนแบบแนวตั้ง",
-            "item_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set)",
+            "item_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set) + power supplies",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "156",
             "brand_model": "Biorad (Mini-PROTEAN® Tetra Handcast Systems)",
@@ -17315,7 +17383,7 @@
           },
           {
             "item_th": "เครื่องถ่ายภาพเจลอิเล็คโตรโฟเล็คซิส",
-            "item_en": "GelDoc",
+            "item_en": "ChemiDoc + คอมพิวเตอร์",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "151",
             "brand_model": "Biorad (ChemiDoc™ Pro Imaging System with BR.io Advanced Image Analysis)",
@@ -17443,7 +17511,7 @@
           },
           {
             "item_th": "ไมโครปิเปตแบบปรับปริมาตรได้",
-            "item_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand",
+            "item_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand +tip+ pipette gun 2 ตัว",
             "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Eppendorf (01-671-120)",
@@ -17515,7 +17583,7 @@
         "matched_items": [
           {
             "item_th": "ไมโครปิเปตแบบปรับปริมาตรได้",
-            "item_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand",
+            "item_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand +tip+ pipette gun 2 ตัว",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Eppendorf (01-671-120)",
@@ -17526,7 +17594,7 @@
           },
           {
             "item_th": "ตู้แช่แข็งอุณหภูมิต่ำมาก (-80°C) ชนิดตั้งตรง",
-            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS",
+            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS+ racks +CO2 tank",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (TDE60086FV-ULTS)",
@@ -17536,8 +17604,8 @@
             "match_label": "ร้านค้าคู่เทียบสเปก / ใบเสนอราคา"
           },
           {
-            "item_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ (ขนาดเล็ก)",
-            "item_en": "High-speed Refrigerated centrifuge - (ขอแถม spin-down 12 ตัว)",
+            "item_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ",
+            "item_en": "High-speed Refrigerated centrifuge แบบ compact (ขอแถม spin-down ขนาดเล็ก)",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Eppendorf™ (5430 R)",
@@ -17769,7 +17837,7 @@
           },
           {
             "item_th": "เครื่องอุ่นหลอดทดลอง",
-            "item_en": "Test tube heater + ชุดหัวเปลี่ยน (Heat Block for 2 mL tube)",
+            "item_en": "Test tube heater + ชุดเปลี่ยนหัว มีหลายช่องให้ความร้อน (Heat Block for 2 mL tube)",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific (Digital Dry Baths/Block Heaters (88870003))",
@@ -17966,8 +18034,8 @@
             "match_label": "ร้านค้าคู่เทียบสเปก / ใบเสนอราคา"
           },
           {
-            "item_th": "หุ่นจำลอง Manikin (แขน)และค้อนเคาะเข่า",
-            "item_en": "Training manikin",
+            "item_th": "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+            "item_en": "Practice IV injection arm",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Medarchitect (MD03004)",
@@ -17977,8 +18045,8 @@
             "match_label": "ตัวแทนจำหน่ายทางการ (Authorized Brand)"
           },
           {
-            "item_th": "ชุดเครื่องตรวจติดตามความดันโลหิตและระดับน้ำตาลในเลือดแบบต่อเนื่อง",
-            "item_en": "24-hour Blood Pressure Monitor และ Continuous Glucose Monitoring+ ชุดคอมพิวเตอร์",
+            "item_th": "ชุดเครื่องตรวจติดตามความดันโลหิต และชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง",
+            "item_en": "Blood Pressure Monitor ติดแขน + Continuous Glucose Monitoring ติดแขน",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Abbott / Welch Allyn (FreeStyle Libre Pro CGM + ABPM 7100 24-hr Ambulatory BP)",
@@ -18449,7 +18517,7 @@
         "matched_items": [
           {
             "item_th": "ไมโครปิเปตแบบปรับปริมาตรได้",
-            "item_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand",
+            "item_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand +tip+ pipette gun 2 ตัว",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Eppendorf (01-671-120)",
@@ -18482,7 +18550,7 @@
           },
           {
             "item_th": "กล้องจุลทรรศน์หัวกลับ",
-            "item_en": "Inverted microscope",
+            "item_en": "Inverted microscope+ monitor",
             "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Leica (DMi1)",
@@ -18639,7 +18707,7 @@
         "matched_items": [
           {
             "item_th": "กล้องจุลทรรศน์หัวกลับ",
-            "item_en": "Inverted microscope",
+            "item_en": "Inverted microscope+ monitor",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Leica (DMi1)",
@@ -18722,7 +18790,7 @@
         "matched_items": [
           {
             "item_th": "กล้องจุลทรรศน์หัวกลับ",
-            "item_en": "Inverted microscope",
+            "item_en": "Inverted microscope+ monitor",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Leica (DMi1)",
@@ -19010,7 +19078,7 @@
           },
           {
             "item_th": "ตู้แช่แข็งอุณหภูมิต่ำมาก (-80°C) ชนิดตั้งตรง",
-            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS",
+            "item_en": "Upright ultra-low freezer (-80°C) + true online UPS+ racks +CO2 tank",
             "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "-",
             "brand_model": "Thermo Scientific™ (TDE60086FV-ULTS)",
@@ -19299,7 +19367,7 @@
         "matched_items": [
           {
             "item_th": "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต",
-            "item_en": "Biological safety cabinet (BSC class II)",
+            "item_en": "Biological safety cabinet (BSC class II) 4 ฟุต",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "112",
             "brand_model": "ESCO (LB2-6B8 G4)",
@@ -19370,7 +19438,7 @@
         "matched_items": [
           {
             "item_th": "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต",
-            "item_en": "Biological safety cabinet (BSC class II)",
+            "item_en": "Biological safety cabinet (BSC class II) 4 ฟุต",
             "category": "คำขอจัดซื้อ (๕๖ รายการหลัก)",
             "folder": "112",
             "brand_model": "ESCO (LB2-6B8 G4)",
@@ -21568,8 +21636,8 @@
         "name_th": "เครื่องวิเคราะห์องค์ประกอบของร่างกาย",
         "name_en": "Body composition monitor+ เซ็นเซอร์ความสูง (Tanita, Omron, Inbody) + คอมพิวเตอร์ + สายวัด",
         "folder": "-",
-        "brand": "InBody / Tanita",
-        "model": "InBody 770 Multi-Frequency Body Composition Analyzer",
+        "brand": "InBody",
+        "model": "270S, 380, BSM370",
         "primary_distributor": "บริษัท อินบอดี้ (ประเทศไทย) จำกัด",
         "primary_contact": "โทร: 0-2261-2680 | email: info@inbody.co.th | www.inbody.co.th",
         "alt_distributors": [
@@ -21913,7 +21981,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "1",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22063,7 +22134,7 @@
       {
         "seq": 10,
         "name_th": "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต",
-        "name_en": "Biological safety cabinet (BSC class II)",
+        "name_en": "Biological safety cabinet (BSC class II) 4 ฟุต",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "112",
         "brand": "ESCO",
@@ -22107,7 +22178,7 @@
           "coordinator": "JM",
           "spec_check": "Y",
           "vendor_contacted": "N",
-          "condition": "ฝาก JM เช็คบริษัทนะคะ",
+          "condition": null,
           "link": null,
           "link_text": "ESCO : Labculture® G4 Class II Type B2 Biological Safety Cabinet, 6ft/1.8m",
           "price": null,
@@ -22119,13 +22190,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "2",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 11,
         "name_th": "ไมโครปิเปตแบบปรับปริมาตรได้",
-        "name_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand",
+        "name_en": "Micropipette set ไมโครปิเปด ขนาดต่างๆ (P1, P10, P20, P200, P1000, multichanel P100, P300)+ stand +tip+ pipette gun 2 ตัว",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Eppendorf",
@@ -22175,7 +22249,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "3",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22231,7 +22308,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "4",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22287,13 +22367,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "5",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 14,
         "name_th": "ตู้แช่แข็งอุณหภูมิต่ำมาก (-80°C) ชนิดตั้งตรง",
-        "name_en": "Upright ultra-low freezer (-80°C) + true online UPS",
+        "name_en": "Upright ultra-low freezer (-80°C) + true online UPS+ racks +CO2 tank",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Thermo Scientific™",
@@ -22343,7 +22426,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "6",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22395,7 +22481,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "7",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22451,13 +22540,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "8",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 17,
         "name_th": "เครื่องทำน้ำแข็งเกล็ด",
-        "name_en": "Flake ice machine",
+        "name_en": "Flake ice machine ขนาดมากกว่า 20 L",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Scotsman",
@@ -22501,13 +22593,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "9",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 18,
         "name_th": "กล้องจุลทรรศน์หัวกลับ",
-        "name_en": "Inverted microscope",
+        "name_en": "Inverted microscope+ monitor",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Leica",
@@ -22557,13 +22652,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "10",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 19,
-        "name_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ (ขนาดเล็ก)",
-        "name_en": "High-speed Refrigerated centrifuge - (ขอแถม spin-down 12 ตัว)",
+        "name_th": "เครื่องปั่นเหวี่ยงสารความเร็วรอบสูงชนิดควบคุมอุณหภูมิแบบตั้งโต๊ะ",
+        "name_en": "High-speed Refrigerated centrifuge แบบ compact (ขอแถม spin-down ขนาดเล็ก)",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Eppendorf™",
@@ -22602,7 +22700,7 @@
           "coordinator": "SA",
           "spec_check": "Y",
           "vendor_contacted": "N",
-          "condition": "เช็คอีกครั้งว่ามี rotor หลายแบบรวมในเซ็ต",
+          "condition": null,
           "link": null,
           "link_text": "Eppendorf Centrifuge 5430 R | Fast, Versatile, Compact",
           "price": null,
@@ -22613,7 +22711,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "11",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22660,7 +22761,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "12",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22716,7 +22820,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "13",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22763,7 +22870,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "14",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22819,7 +22929,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "15",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22864,7 +22977,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": true,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "16",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22920,7 +23036,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "17",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -22957,7 +23076,7 @@
             "type": "quote"
           }
         ],
-        "note": "ปั่นเหวี่ยงสกัดดีเอ็นเอ อาร์เอ็นเอ และโปรตีนด้วยความเร็วรอบสูงพิเศษ",
+        "note": "ไม่อยู่ในไฟล์ส่ง vendor 9 พ.ย. 69 ปั่นเหวี่ยงสกัดดีเอ็นเอ อาร์เอ็นเอ และโปรตีนด้วยความเร็วรอบสูงพิเศษ",
         "brand_prev": "Eppendorf",
         "model_prev": "Centrifuge 5430 R (up to 30,130 × g)",
         "sa": {
@@ -22976,7 +23095,8 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "not_in_vendor_list": true
         }
       },
       {
@@ -23013,7 +23133,7 @@
             "type": "quote"
           }
         ],
-        "note": "ยี่ห้อ/รุ่นตาม SA 5 พ.ย. 69 ยังไม่เลือก vendor เพาะเลี้ยงแบคทีเรียและยีสต์สังเคราะห์โปรตีน ควบคุมอุณหภูมิได้ตั้งแต่ 4°C ถึง 80°C",
+        "note": "ไม่อยู่ในไฟล์ส่ง vendor 9 พ.ย. 69 ยี่ห้อ/รุ่นตาม SA 5 พ.ย. 69 ยังไม่เลือก vendor เพาะเลี้ยงแบคทีเรียและยีสต์สังเคราะห์โปรตีน ควบคุมอุณหภูมิได้ตั้งแต่ 4°C ถึง 80°C",
         "brand_prev": "Eppendorf / Jeio Tech",
         "model_prev": "Innova 40R Refrigerated Incubator Shaker",
         "sa": {
@@ -23026,15 +23146,16 @@
           "link_text": "Solaris 6000 Incubated and Refrigerated Stackable Shaker Incubated and Refrigerated Stackable Shaker with clamp starter kit",
           "price": null,
           "candidates": [],
-          "vendor_pending": true,
+          "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "not_in_vendor_list": true
         }
       },
       {
         "seq": 28,
         "name_th": "เครื่องเพิ่มปริมาณสารพันธุกรรมด้วยวิธีพีซีอาร์",
-        "name_en": "Basic PCR machine",
+        "name_en": "Basic PCR machine 3 หัวใน 1 เครื่อง + gradient temperature",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "144",
         "brand": "Applied Biosystems™",
@@ -23084,7 +23205,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "18",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23140,13 +23264,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "19",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 30,
         "name_th": "เครื่องอุ่นหลอดทดลอง",
-        "name_en": "Test tube heater + ชุดหัวเปลี่ยน (Heat Block for 2 mL tube)",
+        "name_en": "Test tube heater + ชุดเปลี่ยนหัว มีหลายช่องให้ความร้อน (Heat Block for 2 mL tube)",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Thermo Scientific",
@@ -23196,7 +23323,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "20",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23243,13 +23373,16 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "21",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 32,
         "name_th": "เครื่องวัดปริมาณสารพันธุกรรมชนิดละเอียด",
-        "name_en": "DNA/RNA quantitation system - Nanodrop",
+        "name_en": "DNA/RNA quantitation system - Nanodrop +monitor",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Thermo Scientific™",
@@ -23293,13 +23426,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "22",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 33,
         "name_th": "ชุดวิเคราะห์สารพันธุกรรมด้วยเทคนิคการแยกโมเลกุลที่มีประจุไฟฟ้า",
-        "name_en": "DNA electrophoresis system",
+        "name_en": "DNA electrophoresis system + power supplies",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Thermo Scientific™",
@@ -23336,13 +23472,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "23",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 34,
         "name_th": "ชุดเครื่องแยกและวิเคราะห์โปรตีนแบบแนวตั้ง",
-        "name_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set)",
+        "name_en": "Protein electrophoresis system - SDS-PAGE (Western Blot Set) + power supplies",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "156",
         "brand": "Biorad",
@@ -23379,7 +23518,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "24",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23411,7 +23553,7 @@
             "type": "alternate"
           }
         ],
-        "note": "แยกไลโปโซม นาโนพาร์ติเคิล เอ็กโซโซม (Exosome) และไวรัสเวกเตอร์ส่งยีน",
+        "note": "ไม่อยู่ในไฟล์ส่ง vendor 9 พ.ย. 69 แยกไลโปโซม นาโนพาร์ติเคิล เอ็กโซโซม (Exosome) และไวรัสเวกเตอร์ส่งยีน",
         "brand_prev": "Beckman Coulter",
         "model_prev": "Optima XPN-100 Floor-Model Ultracentrifuge (100,000 rpm)",
         "sa": {
@@ -23429,7 +23571,8 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "not_in_vendor_list": true
         }
       },
       {
@@ -23491,7 +23634,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "25",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23578,7 +23724,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "26",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23634,7 +23783,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "27",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23684,7 +23836,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "28",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23740,7 +23895,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "29",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23914,7 +24072,10 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "30",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -23923,8 +24084,8 @@
         "name_en": "Body composition monitor+ เซ็นเซอร์ความสูง (Tanita, Omron, Inbody) + คอมพิวเตอร์ + สายวัด",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
-        "brand": "InBody / Tanita",
-        "model": "InBody 770 Multi-Frequency Body Composition Analyzer",
+        "brand": "InBody",
+        "model": "270S, 380, BSM370",
         "budget": "แผนจัดซื้อปี ๗๑",
         "requester": "คณะเภสัชศาสตร์",
         "primary_distributor": "บริษัท อินบอดี้ (ประเทศไทย) จำกัด",
@@ -23958,14 +24119,17 @@
           "price": null,
           "candidates": [],
           "vendor_pending": true,
-          "no_brand": true,
-          "source": "SA 05112026"
+          "no_brand": false,
+          "source": "SA 05112026",
+          "vendor_list": "31",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 48,
-        "name_th": "หุ่นจำลอง Manikin (แขน)และค้อนเคาะเข่า",
-        "name_en": "Training manikin",
+        "name_th": "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+        "name_en": "Practice IV injection arm",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Medarchitect",
@@ -24009,13 +24173,16 @@
           ],
           "vendor_pending": false,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "32",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
         "seq": 49,
-        "name_th": "ชุดเครื่องตรวจติดตามความดันโลหิตและระดับน้ำตาลในเลือดแบบต่อเนื่อง",
-        "name_en": "24-hour Blood Pressure Monitor และ Continuous Glucose Monitoring+ ชุดคอมพิวเตอร์",
+        "name_th": "ชุดเครื่องตรวจติดตามความดันโลหิต และชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง",
+        "name_en": "Blood Pressure Monitor ติดแขน + Continuous Glucose Monitoring ติดแขน",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "-",
         "brand": "Abbott / Welch Allyn",
@@ -24054,7 +24221,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": true,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "33, 34",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -24099,7 +24269,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": true,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "35",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -24208,7 +24381,7 @@
       {
         "seq": 54,
         "name_th": "เครื่องถ่ายภาพเจลอิเล็คโตรโฟเล็คซิส",
-        "name_en": "GelDoc",
+        "name_en": "ChemiDoc + คอมพิวเตอร์",
         "source_cat": "รายการจัดซื้อ (๕๖ รายการหลัก)",
         "folder": "151",
         "brand": "Biorad",
@@ -24254,7 +24427,10 @@
           "candidates": [],
           "vendor_pending": true,
           "no_brand": false,
-          "source": "SA 05112026"
+          "source": "SA 05112026",
+          "vendor_list": "36",
+          "not_in_vendor_list": false,
+          "warranty": 3
         }
       },
       {
@@ -24327,7 +24503,7 @@
             "type": "quote"
           }
         ],
-        "note": "ยี่ห้อ/รุ่นตาม SA 5 พ.ย. 69 ยังไม่เลือก vendor อุปกรณ์ดูดจ่ายสารละลายควบคุมด้วยมอเตอร์ไฟฟ้าไร้สาย สำหรับงานเพาะเลี้ยงเซลล์ ปิเปตสารเคมีและสารละลายยาปริมาตร 0.1-100 mL",
+        "note": "รวมในชุดไมโครปิเปตลำดับ 36 ตามไฟล์ส่ง vendor 9 พ.ย. 69 ยี่ห้อ/รุ่นตาม SA 5 พ.ย. 69 ยังไม่เลือก vendor อุปกรณ์ดูดจ่ายสารละลายควบคุมด้วยมอเตอร์ไฟฟ้าไร้สาย สำหรับงานเพาะเลี้ยงเซลล์ ปิเปตสารเคมีและสารละลายยาปริมาตร 0.1-100 mL",
         "brand_prev": "INTEGRA Biosciences / Drummond Scientific / Eppendorf",
         "model_prev": "PIPETBOY acu 2 / Pipet-Aid XP2 / Easypet 3",
         "sa": {
