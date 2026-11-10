@@ -1,5 +1,5 @@
 {
-  "generated_at": "ปรับปรุงล่าสุด 9 พ.ย. 2569 (รวมไฟล์ส่ง vendor) ตัวเลขในหน้านี้คำนวณจากชีตรายละเอียด ปรับสถานะในชีตแล้วยอดจะเปลี่ยนตาม",
+  "generated_at": "ปรับปรุงล่าสุด 9 พ.ย. 2569 (รวมไฟล์ส่ง vendor และไฟล์ SA ฉบับส่ง vendor) ตัวเลขในหน้านี้คำนวณจากชีตรายละเอียด ปรับสถานะในชีตแล้วยอดจะเปลี่ยนตาม",
   "title": "เปรียบเทียบครุภัณฑ์คณะเภสัชศาสตร์: ปี 71, รายการตามความเชี่ยวชาญ และประกาศสภาเภสัชกรรม 7/2558",
   "metrics": {
     "research_total": {
@@ -280,7 +280,8 @@
     "ราคารายการวิจัยใช้ค่าต่ำสุดและสูงสุดที่ผู้ขอระบุ บางแถวเป็นราคาขั้นต่ำ (≥) หรือโดยประมาณ (~) ไม่ทราบว่ารวม VAT หรือไม่ และยอดรวมยังไม่รวมรายการที่ไม่มีราคา",
     "ยอดรายการที่ไม่มีในแผนอาจสูงกว่าจริง เพราะ high-content imaging, high-content screening และ high-throughput screening อาจซ้ำกัน",
     "ยี่ห้อ รุ่น จำนวน และ vendor ของรายการสาย molecular มาจากไฟล์ ครุภัณฑ์71_moleculuar related equipment_SA_05112026.xlsx (SA ตรวจ 5 พ.ย. 69) รายการที่ไฟล์ระบุ NA คงค่าเดิมไว้ รายการ Add 1-5 เป็นข้อเสนอเพิ่ม ยังไม่อยู่ในไฟล์หลัก",
-    "รายการสาย molecular ปรับตามไฟล์ ครุภัณฑ์71_moleculuar related equipment-update.xlsx (รายการส่ง vendor แก้ไขล่าสุด 9 พ.ย. 69) ไฟล์นี้ไม่ระบุยี่ห้อและรุ่น ยกเว้น InBody แดชบอร์ดจึงคงยี่ห้อและรุ่นจากไฟล์ SA 5 พ.ย."
+    "รายการสาย molecular ปรับตามไฟล์ ครุภัณฑ์71_moleculuar related equipment-update.xlsx (รายการส่ง vendor แก้ไขล่าสุด 9 พ.ย. 69) ไฟล์นี้ไม่ระบุยี่ห้อและรุ่น ยกเว้น InBody แดชบอร์ดจึงคงยี่ห้อและรุ่นจากไฟล์ SA 5 พ.ย.",
+    "รหัส SA ตามไฟล์ ครุภัณฑ์71_moleculuar related equipment_SA_05112026-sento vender.xlsx (ฉบับส่ง vendor บันทึก 9 พ.ย. 69) ซึ่งเรียงรหัสใหม่ตั้งแต่ลำดับ 88 ข้อมูลอื่นตรงกับไฟล์ส่ง vendor 9 พ.ย."
   ],
   "canva_url": "https://www.canva.com/design/DAHZ1UIFJBs/view",
   "canva_edit_url": "https://www.canva.com/d/TS0AGFphe0VqtDn",
@@ -6392,7 +6393,7 @@
       "brand_prev": "Bio-Rad",
       "model_prev": "GelDoc Go Imaging System",
       "sa": {
-        "code": "S71_40",
+        "code": "S71_41",
         "coordinator": "PL",
         "spec_check": "Y",
         "vendor_contacted": "N",
@@ -7350,7 +7351,7 @@
         "บริษัท ดีเคเอสเอช (ประเทศไทย) จำกัด"
       ],
       "sa": {
-        "code": "S71_38",
+        "code": "S71_38, S71_39",
         "coordinator": "NS",
         "spec_check": "Y",
         "vendor_contacted": "N",
@@ -7396,7 +7397,7 @@
         "บริษัท ดีเคเอสเอช (ประเทศไทย) จำกัด"
       ],
       "sa": {
-        "code": "S71_39",
+        "code": "S71_40",
         "coordinator": "NS",
         "spec_check": "Y",
         "vendor_contacted": "N",
@@ -7712,7 +7713,7 @@
       "primary_distributor": null,
       "distributors": [],
       "sa": {
-        "code": "S71_42",
+        "code": "S71_43",
         "coordinator": "PL",
         "spec_check": "Y",
         "vendor_contacted": "N",
@@ -7753,7 +7754,7 @@
       "primary_distributor": null,
       "distributors": [],
       "sa": {
-        "code": "S71_43",
+        "code": "S71_44",
         "coordinator": "PL",
         "spec_check": "Y",
         "vendor_contacted": "N",
@@ -7794,7 +7795,7 @@
       "primary_distributor": null,
       "distributors": [],
       "sa": {
-        "code": "S71_45",
+        "code": "S71_46",
         "coordinator": "PL",
         "spec_check": "Y",
         "vendor_contacted": "N",
@@ -7873,7 +7874,7 @@
     {
       "priority": "สูง",
       "title": "ไม่อยู่ในไฟล์ส่ง vendor 3 รายการ",
-      "finding": "ลำดับ 53 High-speed refrigerated centrifuge+ ชุดห | ลำดับ 54 Incubator shaker + ที่วางภาชนะที่เปลี่ยน | ลำดับ 67 Ultracentrifuge · แดชบอร์ดยังนับเป็นคำขอปี 71 ลำดับ 53 และ 54 รองรับความต้องการวิจัย R44 และ R54",
+      "finding": "ลำดับ 53 High-speed refrigerated centrifuge+ ชุดห | ลำดับ 54 Incubator shaker + ที่วางภาชนะที่เปลี่ยน | ลำดับ 67 Ultracentrifuge · แดชบอร์ดยังนับเป็นคำขอปี 71 ลำดับ 53 และ 54 รองรับความต้องการวิจัย R44 และ R54 · ไฟล์ SA ฉบับส่ง vendor (9 พ.ย.) ก็ไม่มี 3 รายการนี้",
       "action": "ยืนยันว่าตัดออก รวมกับรายการอื่น หรือส่ง vendor แยก",
       "seq": 9
     },
@@ -24210,7 +24211,7 @@
         ],
         "note": "ยี่ห้อ/รุ่นตาม SA 5 พ.ย. 69 ยังไม่เลือก vendor อุปกรณ์ติดตามค่าทางคลินิกผู้ป่วยเบาหวานและความดันโลหิตสูงแบบเรียลไทม์",
         "sa": {
-          "code": "S71_38",
+          "code": "S71_38, S71_39",
           "coordinator": "NS",
           "spec_check": "Y",
           "vendor_contacted": "N",
@@ -24258,7 +24259,7 @@
         ],
         "note": "ยี่ห้อ/รุ่นตาม SA 5 พ.ย. 69 ยังไม่เลือก vendor หุ่นฝึก CPR อัจฉริยะพร้อมเซ็นเซอร์วัดแรงกดหน้าอก สำหรับการฝึกทักษะช่วยชีวิตขั้นพื้นฐาน",
         "sa": {
-          "code": "S71_39",
+          "code": "S71_40",
           "coordinator": "NS",
           "spec_check": "Y",
           "vendor_contacted": "N",
@@ -24416,7 +24417,7 @@
         "brand_prev": "Bio-Rad",
         "model_prev": "GelDoc Go Imaging System",
         "sa": {
-          "code": "S71_40",
+          "code": "S71_41",
           "coordinator": "PL",
           "spec_check": "Y",
           "vendor_contacted": "N",
