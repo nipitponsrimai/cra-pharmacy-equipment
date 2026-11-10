@@ -6384,7 +6384,7 @@
       "brand": "Biorad",
       "model": "ChemiDoc™ Pro Imaging System with BR.io Advanced Image Analysis",
       "primary_distributor": "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
-      "primary_contact": "โทร: 0-2651-8311 | email: sales_thailand@bio-rad.com | www.bio-rad.com",
+      "primary_contact": "ผู้แทน: คุณ pokeball (เขตพญาไท) · โทร. 062-635-5991 · อีเมล: sales_thailand@bio-rad.com",
       "distributors": [
         "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
         "บริษัท ไซสเปค จำกัด",
@@ -6535,7 +6535,7 @@
       "brand": "Biorad",
       "model": "Mini-PROTEAN® Tetra Handcast Systems",
       "primary_distributor": "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
-      "primary_contact": "โทร: 0-2651-8311 | email: sales_thailand@bio-rad.com | www.bio-rad.com",
+      "primary_contact": "ผู้แทน: คุณ pokeball (เขตพญาไท) · โทร. 062-635-5991 · อีเมล: sales_thailand@bio-rad.com",
       "distributors": [
         "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด"
       ],
@@ -15889,10 +15889,10 @@
       "quote_vendors_count": 20,
       "genz_items_count": 26,
       "year71_items_count": 101,
-      "rep_contacts_count": 15,
+      "rep_contacts_count": 16,
       "pdf_reps_count": 10,
       "email_reps_count": 5,
-      "direct_reps_total": 15
+      "direct_reps_total": 16
     },
     "companies": [
       {
@@ -17012,7 +17012,7 @@
         "cra_territory": {
           "territory_name": "เขตสถาบันการแพทย์และมหาวิทยาลัยวิจัย (ราชวิทยาลัยจุฬาภรณ์ / รพ.จุฬาภรณ์)",
           "sales_division": "Life Science Group (Academic & Research Account)",
-          "area_rep_hotline": "0-2651-8300, 0-2651-8311 (สายตรงฝ่ายขาย Life Science)",
+          "area_rep_hotline": "คุณ pokeball 062-635-5991 (ผู้แทนจำหน่ายเขตพญาไท) · 0-2651-8300, 0-2651-8311 (สายตรงฝ่ายขาย Life Science)",
           "sales_email_direct": "sales_thailand@bio-rad.com",
           "line_id": "@bioradthailand",
           "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายเขตราชวิทยาลัยจุฬาภรณ์ แผนก Life Science (qPCR CFX Opus, ChemiDoc, Gel Electrophoresis)'"
@@ -17115,10 +17115,10 @@
           "brand_primary": "#14532d",
           "brand_accent": "#16a34a",
           "brand_guideline": "Bio-Rad Laboratories Identity — โทนสีเขียว Bio-Rad Green-Navy สื่อถึงมาตรฐานระดับโลกด้าน Life Science Research, qPCR, ddPCR และโปรตีน",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
-          "department": "Life Science Group (Academic & Research Account)",
-          "phone_direct": "0-2651-8300, 0-2651-8311 (สายตรงฝ่ายขาย Life Science)",
+          "employee_name": "คุณ pokeball",
+          "job_title": "ผู้แทนจำหน่ายเขตพญาไท",
+          "department": "Life Science Group",
+          "phone_direct": "062-635-5991",
           "phone_office": "0-2651-8300",
           "email_direct": "sales_thailand@bio-rad.com",
           "email_office": "sales_thailand@bio-rad.com",
@@ -17133,11 +17133,23 @@
           "pdf_items": [],
           "products": "",
           "other_channels": "แฟกซ์ 0-2651-8312 · เวลาทำการ จันทร์-ศุกร์ 08:00-17:00 น.",
-          "note": "ที่อยู่สำนักงานใหญ่ โทรศัพท์ และแฟกซ์ ปรับตามข้อมูลที่ได้รับ 10 พ.ย. 69 (ThaiMed, Yellow Pages)",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "note": "ที่อยู่สำนักงานใหญ่ โทรศัพท์ และแฟกซ์ ปรับตามข้อมูลที่ได้รับ 10 พ.ย. 69 (ThaiMed, Yellow Pages) · ผู้แทน คุณ pokeball ผู้แทนจำหน่ายเขตพญาไท โทร 062-635-5991 (ข้อมูลที่ได้รับ 10 พ.ย. 69) ยังไม่มีอีเมลผู้แทน ใช้อีเมลฝ่ายขาย",
+          "source_badge": "ผู้แทนเขตพญาไท (ข้อมูลที่ได้รับ 10 พ.ย. 69)"
         },
         "fax": "0-2651-8312",
-        "office_hours": "จันทร์-ศุกร์ 08:00-17:00 น."
+        "office_hours": "จันทร์-ศุกร์ 08:00-17:00 น.",
+        "contact_reps": [
+          {
+            "name": "คุณ pokeball",
+            "role": "ผู้แทนจำหน่ายเขตพญาไท (Bio-Rad)",
+            "phone": "062-635-5991",
+            "email": "",
+            "pdf_label": "",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "ข้อมูลที่ได้รับ 10 พ.ย. 69"
+          }
+        ]
       },
       {
         "id": "gibthai",
@@ -21441,7 +21453,7 @@
         "brand": "Biorad",
         "model": "Mini-PROTEAN® Tetra Handcast Systems",
         "primary_distributor": "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
-        "primary_contact": "โทร: 0-2651-8311 | email: sales_thailand@bio-rad.com | www.bio-rad.com",
+        "primary_contact": "ผู้แทน: คุณ pokeball (เขตพญาไท) · โทร. 062-635-5991 · อีเมล: sales_thailand@bio-rad.com",
         "alt_distributors": [],
         "note": "ตรงกับคำขอปี 71 ลำดับ 66 (Folder 156) จำนวน 6 ชุด ใช้สอนวิชาชีวโมเลกุล CHPD1107",
         "brand_prev": "Bio-Rad",
@@ -21744,7 +21756,7 @@
         "brand": "Biorad",
         "model": "ChemiDoc™ Pro Imaging System with BR.io Advanced Image Analysis",
         "primary_distributor": "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
-        "primary_contact": "โทร: 0-2651-8311 | email: sales_thailand@bio-rad.com | www.bio-rad.com",
+        "primary_contact": "ผู้แทน: คุณ pokeball (เขตพญาไท) · โทร. 062-635-5991 · อีเมล: sales_thailand@bio-rad.com",
         "alt_distributors": [
           "บริษัท ไซสเปค จำกัด",
           "บริษัท กิ๊บไทย จำกัด"
@@ -23492,7 +23504,7 @@
         "budget": "แผนจัดซื้อปี ๗๑",
         "requester": "คณะเภสัชศาสตร์",
         "primary_distributor": "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
-        "primary_contact": "โทร: 0-2651-8311 | email: sales_thailand@bio-rad.com | www.bio-rad.com",
+        "primary_contact": "ผู้แทน: คุณ pokeball (เขตพญาไท) · โทร. 062-635-5991 · อีเมล: sales_thailand@bio-rad.com",
         "tax_id": "0105543069455",
         "unspsc": "41122810",
         "unspsc_name": "Ultrapure water purification systems",
@@ -24392,7 +24404,7 @@
         "budget": "แผนจัดซื้อปี ๗๑",
         "requester": "คณะเภสัชศาสตร์",
         "primary_distributor": "บริษัท ไบโอ-ราด แลบบอราทอรี่ส์ (ประเทศไทย) จำกัด",
-        "primary_contact": "โทร: 0-2651-8311 | email: sales_thailand@bio-rad.com | www.bio-rad.com",
+        "primary_contact": "ผู้แทน: คุณ pokeball (เขตพญาไท) · โทร. 062-635-5991 · อีเมล: sales_thailand@bio-rad.com",
         "tax_id": "0105543069455",
         "unspsc": "41115420",
         "unspsc_name": "Gel documentation imaging systems",
