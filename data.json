@@ -1,5 +1,5 @@
 {
-  "generated_at": "ปรับปรุงล่าสุด 9 พ.ย. 2569 (รวมไฟล์ส่ง vendor และไฟล์ SA ฉบับส่ง vendor) ตัวเลขในหน้านี้คำนวณจากชีตรายละเอียด ปรับสถานะในชีตแล้วยอดจะเปลี่ยนตาม",
+  "generated_at": "ปรับปรุงล่าสุด 12 พ.ย. 2569 (รวมไฟล์ส่ง vendor, ไฟล์ SA ฉบับส่ง vendor, นามบัตรผู้แทนจำหน่าย 59 บริษัท, แคตตาล็อกหุ่นจำลองกายวิภาค 7 บริษัท และตารางติดตามสถานะครุภัณฑ์ปี 71)",
   "title": "เปรียบเทียบครุภัณฑ์คณะเภสัชศาสตร์: ปี 71, รายการตามความเชี่ยวชาญ และประกาศสภาเภสัชกรรม 7/2558",
   "metrics": {
     "research_total": {
@@ -15882,17 +15882,17 @@
   },
   "distributors_data": {
     "summary": {
-      "total_companies": 47,
+      "total_companies": 59,
       "total_55_items": 56,
       "total_matched_equipment": 56,
-      "authorized_dealers_count": 42,
-      "quote_vendors_count": 20,
+      "authorized_dealers_count": 54,
+      "quote_vendors_count": 29,
       "genz_items_count": 26,
       "year71_items_count": 101,
-      "rep_contacts_count": 16,
+      "rep_contacts_count": 30,
       "pdf_reps_count": 10,
       "email_reps_count": 5,
-      "direct_reps_total": 16
+      "direct_reps_total": 30
     },
     "companies": [
       {
@@ -16156,8 +16156,8 @@
               "ลำดับ 14: กล้องจุลทรรศน์สเตอริโอ (Stereo Microscope — Olympus)"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
-            "other_channels": "",
+            "products": "กล้องจุลทรรศน์ Olympus, ตู้บ่ม/ตู้อบ Memmert, อ่างน้ำควบคุมอุณหภูมิ, เครื่องชั่ง, หม้อนึ่งฆ่าเชื้อ Hirayama, ตู้ดูดควัน",
+            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
             "note": "ดูแลกล้องจุลทรรศน์ Olympus, ตู้บ่ม/ตู้อบ Memmert และอ่างน้ำควบคุมอุณหภูมิ รวม 6 รายการ"
           }
         ],
@@ -16192,10 +16192,32 @@
             "ลำดับ 13: กล้องจุลทรรศน์สองตา (Compound Microscope — Olympus)",
             "ลำดับ 14: กล้องจุลทรรศน์สเตอริโอ (Stereo Microscope — Olympus)"
           ],
-          "products": "",
+          "products": "กล้องจุลทรรศน์ Olympus, ตู้บ่ม/ตู้อบ Memmert, อ่างน้ำควบคุมอุณหภูมิ, หม้อนึ่งฆ่าเชื้อ (Autoclave Hirayama), ตู้ดูดควัน, เครื่องชั่ง (Yamato, Advantec, A&D, Eyela)",
           "other_channels": "",
-          "note": "ดูแลกล้องจุลทรรศน์ Olympus, ตู้บ่ม/ตู้อบ Memmert และอ่างน้ำควบคุมอุณหภูมิ รวม 6 รายการ",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Becthai (เบคไทย) · 6 รายการ)"
+          "note": "ดูแลกล้องจุลทรรศน์ Olympus, ตู้บ่ม/ตู้อบ Memmert และอ่างน้ำควบคุมอุณหภูมิ รวม 6 รายการ · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Becthai (เบคไทย) · 6 รายการ)",
+          "status_y71": "ลำดับ 8 (คุณสุพรรณิกา · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล",
+          "product_tags": [
+            "Yamato",
+            "Hirayama",
+            "Advantec",
+            "A&D",
+            "Eyela",
+            "เครื่องไตเตรทคาร์ลฟิชเชอร์"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            8
+          ],
+          "coordinators": [
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 8 (คุณสุพรรณิกา | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
         }
       },
       {
@@ -16216,7 +16238,9 @@
           "Copley Scientific",
           "Memmert",
           "Olympus/Evident",
-          "Konik"
+          "Konik",
+          "OHAUS",
+          "EYELA"
         ],
         "name": "บริษัท สิทธิพรแอสโซซิเอส จำกัด",
         "tax_id": "0105519011337",
@@ -16225,11 +16249,11 @@
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
           "sales_division": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
-          "rep_name": "คุณฐานิษ (Thanit)",
-          "area_rep_hotline": "– (โทรสำนักงาน 0-2433-8331)",
-          "sales_email_direct": "thanit@sithiphorn.com",
+          "rep_name": "คุณยุวันดา สุรัสวดี (จูน) / คุณฐานิษ (Thanit)",
+          "area_rep_hotline": "097-042-5141 (คุณจูน), 088-343-9657 (คุณฐานิษ)",
+          "sales_email_direct": "yuwanda@sithiphorn.com, thanit@sithiphorn.com",
           "line_id": "@sithiphorn",
-          "protocol": "ดูแลเครื่องมือทดสอบคุณภาพยาและเภสัชอุตสาหการ Erweka 3 รายการหลัก"
+          "protocol": "1) คุณยุวันดา (จูน) โทร 097-042-5141 (yuwanda@sithiphorn.com · ดูแล MEMMERT, OHAUS, EYELA · ได้รับข้อมูลแล้ว) 2) คุณฐานิษ โทร 088-343-9657 (thanit@sithiphorn.com · ดูแลเครื่องทดสอบยา Erweka)"
         },
         "matched_items": [
           {
@@ -16422,9 +16446,26 @@
         ],
         "contact_reps": [
           {
+            "name": "คุณยุวันดา สุรัสวดี / Yuwanda Surussawadee (จูน)",
+            "role": "ผู้แทนขายสายตรง (Direct Sales Representative — STP · ข้อมูลจาก SA)",
+            "phone": "097-042-5141 (097-0425141)",
+            "email": "yuwanda@sithiphorn.com",
+            "pdf_label": "STP (สิทธิพรแอสโซซิเอส — MEMMERT / OHAUS / EYELA)",
+            "pdf_rows": 3,
+            "pdf_items": [
+              "ครุภัณฑ์แบรนด์ MEMMERT (ตู้บ่มเพาะเชื้อ Incubator, ตู้อบลมร้อน Hot Air Oven, อ่างน้ำควบคุมอุณหภูมิ Water Bath)",
+              "ครุภัณฑ์แบรนด์ OHAUS (เครื่องชั่งไฟฟ้าความละเอียดสูง, เครื่องวัด pH, เครื่องเขย่า)",
+              "ครุภัณฑ์แบรนด์ EYELA (เครื่องระเหยสารสุญญากาศ Rotary Evaporator, เครื่องทำแห้งเยือกแข็ง Freeze Dryer)"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 6 (SA — ได้รับข้อมูลแล้ว)",
+            "products": "MEMMERT, OHAUS, EYELA",
+            "other_channels": "ข้อมูลจาก SA · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล TRUE",
+            "note": "ลำดับ 6 (SA): ดูแล MEMMERT, OHAUS, EYELA · ส่งเมลล์แล้ว · ตอบกลับแล้ว · ได้รับข้อมูลแล้ว ✓"
+          },
+          {
             "name": "คุณฐานิษ (Thanit)",
-            "role": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
-            "phone": "– (โทรสำนักงาน 0-2433-8331)",
+            "role": "ผู้แทนขายสายตรง (Direct Sales Representative — STP · ข้อมูลจาก JM)",
+            "phone": "088-343-9657 (08-8343-9657)",
             "email": "thanit@sithiphorn.com",
             "pdf_label": "STP (สิทธิพรแอสโซซิเอส)",
             "pdf_rows": 3,
@@ -16433,10 +16474,10 @@
               "ลำดับ 21–23: ชุดเครื่องทดสอบคุณภาพยาเม็ด (Erweka Disintegration / Hardness / Friability)",
               "ลำดับ 24: เครื่องผสมและอัดเม็ดยา / ครุภัณฑ์เภสัชอุตสาหการ (Erweka)"
             ],
-            "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
-            "other_channels": "",
-            "note": "ดูแลเครื่องมือทดสอบคุณภาพยาและเภสัชอุตสาหการ Erweka 3 รายการหลัก"
+            "source": "ข้อมูลติดต่อ บ.pdf & ตารางติดตามครุภัณฑ์ 71 ลำดับ 7 (JM)",
+            "products": "เครื่องมือทดสอบคุณภาพยาและเภสัชอุตสาหการ (Erweka, Buchi, Electrolab, Sotax, Copley)",
+            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ FALSE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 7 (JM): โทร 088-343-9657 · ดูแลเครื่องมือทดสอบคุณภาพยา Erweka 3 รายการหลัก"
           }
         ],
         "bizcard": {
@@ -16447,12 +16488,12 @@
           "brand_primary": "#0b3b2e",
           "brand_accent": "#059669",
           "brand_guideline": "Sithiphorn Associates (STP) Brand — โทนสีเขียวมรกต-กรมท่า สื่อถึงความแม่นยำด้านเครื่องมือวิเคราะห์และเทคโนโลยีการผลิตยาตามมาตรฐานเภสัชตำรับ (USP/BP)",
-          "employee_name": "คุณฐานิษ (Thanit)",
+          "employee_name": "คุณยุวันดา สุรัสวดี (จูน) / คุณฐานิษ",
           "job_title": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
           "department": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
-          "phone_direct": "– (โทรสำนักงาน 0-2433-8331)",
+          "phone_direct": "097-042-5141 (คุณจูน), 088-343-9657 (คุณฐานิษ)",
           "phone_office": "0-2433-8331, 0-2434-9191",
-          "email_direct": "thanit@sithiphorn.com",
+          "email_direct": "yuwanda@sithiphorn.com, thanit@sithiphorn.com",
           "email_office": "center@sithiphorn.com",
           "website": "https://www.sithiphorn.com",
           "line_id": "@sithiphorn",
@@ -16467,10 +16508,34 @@
             "ลำดับ 21–23: ชุดเครื่องทดสอบคุณภาพยาเม็ด (Erweka Disintegration / Hardness / Friability)",
             "ลำดับ 24: เครื่องผสมและอัดเม็ดยา / ครุภัณฑ์เภสัชอุตสาหการ (Erweka)"
           ],
-          "products": "",
+          "products": "MEMMERT, OHAUS, EYELA (คุณจูน) · เครื่องมือทดสอบทางเภสัชกรรม Erweka, Buchi, Electrolab, Sotax, Copley, Olympus/Evident (คุณฐานิษ)",
           "other_channels": "",
-          "note": "ดูแลเครื่องมือทดสอบคุณภาพยาและเภสัชอุตสาหการ Erweka 3 รายการหลัก",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (STP (สิทธิพรแอสโซซิเอส) · 3 รายการ)"
+          "note": "1) คุณยุวันดา สุรัสวดี (จูน) โทร 097-042-5141 (yuwanda@sithiphorn.com · MEMMERT, OHAUS, EYELA · SA ได้รับข้อมูลแล้ว ✓) 2) คุณฐานิษ โทร 088-343-9657 (thanit@sithiphorn.com · JM)",
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (STP (สิทธิพรแอสโซซิเอส) · 3 รายการ)",
+          "status_y71": "ลำดับ 6 (คุณจูน · SA): ส่งเมลล์ ✓ | ตอบกลับ ✓ | ได้รับข้อมูลแล้ว ✓ · ลำดับ 7 (คุณฐานิษ · JM): ส่งเมลล์ ✓ | รอตอบกลับ",
+          "product_tags": [
+            "Buchi",
+            "Electrolab",
+            "Sotax",
+            "Copley Scientific",
+            "Memmert",
+            "เครื่องทดสอบการไหลของผงและแกรนูล"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            6,
+            7
+          ],
+          "coordinators": [
+            "SA",
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": true,
+          "summary": "ลำดับ 6 (คุณจูน Yuwanda | ข้อมูลจาก SA): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูลแล้ว TRUE (MEMMERT, OHAUS, EYELA) | ลำดับ 7 (คุณฐานิษ | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ FALSE · ได้รับข้อมูล FALSE"
         }
       },
       {
@@ -16499,10 +16564,10 @@
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
           "sales_division": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
-          "rep_name": "คุณนวพร (Navaporn)",
-          "area_rep_hotline": "064-003-2685",
-          "sales_email_direct": "navaporn.c@dksh.com",
-          "line_id": "0640032685 (คุณนวพร) / @dkshthailand",
+          "rep_name": "คุณนวพร (มีน) / คุณอัครเดช นิทำ (เจมส์ - โมเลค)",
+          "area_rep_hotline": "064-003-2685 (คุณมีน), 090-678-2611 (คุณเจมส์)",
+          "sales_email_direct": "navaporn.c@dksh.com, akkhadej.nitam@dksh.com",
+          "line_id": "0640032685 (คุณมีน) / 0906782611 (คุณเจมส์) / @dkshthailand",
           "protocol": "ดูแลครุภัณฑ์วิเคราะห์ เครื่องชั่ง เครื่องระเหยสาร และเครื่องทดสอบยา รวม 14 รายการ"
         },
         "matched_items": [
@@ -16663,8 +16728,8 @@
         ],
         "contact_reps": [
           {
-            "name": "คุณนวพร (Navaporn)",
-            "role": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
+            "name": "คุณนวพร (มีน / Navaporn)",
+            "role": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology · ข้อมูลจาก JM)",
             "phone": "064-003-2685",
             "email": "navaporn.c@dksh.com",
             "pdf_label": "DKSH Technology",
@@ -16685,10 +16750,25 @@
               "ลำดับ 27: เครื่องทำแห้งแบบพ่นฝอย (Spray Dryer — Buchi)",
               "ลำดับ 28: เครื่องสกัดสารด้วยคลื่นความถี่สูง (Ultrasonic Bath)"
             ],
-            "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
-            "other_channels": "",
-            "note": "ดูแลครุภัณฑ์วิเคราะห์ เครื่องชั่ง เครื่องระเหยสาร และเครื่องทดสอบยา รวม 14 รายการ"
+            "source": "ข้อมูลติดต่อ บ.pdf & ตารางติดตามครุภัณฑ์ 71 ลำดับ 4 (JM)",
+            "products": "ครุภัณฑ์วิเคราะห์ เครื่องชั่ง Mettler Toledo เครื่องระเหยสาร Buchi และเครื่องทดสอบยา รวม 14 รายการ",
+            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 4 (JM): ส่งเมลล์แล้ว · ตอบกลับแล้ว · รอรับข้อมูล"
+          },
+          {
+            "name": "คุณอัครเดช นิทำ / Akkhadej Nitam (เจมส์ - โมเลค)",
+            "role": "ผู้แทนขายสายตรง กลุ่มชีววิทยาโมเลกุล (Molecular Biology Specialist — DKSH Technology · ข้อมูลจาก PL)",
+            "phone": "090-678-2611",
+            "email": "akkhadej.nitam@dksh.com",
+            "pdf_label": "DKSH Technology (Molecular)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ครุภัณฑ์กลุ่มชีววิทยาโมเลกุลและเครื่องมือวิเคราะห์ขั้นสูง (Molecular Related Equipment — ข้อมูลจาก PL)"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 3 (PL)",
+            "products": "ครุภัณฑ์ชีววิทยาโมเลกุล (Molecular Biology) และเครื่องมือวิเคราะห์ขั้นสูง",
+            "other_channels": "ข้อมูลจาก PL · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ FALSE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 3 (PL): ส่งเมลล์แล้ว · รอตอบกลับ · รอรับข้อมูล"
           }
         ],
         "bizcard": {
@@ -16699,12 +16779,12 @@
           "brand_primary": "#8b1d2c",
           "brand_accent": "#e11d48",
           "brand_guideline": "DKSH Swiss Corporate Identity — โทนสีแดงเข้ม-กรมท่า สื่อถึงมาตรฐานผู้เชี่ยวชาญการขยายตลาดและวิศวกรรมเครื่องมือวิทยาศาสตร์ระดับสากล",
-          "employee_name": "คุณนวพร (Navaporn)",
+          "employee_name": "คุณนวพร (มีน) / คุณอัครเดช นิทำ (เจมส์ - โมเลค)",
           "job_title": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
           "department": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
-          "phone_direct": "064-003-2685",
+          "phone_direct": "064-003-2685 (คุณมีน), 090-678-2611 (คุณเจมส์)",
           "phone_office": "0-2790-4000, 0-2790-4444",
-          "email_direct": "navaporn.c@dksh.com",
+          "email_direct": "navaporn.c@dksh.com, akkhadej.nitam@dksh.com",
           "email_office": "heth.thailand@dksh.com",
           "website": "https://www.dksh.com/th-th/home/technology",
           "line_id": "0640032685 (คุณนวพร) / @dkshthailand",
@@ -16730,10 +16810,34 @@
             "ลำดับ 27: เครื่องทำแห้งแบบพ่นฝอย (Spray Dryer — Buchi)",
             "ลำดับ 28: เครื่องสกัดสารด้วยคลื่นความถี่สูง (Ultrasonic Bath)"
           ],
-          "products": "",
+          "products": "ครุภัณฑ์เคมีวิเคราะห์ เครื่องชั่ง Mettler Toledo เครื่องระเหยสาร Buchi เครื่องทดสอบยา และครุภัณฑ์ชีววิทยาโมเลกุล (Molecular)",
           "other_channels": "",
-          "note": "ดูแลครุภัณฑ์วิเคราะห์ เครื่องชั่ง เครื่องระเหยสาร และเครื่องทดสอบยา รวม 14 รายการ",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (DKSH Technology · 14 รายการ)"
+          "note": "ผู้แทน 2 ท่าน: 1) คุณนวพร (มีน) โทร 064-003-2685 (navaporn.c@dksh.com · JM · ตอบกลับแล้ว) 2) คุณอัครเดช นิทำ (เจมส์ - โมเลค) โทร 090-678-2611 (akkhadej.nitam@dksh.com · PL · ส่งเมลล์แล้ว)",
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (DKSH Technology · 14 รายการ)",
+          "status_y71": "ลำดับ 3 (คุณเจมส์ · PL): ส่งเมลล์ ✓ | รอตอบกลับ | รอข้อมูล · ลำดับ 4 (คุณมีน · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอข้อมูล",
+          "product_tags": [
+            "Malvern Panalytical",
+            "Beckman Coulter",
+            "Mettler Toledo",
+            "Hitachi High-Tech",
+            "Rudolph Research",
+            "เครื่องไตเตรทคาร์ลฟิชเชอร์"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            3,
+            4
+          ],
+          "coordinators": [
+            "PL",
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 3 (คุณเจมส์ · โมเลค | ข้อมูลจาก PL): ส่งเมลล์ TRUE · ตอบกลับ FALSE · ได้รับข้อมูล FALSE | ลำดับ 4 (คุณมีน นวพร | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
         }
       },
       {
@@ -16980,10 +17084,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Thermo Scientific, Applied Biosystems, Invitrogen, Gibco, NanoDrop, Forma — ตู้บ่มเซลล์ CO₂/Tri-gas (Heracell), ตู้ปลอดเชื้อ BSC Class II, NanoDrop One, เครื่องส่งยีนเข้าเซลล์ (Neon Electroporator), Mass Spectrometry",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Thermo Scientific",
+            "Applied Biosystems",
+            "Invitrogen",
+            "Gibco",
+            "NanoDrop",
+            "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต"
+          ]
         }
       },
       {
@@ -17131,10 +17243,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Bio-Rad, ChemiDoc, CFX Opus, Trans-Blot, GelDoc Go, T100 — เครื่องมืออณูชีววิทยา, Real-time qPCR, Droplet Digital PCR (ddPCR), ถ่ายภาพเจลและเมมเบรน (ChemiDoc), ชุดแยกโปรตีน (SDS-PAGE / Western Blot)",
           "other_channels": "แฟกซ์ 0-2651-8312 · เวลาทำการ จันทร์-ศุกร์ 08:00-17:00 น.",
           "note": "ที่อยู่สำนักงานใหญ่ โทรศัพท์ และแฟกซ์ ปรับตามข้อมูลที่ได้รับ 10 พ.ย. 69 (ThaiMed, Yellow Pages) · ผู้แทน คุณ pokeball ผู้แทนจำหน่ายเขตพญาไท โทร 062-635-5991 (ข้อมูลที่ได้รับ 10 พ.ย. 69) ยังไม่มีอีเมลผู้แทน ใช้อีเมลฝ่ายขาย",
-          "source_badge": "ผู้แทนเขตพญาไท (ข้อมูลที่ได้รับ 10 พ.ย. 69)"
+          "source_badge": "ผู้แทนเขตพญาไท (ข้อมูลที่ได้รับ 10 พ.ย. 69)",
+          "product_tags": [
+            "Bio-Rad",
+            "ChemiDoc",
+            "CFX Opus",
+            "Trans-Blot",
+            "GelDoc Go",
+            "เครื่องนับจำนวนเซลล์อัตโนมัติ"
+          ]
         },
         "fax": "0-2651-8312",
         "office_hours": "จันทร์-ศุกร์ 08:00-17:00 น.",
@@ -17147,7 +17267,8 @@
             "pdf_label": "",
             "pdf_rows": 0,
             "pdf_items": [],
-            "source": "ข้อมูลที่ได้รับ 10 พ.ย. 69"
+            "source": "ข้อมูลที่ได้รับ 10 พ.ย. 69",
+            "products": "แบรนด์: Bio-Rad, ChemiDoc, CFX Opus, Trans-Blot, GelDoc Go, T100 — เครื่องมืออณูชีววิทยา, Real-time qPCR, Droplet Digital PCR (ddPCR), ถ่ายภาพเจลและเมมเบรน (ChemiDoc), ชุดแยกโปรตีน (SDS-PAGE / Western Blot)"
           }
         ]
       },
@@ -17176,10 +17297,11 @@
         "cra_territory": {
           "territory_name": "เขตสถาบันการศึกษาและศูนย์วิจัยชีววิทยาศาสตร์ (ราชวิทยาลัยจุฬาภรณ์)",
           "sales_division": "ฝ่ายขายอุปกรณ์วิทยาศาสตร์ มหาวิทยาลัยและโรงพยาบาล (Academic & Healthcare Division)",
-          "area_rep_hotline": "0-2274-8331, 0-2274-8332 ต่อ 150-155",
-          "sales_email_direct": "sales@gibthai.com",
-          "line_id": "@gibthai",
-          "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายประจำเขตราชวิทยาลัยจุฬาภรณ์ สำหรับปิเปตต์ อุปกรณ์เพาะเลี้ยงเซลล์ ตู้แช่แข็ง -80°C และสารเคมี Gibco/Invitrogen'"
+          "area_rep_hotline": "ติดต่อทาง LINE (โทรสำนักงาน 0-2274-8331, 0-2246-8800)",
+          "sales_email_direct": "ploychanok-ls@gibthai.com",
+          "line_id": "ติดต่อทาง LINE (คุณไข่มุก) / @gibthai",
+          "protocol": "ติดต่อคุณไข่มุก (พลอยชนก) ทาง LINE หรืออีเมล ploychanok-ls@gibthai.com (ข้อมูลจาก PL · ส่งเมลล์และตอบกลับแล้ว)",
+          "rep_name": "คุณไข่มุก (พลอยชนก)"
         },
         "matched_items": [
           {
@@ -17279,15 +17401,15 @@
           "brand_primary": "#1e1b4b",
           "brand_accent": "#4f46e5",
           "brand_guideline": "Life Sciences & Molecular Research Brand — โทนสีน้ำเงินอินดิโก-คราม สื่อถึงความล้ำสมัยด้านอณูชีววิทยา เซลล์วิทยา และเครื่องมือวิจัยขั้นสูง",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
+          "employee_name": "คุณไข่มุก (พลอยชนก)",
+          "job_title": "ผู้แทนฝ่ายขาย Life Sciences (Sales Representative — ข้อมูลจาก PL)",
           "department": "ฝ่ายขายอุปกรณ์วิทยาศาสตร์ มหาวิทยาลัยและโรงพยาบาล (Academic & Healthcare Division)",
-          "phone_direct": "0-2274-8331, 0-2274-8332 ต่อ 150-155",
+          "phone_direct": "ติดต่อทาง LINE (สำนักงาน 0-2274-8331)",
           "phone_office": "0-2246-8800",
-          "email_direct": "sales@gibthai.com",
+          "email_direct": "ploychanok-ls@gibthai.com",
           "email_office": "sales@gibthai.com",
           "website": "https://www.gibthai.com",
-          "line_id": "@gibthai",
+          "line_id": "ติดต่อทาง LINE (คุณไข่มุก) / @gibthai",
           "address": "44/6 ถ.พญาไท แขวงทุ่งพญาไท เขตราชเทวี กรุงเทพฯ 10400",
           "tax_id": "0105527011987",
           "is_pdf_rep": false,
@@ -17295,11 +17417,50 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "อุปกรณ์เพาะเลี้ยงเซลล์, ครุภัณฑ์ชีววิทยาโมเลกุล (Corning, Thermo Fisher, Physiologic Instruments, Nalgene, Costar)",
           "other_channels": "",
-          "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
-        }
+          "note": "ผู้แทน: คุณไข่มุก (ploychanok-ls@gibthai.com) · ติดต่อทาง LINE · ข้อมูลจาก PL (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 5 (PL)",
+          "status_y71": "ลำดับ 5 (คุณไข่มุก · PL): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล (ติดต่อทาง LINE)",
+          "product_tags": [
+            "Corning",
+            "Thermo Fisher",
+            "Physiologic Instruments",
+            "Nalgene",
+            "Costar",
+            "ถังบรรจุไนโตรเจนเหลว"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            5
+          ],
+          "coordinators": [
+            "PL"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 5 (คุณไข่มุก | ข้อมูลจาก PL): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณไข่มุก (พลอยชนก)",
+            "role": "ผู้แทนฝ่ายขาย Life Sciences (Sales Representative — Gibthai · ข้อมูลจาก PL)",
+            "phone": "ติดต่อทาง LINE (สำนักงาน 0-2274-8331)",
+            "email": "ploychanok-ls@gibthai.com",
+            "pdf_label": "Gibthai (กิ๊บไทย)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ครุภัณฑ์ชีววิทยาโมเลกุล เพาะเลี้ยงเซลล์ และเครื่องมือวิทยาศาสตร์ (ข้อมูลจาก PL)"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 5 (PL)",
+            "products": "อุปกรณ์เพาะเลี้ยงเซลล์, ครุภัณฑ์ชีววิทยาโมเลกุล (Thermo Fisher / Corning / Nalgene / Costar), ตู้บ่มเซลล์, ปิเปตต์",
+            "other_channels": "ติดต่อทาง LINE · ข้อมูลจาก PL · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 5 (PL): ติดต่อทาง LINE · อีเมล ploychanok-ls@gibthai.com · ส่งเมลล์แล้ว · ตอบกลับแล้ว"
+          }
+        ]
       },
       {
         "id": "scispec",
@@ -17432,10 +17593,16 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Bio-Rad, Analytik Jena, Vilber — เครื่องมืออณูชีววิทยา, Gel Doc / ChemiDoc, PCR, Spectrophotometer",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Bio-Rad",
+            "Analytik Jena",
+            "Vilber",
+            "เครื่องเพิ่มปริมาณสารพันธุกรรมแบบเรียลไทม์"
+          ]
         }
       },
       {
@@ -17560,10 +17727,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Mettler Toledo, Rainin, SevenExcellence, InMotion, XPR — เครื่องชั่งวิเคราะห์ 4-6 ตำแหน่ง, เครื่องไตเตรท Karl Fischer, เครื่องวัดความชื้น (Moisture Analyzer), pH/Ion Meter, เครื่องวัดจุดหลอมเหลว",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Mettler Toledo",
+            "Rainin",
+            "SevenExcellence",
+            "InMotion",
+            "XPR",
+            "เครื่องไตเตรทคาร์ลฟิชเชอร์"
+          ]
         }
       },
       {
@@ -17676,10 +17851,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Eppendorf, Mastercycler, CryoCube, Innova — ไมโครปิเปต Research Plus, เครื่องปั่นเหวี่ยงความเร็วสูง (Centrifuge 5425R), Thermal Cycler, ตู้แช่แข็ง CryoCube",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Eppendorf",
+            "Mastercycler",
+            "CryoCube",
+            "Innova",
+            "ไมโครปิเปตแบบปรับปริมาตรได้"
+          ]
         }
       },
       {
@@ -17793,10 +17975,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Molecular Devices, TA Instruments, Harvard Apparatus, Nanion, Qsonica — เครื่องมือสรีรวิทยาไฟฟ้าขั้นสูง (Patch Clamp), High-Throughput Screening (FLIPR, ImageXpress), เครื่องวิเคราะห์ความร้อน (DSC/TGA), Syringe Pump",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Molecular Devices",
+            "TA Instruments",
+            "Harvard Apparatus",
+            "Nanion",
+            "Qsonica",
+            "เครื่องปั๊มสารละลายแบบกระบอกฉีดยา"
+          ]
         }
       },
       {
@@ -17897,10 +18087,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Jeio Tech, Daihan, Lab Companion — ภาชนะทำแห้ง Desiccator, Friabilator, เครื่องกวนสารละลาย, ตู้ควบคุมอุณหภูมิและความชื้น",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Jeio Tech",
+            "Daihan",
+            "Lab Companion",
+            "อ่างน้ำควบคุมอุณหภูมิ",
+            "ตู้ควบคุมอุณหภูมิบ่มเชื้อพร้อมเขย่า",
+            "เครื่องอุ่นหลอดทดลอง"
+          ]
         }
       },
       {
@@ -18001,10 +18199,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Copley, Atago, Electrolab — เครื่องทดสอบเม็ดยาทางเภสัชกรรม (Hardness, Disintegration, Friability), Polarimeter, Refractometer",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Copley",
+            "Atago",
+            "Electrolab",
+            "เครื่องทดสอบการไหลของผงและแกรนูล",
+            "ชุดทดสอบความหนาแน่นของผงยา",
+            "เครื่องโพลารีมิเตอร์"
+          ]
         }
       },
       {
@@ -18106,10 +18312,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Laerdal, Fukuda Denshi, Little Anne, Resusci Anne — หุ่นจำลองทางการแพทย์ฝึกทักษะการช่วยชีวิต (CPR, AED Manikin), เครื่องตรวจคลื่นไฟฟ้าหัวใจ (ECG/EKG)",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Laerdal",
+            "Fukuda Denshi",
+            "Little Anne",
+            "Resusci Anne",
+            "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ",
+            "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ"
+          ]
         }
       },
       {
@@ -18201,10 +18415,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Agilent, BioTek, Seahorse, InfinityLab, Synergy H1 — HPLC, LC-MS, GC, GC-MS, เครื่องวัดเมแทบอลิซึมของเซลล์ (Seahorse XF Pro), Microplate Reader (BioTek Synergy)",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Agilent",
+            "BioTek",
+            "Seahorse",
+            "InfinityLab",
+            "Synergy H1",
+            "เครื่องอ่านปฏิกิริยาบนไมโครเพลท"
+          ]
         }
       },
       {
@@ -18307,10 +18529,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Revvity, PerkinElmer, Operetta CLS, Tri-Carb, Spectrum Two — High-Content Imaging (Operetta CLS), Liquid Scintillation Counter (Tri-Carb), Microplate Reader (EnSight/Victor), FTIR (Spectrum Two), DSC, ICP-MS",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Revvity",
+            "PerkinElmer",
+            "Operetta CLS",
+            "Tri-Carb",
+            "Spectrum Two"
+          ]
         }
       },
       {
@@ -18400,10 +18629,16 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Shimadzu, Rigaku, Erlab — โครมาโทกราฟี HPLC/GC Shimadzu, สเปกโตรสโกปี FTIR/UV-Vis, เครื่องชั่งวิเคราะห์, เครื่องวิเคราะห์อนุภาค",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Shimadzu",
+            "Rigaku",
+            "Erlab",
+            "เครื่องดูดจ่ายสารละลายอัตโนมัติ"
+          ]
         }
       },
       {
@@ -18494,10 +18729,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Pharma Test, Schmidt + Haensch, PTB311E, PTZ-S — เครื่องทดสอบเม็ดยา (Tablet Hardness, Disintegration, Friability), Polarimeter, เครื่องทดสอบการไหลของผง",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Pharma Test",
+            "Schmidt + Haensch",
+            "PTB311E",
+            "PTZ-S",
+            "เครื่องทดสอบการไหลของผงและแกรนูล",
+            "ชุดทดสอบความหนาแน่นของผงยา"
+          ]
         }
       },
       {
@@ -18599,10 +18842,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Eppendorf, YMC, NuAire, Research Plus — ไมโครปิเปต Eppendorf, ตู้แช่แข็ง -20°C/-80°C, แก๊สโครมาโทกราฟี GC, HPLC, ตู้บ่มเพาะเชื้อ",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Eppendorf",
+            "YMC",
+            "NuAire",
+            "Research Plus",
+            "ไมโครปิเปตแบบปรับปริมาตรได้",
+            "เครื่องดูดจ่ายสารละลายอัตโนมัติ"
+          ]
         }
       },
       {
@@ -18684,10 +18935,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Waters, ACQUITY UPLC, Arc HPLC, Xevo TQ, Oasis, Empower — โครมาโทกราฟีของเหลวความดันสูงพิเศษ (UPLC - ACQUITY), HPLC (Arc HPLC), LC-MS/MS, คอลัมน์และรีเอเจนต์",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Waters",
+            "ACQUITY UPLC",
+            "Arc HPLC",
+            "Xevo TQ",
+            "Oasis",
+            "โครมาโทกราฟีแบบของเหลวสมรรถนะสูงพิเศษ"
+          ]
         }
       },
       {
@@ -18767,10 +19026,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: ZEISS, LSM 900, Axio Observer, ZEN Software — กล้องจุลทรรศน์คอนโฟคอลเลเซอร์ (Confocal Laser Scanning Microscope LSM 900), กล้องจุลทรรศน์ฟลูออเรสเซนซ์ขั้นสูง, กล้องถ่ายภาพอิเล็กตรอน (SEM)",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "ZEISS",
+            "LSM 900",
+            "Axio Observer",
+            "ZEN Software",
+            "กล้องจุลทรรศน์หัวกลับ"
+          ]
         }
       },
       {
@@ -18838,8 +19104,8 @@
               "สินค้าใบเสนอราคา: กล้องจุลทรรศน์ Nikon"
             ],
             "source": "อีเมลใบเสนอราคา (CRA Outlook, ก.ย.–ต.ค. ๒๕๖๙)",
-            "products": "กล้องจุลทรรศน์ Nikon",
-            "other_channels": "Line 0816113415 · โทรสำนักงาน 02-653-8255 ต่อ 791 · sid@hollywood.co.th",
+            "products": "Microscope : Nikon (กล้องจุลทรรศน์ส่องกลับ Inverted Microscope Eclipse Ts2-FL, กล้องจุลทรรศน์วิจัยฟลูออเรสเซนซ์ Nikon, ระบบวิเคราะห์ภาพ NIS-Elements)",
+            "other_channels": "Line 0816113415 · โทรสำนักงาน 02-653-8255 ต่อ 791 · sid@hollywood.co.th · ข้อมูลจาก JM (ส่งเมลล์ TRUE, ตอบกลับ TRUE)",
             "note": "Line 0816113415 · โทรสำนักงาน 02-653-8255 ต่อ 791 · sid@hollywood.co.th"
           }
         ],
@@ -18869,10 +19135,30 @@
           "pdf_items": [
             "สินค้าใบเสนอราคา: กล้องจุลทรรศน์ Nikon"
           ],
-          "products": "กล้องจุลทรรศน์ Nikon",
+          "products": "Microscope : Nikon (กล้องจุลทรรศน์ส่องกลับ Inverted Microscope Eclipse Ts2-FL, กล้องจุลทรรศน์วิจัยฟลูออเรสเซนซ์ Nikon, ระบบวิเคราะห์ภาพดิจิทัล NIS-Elements)",
           "other_channels": "Line 0816113415 · โทรสำนักงาน 02-653-8255 ต่อ 791 · sid@hollywood.co.th",
-          "note": "Line 0816113415 · โทรสำนักงาน 02-653-8255 ต่อ 791 · sid@hollywood.co.th",
-          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (กล้องจุลทรรศน์ Nikon)"
+          "note": "คุณวรนุช กีรตินันท์ (บี) · Microscope : Nikon · Line 0816113415 · โทรสำนักงาน 02-653-8255 ต่อ 791 · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (กล้องจุลทรรศน์ Nikon)",
+          "status_y71": "ลำดับ 14 (คุณบี วรนุช · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล (Microscope : Nikon)",
+          "product_tags": [
+            "Nikon Instruments",
+            "Eclipse Ts2-FL",
+            "NIS-Elements",
+            "กล้องจุลทรรศน์หัวกลับ"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            14
+          ],
+          "coordinators": [
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 14 (คุณวรนุช กีรตินันท์ - บี | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE (Microscope : Nikon)"
         }
       },
       {
@@ -18951,10 +19237,16 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Rigaku, Hitachi, Netzsch — เครื่องวิเคราะห์ความร้อน DSC, TGA, Liquid Scintillation Counter, X-ray Spectrometer",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Rigaku",
+            "Hitachi",
+            "Netzsch",
+            "เครื่องวิเคราะห์ศักย์ซีตาและขนาดอนุภาค"
+          ]
         }
       },
       {
@@ -19034,10 +19326,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Sartorius, Cubis II, Arium Pro, Picus — เครื่องชั่งวิเคราะห์ 4-6 ตำแหน่ง, เครื่องผลิตน้ำบริสุทธิ์สูง (Arium), ระบบกรองสารชีวโมเลกุล, Bioreactor",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Sartorius",
+            "Cubis II",
+            "Arium Pro",
+            "Picus",
+            "เครื่องชั่งวิเคราะห์ (ทศนิยม 6 ตำแหน่ง)",
+            "เครื่องหาปริมาณความชื้น"
+          ]
         }
       },
       {
@@ -19127,10 +19427,15 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: LECO, Panasonic/PHCbi, Hanson — เครื่องวิเคราะห์ความชื้นและเถ้าอัตโนมัติ, ตู้แช่แข็งชีวการแพทย์, เครื่องวัดการละลายตัวยา",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "LECO",
+            "Panasonic/PHCbi",
+            "Hanson"
+          ]
         }
       },
       {
@@ -19201,10 +19506,18 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Oxford Nanopore, Curiosis, Miltenyi Biotec, Leica Biosystems, Lonza, Dolomite — เครื่องจัดลำดับดีเอ็นเอแบบพกพา (Oxford Nanopore MinION), เครื่องถ่ายภาพเซลล์มีชีวิต (Live Cell Imaging Celloger), คัดแยกเซลล์สนามแม่เหล็ก (MiniMACS), Microtome/Cryostat (Leica)",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Oxford Nanopore",
+            "Curiosis",
+            "Miltenyi Biotec",
+            "Leica Biosystems",
+            "Lonza",
+            "เครื่องนับจำนวนเซลล์อัตโนมัติ"
+          ]
         }
       },
       {
@@ -19273,10 +19586,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: BD Biosciences, BD FACSMelody, BD FACSLyric, BD FACSDiva — เครื่องแยกเซลล์ฟลูออเรสเซนต์ (FACS Sorter - FACSMelody, FACSAria), Flow Cytometer (BD FACSLyric), แอนติบอดีและสีย้อมเซลล์",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "BD Biosciences",
+            "BD FACSMelody",
+            "BD FACSLyric",
+            "BD FACSDiva",
+            "เครื่องตรวจวิเคราะห์เซลล์แบบอัตโนมัติ"
+          ]
         }
       },
       {
@@ -19345,10 +19665,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Cytiva, Thermo Fisher, Harvard Apparatus, ÄKTA — โครมาโทกราฟีโปรตีน FPLC/ÄKTA, สารเคมีวิจัย, เครื่องมือเตรียมตัวอย่างชีววิทยาศาสตร์, Syringe Pump",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Cytiva",
+            "Thermo Fisher",
+            "Harvard Apparatus",
+            "ÄKTA",
+            "เครื่องปั๊มสารละลายแบบกระบอกฉีดยา"
+          ]
         }
       },
       {
@@ -19416,10 +19743,16 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Esco, Nanotech, Hirayama — ตู้ดูดควันไอสารเคมี (Fume Hood), ตู้ชีวนิรภัย (BSC Class II), หม้อนึ่งฆ่าเชื้อ Autoclave, ห้องปลอดเชื้อ Clean Room",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Esco",
+            "Nanotech",
+            "Hirayama",
+            "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต"
+          ]
         }
       },
       {
@@ -19487,10 +19820,16 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: MAEP Tech, Tomoe, Yamato — ระบบวิศวกรรมห้องปฏิบัติการ, ระบบระบายอากาศตู้ดูดควัน, หม้อนึ่งฆ่าเชื้ออุตสาหกรรมและห้องปฏิบัติการ",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "MAEP Tech",
+            "Tomoe",
+            "Yamato",
+            "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต"
+          ]
         }
       },
       {
@@ -19511,16 +19850,17 @@
           "LookinBody"
         ],
         "name": "บริษัท อินบอดี้ (ประเทศไทย) จำกัด",
-        "tax_id": "0105500000000",
+        "tax_id": "0105558100253",
         "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
         "has_quote_history": false,
         "cra_territory": {
           "territory_name": "เขตสถาบันการแพทย์และสุขภาพ (ราชวิทยาลัยจุฬาภรณ์ / รพ.จุฬาภรณ์)",
           "sales_division": "ฝ่ายขายเครื่องมือแพทย์และสรีรวิทยาทางคลินิก (Medical & Academic Body Composition)",
-          "area_rep_hotline": "0-2105-4148, 0-2105-4149 ต่อ ฝ่ายขายโรงพยาบาลและสถาบันการศึกษา",
-          "sales_email_direct": "inbodythailand@inbody.com",
-          "line_id": "@inbodythailand",
-          "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายประจำราชวิทยาลัยจุฬาภรณ์ สำหรับเครื่องตรวจวัดองค์ประกอบร่างกาย InBody 770 / InBody 970'"
+          "area_rep_hotline": "090-961-0045",
+          "sales_email_direct": "sittichai@inbody.co.th",
+          "line_id": "0909610045 (คุณเบลล์ สิทธิชัย) / @inbodythailand",
+          "protocol": "ติดต่อคุณสิทธิชัย จงสมปรารถนา (เบลล์) โทร 090-961-0045 · อีเมล sittichai@inbody.co.th · ดูแลเครื่องวิเคราะห์องค์ประกอบของร่างกาย Body composition (ข้อมูลจาก SA · ได้รับข้อมูลแล้ว ✓)",
+          "rep_name": "คุณสิทธิชัย จงสมปรารถนา / Sittichai Chongsompratthana (เบลล์)"
         },
         "matched_items": [
           {
@@ -19543,27 +19883,66 @@
           "brand_primary": "#064e3b",
           "brand_accent": "#059669",
           "brand_guideline": "Pharmaceutical Technology & Clinical Brand — โทนสีเขียวมรกต-ทอง สื่อถึงมาตรฐาน GMP เภสัชอุตสาหการ การควบคุมคุณภาพยา และเภสัชบำบัด",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
+          "employee_name": "คุณสิทธิชัย จงสมปรารถนา (เบลล์ / Sittichai Chongsompratthana)",
+          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และผู้แทนฝ่ายขาย (Sales Specialist — ข้อมูลจาก SA)",
           "department": "ฝ่ายขายเครื่องมือแพทย์และสรีรวิทยาทางคลินิก (Medical & Academic Body Composition)",
-          "phone_direct": "0-2105-4148, 0-2105-4149 ต่อ ฝ่ายขายโรงพยาบาลและสถาบันการศึกษา",
+          "phone_direct": "090-961-0045",
           "phone_office": "0-2261-2680",
-          "email_direct": "inbodythailand@inbody.com",
+          "email_direct": "sittichai@inbody.co.th",
           "email_office": "info@inbody.co.th",
           "website": "https://www.inbody.co.th",
-          "line_id": "@inbodythailand",
+          "line_id": "0909610045 (คุณเบลล์ สิทธิชัย) / @inbodythailand",
           "address": "อาคารภิรัชทาวเวอร์ แอท เอ็มควอเทียร์ ชั้น 26 ถ.สุขุมวิท กรุงเทพฯ 10110",
-          "tax_id": "0105500000000",
+          "tax_id": "0105558100253",
           "is_pdf_rep": false,
           "is_email_rep": false,
-          "pdf_label": "",
-          "pdf_rows": 0,
-          "pdf_items": [],
-          "products": "",
+          "pdf_label": "InBody (Thailand)",
+          "pdf_rows": 1,
+          "pdf_items": [
+            "ลำดับ 16 (SA): ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง (Body composition — InBody 270S / 380 / 770 / BSM370)"
+          ],
+          "products": "Body composition : เครื่องตรวจวิเคราะห์องค์ประกอบของร่างกายและวัดความสูงระดับการแพทย์ (InBody 270S, InBody 380, InBody 770, BSM370, LookinBody)",
           "other_channels": "",
-          "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
-        }
+          "note": "คุณสิทธิชัย จงสมปรารถนา (เบลล์) โทร 090-961-0045 · sittichai@inbody.co.th · Body composition · ข้อมูลจาก SA (ได้รับข้อมูลแล้ว ✓)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 16 (SA · ได้รับข้อมูลแล้ว)",
+          "status_y71": "ลำดับ 16 (คุณเบลล์ สิทธิชัย · SA): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | ได้รับข้อมูลแล้ว ✓ (Body composition)",
+          "product_tags": [
+            "InBody",
+            "InBody 770",
+            "InBody 270",
+            "LookinBody"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            16
+          ],
+          "coordinators": [
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": true,
+          "summary": "ลำดับ 16 (คุณสิทธิชัย จงสมปรารถนา - เบลล์ | ข้อมูลจาก SA): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูลแล้ว TRUE (Body composition)"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณสิทธิชัย จงสมปรารถนา / Sittichai Chongsompratthana (เบลล์)",
+            "role": "ผู้เชี่ยวชาญผลิตภัณฑ์และผู้แทนฝ่ายขาย (Product & Sales Specialist — InBody Thailand · ข้อมูลจาก SA)",
+            "phone": "090-961-0045",
+            "email": "sittichai@inbody.co.th",
+            "pdf_label": "InBody (Thailand)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ลำดับ 16 (SA): ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง (Body composition — InBody 270S / 380 / 770 / BSM370)"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 16 (SA — ได้รับข้อมูลแล้ว)",
+            "products": "Body composition (เครื่องตรวจวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง InBody 270S, 380, 770, BSM370, LookinBody)",
+            "other_channels": "ข้อมูลจาก SA · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล TRUE",
+            "note": "ลำดับ 16 (SA): คุณสิทธิชัย (เบลล์) โทร 090-961-0045 · ดูแล Body composition · ส่งเมลล์แล้ว · ตอบกลับแล้ว · ได้รับข้อมูลแล้ว ✓"
+          }
+        ]
       },
       {
         "id": "adinstruments",
@@ -19631,10 +20010,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: ADInstruments, PowerLab, LabChart, Lt — ระบบบันทึกสัญญาณสรีรวิทยาไฟฟ้าการสอนและวิจัย (PowerLab, LabChart, EKG/EMG/EEG)",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "ADInstruments",
+            "PowerLab",
+            "LabChart",
+            "Lt",
+            "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ"
+          ]
         }
       },
       {
@@ -19692,10 +20078,17 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Merck Millipore, Sigma-Aldrich, Milli-Q, Supelco, Millicell — เครื่องวัดความต้านทานเซลล์ TEER (Millicell ERS 3.0), เครื่องผลิตน้ำบริสุทธิ์สูง (Milli-Q), ชุดกรองสเตอไรล์, สารเคมีเกรดวิจัยและฟาร์มา",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Merck Millipore",
+            "Sigma-Aldrich",
+            "Milli-Q",
+            "Supelco",
+            "Millicell"
+          ]
         }
       },
       {
@@ -19751,10 +20144,15 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Leica Biosystems, RM2255, Tungsten Carbide Blades — เครื่องตัดชิ้นเนื้อ Microtome แบบมอเตอร์ไฟฟ้า, ใบมีดทังสเตนคาร์ไบด์, เครื่องแช่เยือกแข็งตัดชิ้นเนื้อ (Cryostat)",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Leica Biosystems",
+            "RM2255",
+            "Tungsten Carbide Blades"
+          ]
         }
       },
       {
@@ -19810,10 +20208,15 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Waters, Jasco, Cecil — เครื่องมือโครมาโทกราฟี UPLC, HPLC, Polarimeter, เครื่องมือวิเคราะห์เคมีคลินิก",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Waters",
+            "Jasco",
+            "Cecil"
+          ]
         }
       },
       {
@@ -19869,10 +20272,15 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Develop Lab, Justrite, Haws — โต๊ะปฏิบัติการเคมี, ตู้เก็บสารเคมีทนไฟ, ตู้ดูดควันทนกรด-ด่าง, อุปกรณ์ล้างตาและฝักบัวฉุกเฉิน",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Develop Lab",
+            "Justrite",
+            "Haws"
+          ]
         }
       },
       {
@@ -19928,10 +20336,15 @@
           "pdf_label": "",
           "pdf_rows": 0,
           "pdf_items": [],
-          "products": "",
+          "products": "แบรนด์: Crystal, A&D, Kern — บริการสอบเทียบเครื่องมือวัด ISO/IEC 17025, จำหน่ายเครื่องชั่ง, ตู้อบลมร้อน, เครื่องวัดอุณหภูมิ",
           "other_channels": "",
           "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)"
+          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "product_tags": [
+            "Crystal",
+            "A&D",
+            "Kern"
+          ]
         }
       },
       {
@@ -19980,7 +20393,7 @@
               "ลำดับ 7: เตาให้ความร้อนพร้อมกวนสารละลาย (Hotplate Stirrer)"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
+            "products": "แบรนด์: AR/HPLC Chemicals, Pyrex / Duran Glassware, Lab Consumables, Basic Lab Instruments — จำหน่ายสารเคมีวิเคราะห์ เคมีภัณฑ์เกรดห้องปฏิบัติการ เครื่องแก้ววิทยาศาสตร์ และครุภัณฑ์พื้นฐานสำหรับปฏิบัติการเภสัชเคมีและเภสัชเวท",
             "other_channels": "",
             "note": "สำนักงาน 02-050-1515 (จากลายเซ็นอีเมลใบเสนอราคา QT690900141)"
           }
@@ -20020,10 +20433,16 @@
           "pdf_items": [
             "ลำดับ 7: เตาให้ความร้อนพร้อมกวนสารละลาย (Hotplate Stirrer)"
           ],
-          "products": "",
+          "products": "แบรนด์: AR/HPLC Chemicals, Pyrex / Duran Glassware, Lab Consumables, Basic Lab Instruments — จำหน่ายสารเคมีวิเคราะห์ เคมีภัณฑ์เกรดห้องปฏิบัติการ เครื่องแก้ววิทยาศาสตร์ และครุภัณฑ์พื้นฐานสำหรับปฏิบัติการเภสัชเคมีและเภสัชเวท",
           "other_channels": "",
           "note": "สำนักงาน 02-050-1515 (จากลายเซ็นอีเมลใบเสนอราคา QT690900141)",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (NP Chemical Supply (NP Chem) · 1 รายการ)"
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (NP Chemical Supply (NP Chem) · 1 รายการ)",
+          "product_tags": [
+            "AR/HPLC Chemicals",
+            "Pyrex / Duran Glassware",
+            "Lab Consumables",
+            "Basic Lab Instruments"
+          ]
         }
       },
       {
@@ -20075,7 +20494,7 @@
               "ลำดับ 15: หม้อนึ่งฆ่าเชื้อภายใต้แรงดันไอน้ำ (Autoclave)"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
+            "products": "แบรนด์: Memmert, Nabertherm, Hettich, IKA, Binder, Sturdy — นำเข้าและจำหน่ายเครื่องมือวิทยาศาสตร์พื้นฐานสำหรับห้องปฏิบัติการเภสัชกรรม เช่น ตู้อบลมร้อน (Oven), ตู้บ่มเชื้อ (Incubator), อ่างน้ำควบคุมอุณหภูมิ (Water Bath), เครื่องปั่นเหวี่ยง (Centrifuge), และเครื่องนึ่งฆ่าเชื้อ (Autoclave)",
             "other_channels": "",
             "note": "อีเมลผู้แทน thanyarat@pintertrade.com * · อีเมลฝ่ายขาย sales@pintertrade.com"
           }
@@ -20115,10 +20534,17 @@
           "pdf_items": [
             "ลำดับ 15: หม้อนึ่งฆ่าเชื้อภายใต้แรงดันไอน้ำ (Autoclave)"
           ],
-          "products": "",
+          "products": "แบรนด์: Memmert, Nabertherm, Hettich, IKA, Binder, Sturdy — นำเข้าและจำหน่ายเครื่องมือวิทยาศาสตร์พื้นฐานสำหรับห้องปฏิบัติการเภสัชกรรม เช่น ตู้อบลมร้อน (Oven), ตู้บ่มเชื้อ (Incubator), อ่างน้ำควบคุมอุณหภูมิ (Water Bath), เครื่องปั่นเหวี่ยง (Centrifuge), และเครื่องนึ่งฆ่าเชื้อ (Autoclave)",
           "other_channels": "",
           "note": "อีเมลผู้แทน thanyarat@pintertrade.com * · อีเมลฝ่ายขาย sales@pintertrade.com",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (P. Intertrade (Pintertrade) · 1 รายการ)"
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (P. Intertrade (Pintertrade) · 1 รายการ)",
+          "product_tags": [
+            "Memmert",
+            "Nabertherm",
+            "Hettich",
+            "IKA",
+            "Binder"
+          ]
         }
       },
       {
@@ -20144,15 +20570,70 @@
         "has_quote_history": true,
         "matched_items": [
           {
-            "item_th": "ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ / ชุดตรวจติดตามความดันโลหิต",
-            "item_en": "Basic Life Support (CPR) Manikin with ECG Monitor / Patient Monitoring Set",
-            "category": "รายการจัดซื้อ (๕๖ รายการหลัก)",
-            "folder": "203 / 204",
-            "brand_model": "Medical Simulation & Clinical Diagnostic Set",
+            "item_th": "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ",
+            "item_en": "ECG/EKG machine + ชุดคอมพิวเตอร์ + True online UPS",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 29 · NS)",
+            "folder": "183",
+            "brand_model": "ติดต่อผ่านคุณปลา (Line · 099-478-2641)",
             "budget": "แผนจัดซื้อปี ๗๑",
-            "requester": "คณะเภสัชศาสตร์ (สายเภสัชกรรมคลินิก)",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
             "match_type": "quote",
-            "match_label": "ผู้แทนติดต่อตรง (คุณปลา)"
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 29)"
+          },
+          {
+            "item_th": "ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง",
+            "item_en": "Body composition monitor + เซ็นเซอร์ความสูง + คอมพิวเตอร์ + สายวัด",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 30 · NS)",
+            "folder": "185",
+            "brand_model": "ติดต่อผ่านคุณปลา (Line · 099-478-2641)",
+            "budget": "แผนจัดซื้อปี ๗๑",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 30)"
+          },
+          {
+            "item_th": "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+            "item_en": "Practice IV injection arm",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 31 · NS)",
+            "folder": "186",
+            "brand_model": "ติดต่อผ่านคุณปลา (Line · 099-478-2641)",
+            "budget": "แผนจัดซื้อปี ๗๑",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 31)"
+          },
+          {
+            "item_th": "ชุดเครื่องตรวจติดตามความดันโลหิต",
+            "item_en": "Blood Pressure Monitor ติดแขน",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 32 · NS)",
+            "folder": "203",
+            "brand_model": "ติดต่อผ่านคุณปลา (Line · 099-478-2641)",
+            "budget": "แผนจัดซื้อปี ๗๑",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 32)"
+          },
+          {
+            "item_th": "ชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง",
+            "item_en": "Continuous Glucose Monitoring (CGM) ติดแขน",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 33 · NS)",
+            "folder": "203",
+            "brand_model": "ติดต่อผ่านคุณปลา (Line · 099-478-2641)",
+            "budget": "แผนจัดซื้อปี ๗๑",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 33)"
+          },
+          {
+            "item_th": "ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ",
+            "item_en": "Basic life saving (CPR, AED, choking) 6 ชุด + (EKG monitor 1 ชุด)",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 34 · NS)",
+            "folder": "204",
+            "brand_model": "ติดต่อผ่านคุณปลา (Line · 099-478-2641)",
+            "budget": "แผนจัดซื้อปี ๗๑",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 34)"
           }
         ],
         "contact_reps": [
@@ -20162,14 +20643,19 @@
             "phone": "099-478-2641",
             "email": "best_medical@hotmail.com",
             "pdf_label": "เบสท เมดิคอล (Best Medical)",
-            "pdf_rows": 1,
+            "pdf_rows": 6,
             "pdf_items": [
-              "ลำดับ 29: หุ่นจำลองทางการแพทย์และทักษะคลินิกเภสัชบำบัด (Clinical Simulation Models)"
+              "ลำดับ 29 (NS): ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ (ECG/EKG machine)",
+              "ลำดับ 30 (NS): ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง (Body composition monitor + เซ็นเซอร์ความสูง)",
+              "ลำดับ 31 (NS): หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ (Practice IV injection arm)",
+              "ลำดับ 32 (NS): ชุดเครื่องตรวจติดตามความดันโลหิต (Blood Pressure Monitor)",
+              "ลำดับ 33 (NS): ชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง (Continuous Glucose Monitoring — CGM)",
+              "ลำดับ 34 (NS): ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ (Basic life saving CPR/AED + EKG monitor)"
             ],
-            "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
-            "other_channels": "",
-            "note": "ดูแลหุ่นจำลองทางการแพทย์และทักษะคลินิกเภสัชบำบัด"
+            "source": "ข้อมูลติดต่อ บ.pdf & ตารางติดตามครุภัณฑ์ 71 ลำดับ 29–34 (NS)",
+            "products": "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ, ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง, หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ, ชุดเครื่องตรวจติดตามความดันโลหิต, ชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง, ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ",
+            "other_channels": "ติดต่อทาง Line · โทร 099-478-2641 (ในตารางลำดับ 29–34 ระบุ 099-478-2641 ถึง 2646) · ข้อมูลจาก NS (ติดต่อแล้ว TRUE)",
+            "note": "ลำดับ 29–34 (NS): คุณปลา โทร 099-478-2641 (ช่องทาง Line) · ดูแลครุภัณฑ์ทักษะคลินิก 6 รายการ · ติดต่อแล้ว รอตอบกลับ"
           }
         ],
         "cra_territory": {
@@ -20179,7 +20665,7 @@
           "area_rep_hotline": "099-478-2641",
           "sales_email_direct": "best_medical@hotmail.com",
           "line_id": "0994782641 (คุณปลา)",
-          "protocol": "ดูแลหุ่นจำลองทางการแพทย์และทักษะคลินิกเภสัชบำบัด"
+          "protocol": "ติดต่อคุณปลา โทร 099-478-2641 (ช่องทาง Line · ข้อมูลจาก NS) ดูแลครุภัณฑ์ทักษะคลินิกและบริบาลเภสัชกรรม 6 รายการ (ลำดับ 29–34)"
         },
         "bizcard": {
           "card_no": 39,
@@ -20203,14 +20689,46 @@
           "is_pdf_rep": true,
           "is_email_rep": false,
           "pdf_label": "เบสท เมดิคอล (Best Medical)",
-          "pdf_rows": 1,
+          "pdf_rows": 6,
           "pdf_items": [
-            "ลำดับ 29: หุ่นจำลองทางการแพทย์และทักษะคลินิกเภสัชบำบัด (Clinical Simulation Models)"
+            "ลำดับ 29 (NS): ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ (ECG/EKG machine)",
+            "ลำดับ 30 (NS): ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง (Body composition monitor + เซ็นเซอร์ความสูง)",
+            "ลำดับ 31 (NS): หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ (Practice IV injection arm)",
+            "ลำดับ 32 (NS): ชุดเครื่องตรวจติดตามความดันโลหิต (Blood Pressure Monitor)",
+            "ลำดับ 33 (NS): ชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง (Continuous Glucose Monitoring — CGM)",
+            "ลำดับ 34 (NS): ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ (Basic life saving CPR/AED + EKG monitor)"
           ],
-          "products": "",
+          "products": "1) ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ 2) ชุดเครื่องวิเคราะห์องค์ประกอบของร่างกายและวัดความสูง 3) หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ 4) ชุดเครื่องตรวจติดตามความดันโลหิต 5) ชุดเครื่องตรวจระดับน้ำตาลในเลือดแบบต่อเนื่อง 6) ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ",
           "other_channels": "",
-          "note": "ดูแลหุ่นจำลองทางการแพทย์และทักษะคลินิกเภสัชบำบัด",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (เบสท เมดิคอล (Best Medical) · 1 รายการ)"
+          "note": "คุณปลา โทร 099-478-2641 (ช่องทาง Line) · ข้อมูลจาก NS (ลำดับ 29–34 รวม 6 รายการครุภัณฑ์คลินิก) · ติดต่อแล้ว รอตอบกลับ",
+          "source_badge": "★ ข้อมูลติดต่อ บ.pdf & ตารางติดตามปี 71 (NS · 6 รายการ)",
+          "status_y71": "ลำดับ 29–34 (คุณปลา · NS · ช่องทาง Line): ติดต่อ/ส่งเมลล์แล้ว ✓ (6 รายการ) | รอตอบกลับ | รอรับข้อมูล",
+          "product_tags": [
+            "Clinical Training Models",
+            "CPR Manikins",
+            "Patient Monitors",
+            "Medical Diagnostic Devices",
+            "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ",
+            "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "coordinators": [
+            "NS"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "ลำดับ 29–34 (คุณปลา | ข้อมูลจาก NS · ช่องทาง Line): ติดต่อแล้ว TRUE · ตอบกลับ FALSE · ได้รับข้อมูล FALSE (รวม 6 รายการครุภัณฑ์ทักษะคลินิก)"
         }
       },
       {
@@ -20259,7 +20777,7 @@
               "ลำดับ 26: เครื่องมือพื้นฐานและอุปกรณ์ห้องปฏิบัติการเภสัชศาสตร์ศึกษาภัณฑ์"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
+            "products": "แบรนด์: Anatomical Models, Educational Microscopes, Lab Glassware, Basic Science Kits — จำหน่ายหุ่นจำลองอวัยวะมนุษย์และสรีรวิทยา เครื่องแก้ววิทยาศาสตร์ และครุภัณฑ์พื้นฐานสำหรับปฏิบัติการกายวิภาคศาสตร์ สรีรวิทยา และเภสัชเวท",
             "other_channels": "",
             "note": "ยังไม่มีอีเมล · ติดต่อทางโทรศัพท์ 02-417-7280, 02-417-7281"
           }
@@ -20299,10 +20817,16 @@
           "pdf_items": [
             "ลำดับ 26: เครื่องมือพื้นฐานและอุปกรณ์ห้องปฏิบัติการเภสัชศาสตร์ศึกษาภัณฑ์"
           ],
-          "products": "",
+          "products": "แบรนด์: Anatomical Models, Educational Microscopes, Lab Glassware, Basic Science Kits — จำหน่ายหุ่นจำลองอวัยวะมนุษย์และสรีรวิทยา เครื่องแก้ววิทยาศาสตร์ และครุภัณฑ์พื้นฐานสำหรับปฏิบัติการกายวิภาคศาสตร์ สรีรวิทยา และเภสัชเวท",
           "other_channels": "",
           "note": "ยังไม่มีอีเมล · ติดต่อทางโทรศัพท์ 02-417-7280, 02-417-7281",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (จรัสชัย · 1 รายการ)"
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (จรัสชัย · 1 รายการ)",
+          "product_tags": [
+            "Anatomical Models",
+            "Educational Microscopes",
+            "Lab Glassware",
+            "Basic Science Kits"
+          ]
         }
       },
       {
@@ -20352,7 +20876,7 @@
               "ลำดับ 18: เครื่องวัดการดูดกลืนแสง UV-Vis Spectrophotometer"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
+            "products": "แบรนด์: Lab Companion (Jeio Tech), Daihan Scientific, NUVE, WiseCube, WiseStir — ตัวแทนจำหน่ายเครื่องมือวิทยาศาสตร์พื้นฐานและควบคุมอุณหภูมิ เช่น ตู้บ่มเชื้อพร้อมเขย่า (Shaking Incubator), อ่างน้ำควบคุมอุณหภูมิ (Water Bath), ตู้อบลมร้อน, ตู้แช่แข็ง และเครื่องเขย่าสารละลาย",
             "other_channels": "",
             "note": "ดูแลเครื่องวัดการดูดกลืนแสง UV-Vis Spectrophotometer"
           }
@@ -20392,10 +20916,17 @@
           "pdf_items": [
             "ลำดับ 18: เครื่องวัดการดูดกลืนแสง UV-Vis Spectrophotometer"
           ],
-          "products": "",
+          "products": "แบรนด์: Lab Companion (Jeio Tech), Daihan Scientific, NUVE, WiseCube, WiseStir — ตัวแทนจำหน่ายเครื่องมือวิทยาศาสตร์พื้นฐานและควบคุมอุณหภูมิ เช่น ตู้บ่มเชื้อพร้อมเขย่า (Shaking Incubator), อ่างน้ำควบคุมอุณหภูมิ (Water Bath), ตู้อบลมร้อน, ตู้แช่แข็ง และเครื่องเขย่าสารละลาย",
           "other_channels": "",
           "note": "ดูแลเครื่องวัดการดูดกลืนแสง UV-Vis Spectrophotometer",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Worldwidetrade · 1 รายการ)"
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Worldwidetrade · 1 รายการ)",
+          "product_tags": [
+            "Lab Companion (Jeio Tech)",
+            "Daihan Scientific",
+            "NUVE",
+            "WiseCube",
+            "WiseStir"
+          ]
         }
       },
       {
@@ -20410,6 +20941,7 @@
         "email": "wanwanat@histocenter.com",
         "specialties": "ผู้เชี่ยวชาญเฉพาะทางด้านเครื่องมือเตรียมชิ้นเนื้อทางพยาธิวิทยาและเนื้อเยื่อกระดูก (Histology & Histopathology): เครื่องเตรียมชิ้นเนื้ออัตโนมัติ (Histology Tissue Processor), เครื่องตัดชิ้นเนื้ออัตโนมัติแบบมอเตอร์ (Motorized Microtome), เครื่องหล่อพาราฟิน และมีดตัดชิ้นเนื้อ",
         "brands": [
+          "Leica Microsystems",
           "SLEE Medical",
           "Dakewe",
           "Sakura",
@@ -20457,7 +20989,7 @@
         ],
         "contact_reps": [
           {
-            "name": "คุณ Wanwanat (วรรณวนัช)",
+            "name": "คุณวรรณวนัช (ปอย / Wanwanat)",
             "role": "ผู้แทนขายสายตรง (Direct Sales Representative — HistoCenter)",
             "phone": "061-385-3332",
             "email": "wanwanat@histocenter.com",
@@ -20468,19 +21000,19 @@
               "ลำดับ 11: ตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet / Laminar Flow)"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
-            "other_channels": "",
-            "note": "ดูแลตู้ดูดควันพิษ (Fume Hood) และตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet) 2 รายการ"
+            "products": "Microscope : Leica, ตู้ดูดควันพิษ (Fume Hood), ตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet / Laminar Flow), เครื่องเตรียมชิ้นเนื้อและตัดชิ้นเนื้ออัตโนมัติ (Histology & Microtome)",
+            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 15 (JM): คุณวรรณวนัช (ปอย) · ดูแล Microscope : Leica, ตู้ดูดควันพิษ และตู้ชีวนิรภัย · ส่งเมลล์และตอบกลับแล้ว"
           }
         ],
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
           "sales_division": "ผู้แทนขายสายตรง (Direct Sales Representative — HistoCenter)",
-          "rep_name": "คุณ Wanwanat (วรรณวนัช)",
+          "rep_name": "คุณวรรณวนัช (ปอย / Wanwanat)",
           "area_rep_hotline": "061-385-3332",
           "sales_email_direct": "wanwanat@histocenter.com",
-          "line_id": "0613853332 (คุณ Wanwanat)",
-          "protocol": "ดูแลตู้ดูดควันพิษ (Fume Hood) และตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet) 2 รายการ"
+          "line_id": "0613853332 (คุณปอย วรรณวนัช)",
+          "protocol": "ดูแล Microscope : Leica, ตู้ดูดควันพิษ (Fume Hood), ตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet) และเครื่องมือพยาธิวิทยา (ข้อมูลจาก JM · ส่งเมลล์และตอบกลับแล้ว)"
         },
         "bizcard": {
           "card_no": 42,
@@ -20490,7 +21022,7 @@
           "brand_primary": "#134e4a",
           "brand_accent": "#0d9488",
           "brand_guideline": "HistoCenter Laboratory Engineering — โทนสีเขียวอมฟ้า (Teal)-เงิน สื่อถึงวิศวกรรมความปลอดภัยห้องปฏิบัติการ พยาธิวิทยา และตู้ชีวนิรภัยมาตรฐานสากล",
-          "employee_name": "คุณ Wanwanat (วรรณวนัช)",
+          "employee_name": "คุณวรรณวนัช (ปอย / Wanwanat)",
           "job_title": "ผู้แทนขายสายตรง (Direct Sales Representative — HistoCenter)",
           "department": "ผู้แทนขายสายตรง (Direct Sales Representative — HistoCenter)",
           "phone_direct": "061-385-3332",
@@ -20498,7 +21030,7 @@
           "email_direct": "wanwanat@histocenter.com",
           "email_office": "wanwanat@histocenter.com",
           "website": "https://www.histocenter.co.th",
-          "line_id": "0613853332 (คุณ Wanwanat)",
+          "line_id": "0613853332 (คุณปอย วรรณวนัช)",
           "address": "เขตวัฒนา กรุงเทพมหานคร 10110",
           "tax_id": "0105539095454",
           "is_pdf_rep": true,
@@ -20509,10 +21041,31 @@
             "ลำดับ 10: ตู้ดูดควันพิษ (Fume Hood)",
             "ลำดับ 11: ตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet / Laminar Flow)"
           ],
-          "products": "",
+          "products": "Microscope : Leica, ตู้ดูดควันพิษ (Fume Hood), ตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet), เครื่องเตรียมชิ้นเนื้อและตัดชิ้นเนื้ออัตโนมัติ (SLEE, Dakewe, Sakura)",
           "other_channels": "",
-          "note": "ดูแลตู้ดูดควันพิษ (Fume Hood) และตู้ปลอดเชื้อชีวนิรภัย (Biosafety Cabinet) 2 รายการ",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (HistoCenter · 2 รายการ)"
+          "note": "คุณวรรณวนัช (ปอย) · Microscope : Leica, ตู้ดูดควันพิษ (Fume Hood) และตู้ชีวนิรภัย (BSC) · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (HistoCenter · 2 รายการ)",
+          "status_y71": "ลำดับ 15 (คุณปอย วรรณวนัช · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล (Microscope : Leica)",
+          "product_tags": [
+            "Leica Microsystems",
+            "SLEE Medical",
+            "Dakewe",
+            "Sakura",
+            "Histo-Line Laboratories"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            15
+          ],
+          "coordinators": [
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 15 (คุณวรรณวนัช - ปอย | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE (Microscope : Leica)"
         }
       },
       {
@@ -20553,7 +21106,7 @@
         ],
         "contact_reps": [
           {
-            "name": "คุณอภิชญา (Apichaya)",
+            "name": "คุณอภิชญา วงษ์ศา (ฟิว)",
             "role": "ผู้แทนขายสายตรง (Direct Sales Representative — Biomedia)",
             "phone": "086-395-5985",
             "email": "aphitchaya.w@biomediaholdings.com",
@@ -20563,19 +21116,19 @@
               "ลำดับ 17: เครื่องเพิ่มปริมาณสารพันธุกรรม (PCR / Real-Time qPCR & Molecular Biology)"
             ],
             "source": "ข้อมูลติดต่อ บ.pdf",
-            "products": "",
-            "other_channels": "",
-            "note": "ดูแลเครื่องเพิ่มปริมาณสารพันธุกรรม PCR / qPCR และอณูชีววิทยา"
+            "products": "Orbital Shaker อื่น ๆ, เครื่องเพิ่มปริมาณสารพันธุกรรม (PCR / Real-Time qPCR), ชุดแยกสารพันธุกรรมด้วยไฟฟ้า (Gel Electrophoresis), เครื่องปั่นแตกเซลล์ (FastPrep)",
+            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ FALSE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 13 (JM): คุณอภิชญา วงษ์ศา (ฟิว) · ดูแล Orbital Shaker อื่น ๆ และ PCR/qPCR · ส่งเมลล์แล้ว"
           }
         ],
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
           "sales_division": "ผู้แทนขายสายตรง (Direct Sales Representative — Biomedia)",
-          "rep_name": "คุณอภิชญา (Apichaya)",
+          "rep_name": "คุณอภิชญา วงษ์ศา (ฟิว)",
           "area_rep_hotline": "086-395-5985",
           "sales_email_direct": "aphitchaya.w@biomediaholdings.com",
-          "line_id": "0863955985 (คุณอภิชญา)",
-          "protocol": "ดูแลเครื่องเพิ่มปริมาณสารพันธุกรรม PCR / qPCR และอณูชีววิทยา"
+          "line_id": "0863955985 (คุณฟิว อภิชญา)",
+          "protocol": "ดูแล Orbital Shaker, เครื่องเพิ่มปริมาณสารพันธุกรรม PCR / qPCR และเครื่องมืออณูชีววิทยา (ข้อมูลจาก JM · ส่งเมลล์แล้ว)"
         },
         "bizcard": {
           "card_no": 43,
@@ -20585,7 +21138,7 @@
           "brand_primary": "#1e1b4b",
           "brand_accent": "#4f46e5",
           "brand_guideline": "Biomedia Holdings Identity — โทนสีน้ำเงินอินดิโก-ฟ้า สื่อถึงนวัตกรรมอณูชีววิทยา พันธุศาสตร์ และการวินิจฉัยระดับโมเลกุล",
-          "employee_name": "คุณอภิชญา (Apichaya)",
+          "employee_name": "คุณอภิชญา วงษ์ศา (ฟิว)",
           "job_title": "ผู้แทนขายสายตรง (Direct Sales Representative — Biomedia)",
           "department": "ผู้แทนขายสายตรง (Direct Sales Representative — Biomedia)",
           "phone_direct": "086-395-5985",
@@ -20593,7 +21146,7 @@
           "email_direct": "aphitchaya.w@biomediaholdings.com",
           "email_office": "aphitchaya.w@biomediaholdings.com",
           "website": "https://www.biomedia.co.th",
-          "line_id": "0863955985 (คุณอภิชญา)",
+          "line_id": "0863955985 (คุณฟิว อภิชญา)",
           "address": "86/5-8 ซอยงามวงศ์วาน 27 ถนนงามวงศ์วาน ต.บางเขน อ.เมืองนนทบุรี จ.นนทบุรี 11000",
           "tax_id": "0105546087851",
           "is_pdf_rep": true,
@@ -20603,86 +21156,119 @@
           "pdf_items": [
             "ลำดับ 17: เครื่องเพิ่มปริมาณสารพันธุกรรม (PCR / Real-Time qPCR & Molecular Biology)"
           ],
-          "products": "",
+          "products": "Orbital Shaker อื่น ๆ, เครื่องเพิ่มปริมาณสารพันธุกรรม (PCR / Real-Time qPCR), ชุดแยกสารพันธุกรรมด้วยไฟฟ้า (Gel Electrophoresis), Tissue Homogenizer (FastPrep)",
           "other_channels": "",
-          "note": "ดูแลเครื่องเพิ่มปริมาณสารพันธุกรรม PCR / qPCR และอณูชีววิทยา",
-          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Biomedia · 1 รายการ)"
+          "note": "คุณอภิชญา วงษ์ศา (ฟิว) · ดูแล Orbital Shaker อื่น ๆ และเครื่อง PCR / qPCR · ข้อมูลจาก JM (ส่งเมลล์แล้ว)",
+          "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Biomedia · 1 รายการ)",
+          "status_y71": "ลำดับ 13 (คุณฟิว อภิชญา · JM): ส่งเมลล์ ✓ | รอตอบกลับ | รอรับข้อมูล (Orbital Shaker อื่น ๆ)",
+          "product_tags": [
+            "Corning",
+            "Axygen",
+            "MP Biomedicals (FastPrep)",
+            "Cleaver Scientific",
+            "Major Science"
+          ]
+        },
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            13
+          ],
+          "coordinators": [
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "ลำดับ 13 (คุณอภิชญา วงษ์ศา - ฟิว | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ FALSE · ได้รับข้อมูล FALSE (Orbital Shaker อื่น ๆ)"
         }
       },
       {
         "id": "fortis",
-        "short_name": "Fortis Trading",
+        "short_name": "FORTIS TRADING CO., LTD.",
         "category_id": "pharma",
         "category_name": "เภสัชวิทยา & ทดสอบยา",
         "is_authorized_dealer": false,
-        "address": "9, 11 ซ.เพชรเกษม 48 แยก 4-7 แขวงบางด้วน เขตภาษีเจริญ กรุงเทพฯ 10160",
-        "tel": "02-869-6803",
-        "website": "http://fortistrading.co.th",
-        "email": "sales@fortistrading.co.th",
-        "specialties": "PowerLab, Spirometer, หุ่นจำลองทางกายวิภาค (ตามใบเสนอราคาที่ได้รับ)",
-        "brands": [],
+        "address": "9, 11 ซอยเพชรเกษม 48 แยก 4-7 แขวงบางด้วน เขตภาษีเจริญ กรุงเทพฯ 10160 (9,11 Soi Phetkasem 48 Yaek 4-7 Bangduan Pasricharoen Bangkok 10160)",
+        "tel": "0-2869-6803, 08-7486-0008",
+        "website": "http://www.fortistrading.co.th",
+        "email": "fortis.th@gmail.com",
+        "specialties": "ชุดเครื่องบันทึกและวิเคราะห์สัญญาณทางสรีรวิทยา (PowerLab PLC01/L8), เครื่องวัดอากาศหายใจ (Spirometer), หุ่นจำลองทางกายวิภาค (ตามใบเสนอราคา FQ69210 และ FQ69210-1 วันที่ 10 ก.ย. 2569)",
+        "brands": [
+          "ADInstruments",
+          "PowerLab"
+        ],
         "name": "บริษัท ฟอร์ทิส เทรดดิ้ง จำกัด",
-        "tax_id": "",
-        "egp_status": "ยังไม่ตรวจสอบ",
+        "tax_id": "0105552076469",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
         "has_quote_history": true,
         "matched_items": [],
         "contact_reps": [
           {
-            "name": "คุณยันตนกร มั่นคง (Yantanakorn Mankhong)",
-            "role": "ผู้แทนขายเครื่องมือวิจัยและสรีรวิทยา (Sales Executive — Fortis Trading)",
+            "name": "คุณยันทนากร มั่นคง (YANTANAKORN MANKHON)",
+            "role": "ผู้เชี่ยวชาญฝ่ายขาย (Sales : Specialist — FORTIS TRADING CO., LTD.)",
             "phone": "099-131-0007",
             "email": "fortis.th@gmail.com",
             "pdf_label": "Fortis Trading",
             "pdf_rows": 3,
             "pdf_items": [
-              "สินค้าใบเสนอราคา: PowerLab, Spirometer, หุ่นจำลองกายวิภาค"
+              "ใบเสนอราคา FQ69210 (10 ก.ย. 2569): ชุดเครื่องบันทึกและวิเคราะห์สัญญาณทางสรีรวิทยา ควบคุมการทำงานโปรแกรมผ่านคอมพิวเตอร์ (PLC01/L8, Bio Amp FE231/CS, Spirometer Pod ML311 ฯลฯ รวม 15 รายการย่อย) จำนวน 1 ชุด · 1,402,000.00 บาท (รวม VAT 7% · ยืนราคาถึงงบประมาณปี 2571 · ส่งภายใน 150 วัน · รับประกัน 2 ปี)",
+              "ใบเสนอราคา FQ69210-1 (10 ก.ย. 2569): เครื่องวัดอากาศหายใจ จำนวน 6 ชุด × 129,000.00 = 774,000.00 บาท (รวม VAT 7% · ยืนราคาถึง 30 ก.ย. 2570 · ส่งภายใน 150 วัน · รับประกัน 1 ปี)",
+              "สินค้าใบเสนอราคาอื่น: หุ่นจำลองกายวิภาค"
             ],
             "source": "อีเมลใบเสนอราคา (CRA Outlook, ก.ย.–ต.ค. ๒๕๖๙)",
-            "products": "PowerLab, Spirometer, หุ่นจำลองกายวิภาค",
-            "other_channels": "sales@fortistrading.co.th · Line 099-131-0007",
-            "note": "sales@fortistrading.co.th · Line 099-131-0007"
+            "products": "ชุดเครื่องบันทึกสัญญาณสรีรวิทยา PowerLab (1 ชุด · 1,402,000 บาท), เครื่องวัดอากาศหายใจ (6 ชุด · 774,000 บาท), หุ่นจำลองกายวิภาค",
+            "other_channels": "ID LINE: ball222333 · โทรสำนักงาน 0-2869-6803, 08-7486-0008 · แฟกซ์ 0-2869-6814 · ผู้อนุมัติ: พินทร์นริน โกมลบุตร",
+            "note": "ใบเสนอราคา FQ69210 (1.402 ล้านบาท) และ FQ69210-1 (774,000 บาท) ลว. 10 ก.ย. 2569 · ID LINE: ball222333 · ผู้อนุมัติ: คุณพินทร์นริน โกมลบุตร"
           }
         ],
         "bizcard": {
           "card_no": 44,
           "company_th": "บริษัท ฟอร์ทิส เทรดดิ้ง จำกัด",
-          "company_en": "Fortis Trading",
+          "company_en": "FORTIS TRADING CO., LTD.",
           "logo_monogram": "FTS",
-          "brand_primary": "#064e3b",
-          "brand_accent": "#10b981",
-          "brand_guideline": "Fortis Trading Medical & Physiology Identity — โทนสีเขียวมรกต-กรมท่า สื่อถึงผู้เชี่ยวชาญระบบสรีรวิทยา PowerLab, Spirometer และหุ่นจำลองทางการแพทย์",
-          "employee_name": "คุณยันตนกร มั่นคง (Yantanakorn Mankhong)",
-          "job_title": "ผู้แทนขายเครื่องมือวิจัยและสรีรวิทยา (Sales Executive — Fortis Trading)",
-          "department": "ผู้แทนขายเครื่องมือวิจัยและสรีรวิทยา (Sales Executive — Fortis Trading)",
+          "brand_primary": "#1e3a8a",
+          "brand_accent": "#dc2626",
+          "brand_guideline": "FORTIS TRADING Corporate Identity — โทนสีน้ำเงิน-แดงตามโลโก้ FORTIS สื่อถึงผู้เชี่ยวชาญระบบบันทึกสัญญาณสรีรวิทยา (PowerLab), เครื่องวัดอากาศหายใจ (Spirometer) และหุ่นจำลองทางการแพทย์",
+          "employee_name": "คุณยันทนากร มั่นคง (YANTANAKORN MANKHON)",
+          "job_title": "ผู้เชี่ยวชาญฝ่ายขาย (Sales : Specialist)",
+          "department": "ฝ่ายขายเครื่องมือวิจัยและสรีรวิทยา (ผู้อนุมัติใบเสนอราคา: คุณพินทร์นริน โกมลบุตร)",
           "phone_direct": "099-131-0007",
-          "phone_office": "02-869-6803",
+          "phone_office": "0-2869-6803, 08-7486-0008",
           "email_direct": "fortis.th@gmail.com",
-          "email_office": "sales@fortistrading.co.th",
-          "website": "http://fortistrading.co.th",
-          "line_id": "099-131-0007",
-          "address": "9, 11 ซ.เพชรเกษม 48 แยก 4-7 แขวงบางด้วน เขตภาษีเจริญ กรุงเทพฯ 10160",
-          "tax_id": "-",
+          "email_office": "fortis.th@gmail.com",
+          "website": "http://www.fortistrading.co.th",
+          "line_id": "ball222333",
+          "address": "9, 11 ซอยเพชรเกษม 48 แยก 4-7 แขวงบางด้วน เขตภาษีเจริญ กรุงเทพฯ 10160 (9,11 Soi Phetkasem 48 Yaek 4-7 Bangduan Pasricharoen Bangkok 10160)",
+          "tax_id": "0105552076469",
           "is_pdf_rep": false,
           "is_email_rep": true,
           "pdf_label": "Fortis Trading",
           "pdf_rows": 3,
           "pdf_items": [
-            "สินค้าใบเสนอราคา: PowerLab, Spirometer, หุ่นจำลองกายวิภาค"
+            "ใบเสนอราคา FQ69210 (10 ก.ย. 2569): ชุดเครื่องบันทึกและวิเคราะห์สัญญาณทางสรีรวิทยา ควบคุมการทำงานโปรแกรมผ่านคอมพิวเตอร์ (PLC01/L8, Bio Amp FE231/CS, Spirometer Pod ML311 ฯลฯ รวม 15 รายการย่อย) จำนวน 1 ชุด · 1,402,000.00 บาท (รวม VAT 7% · ยืนราคาถึงงบประมาณปี 2571 · ส่งภายใน 150 วัน · รับประกัน 2 ปี)",
+            "ใบเสนอราคา FQ69210-1 (10 ก.ย. 2569): เครื่องวัดอากาศหายใจ จำนวน 6 ชุด × 129,000.00 = 774,000.00 บาท (รวม VAT 7% · ยืนราคาถึง 30 ก.ย. 2570 · ส่งภายใน 150 วัน · รับประกัน 1 ปี)",
+            "สินค้าใบเสนอราคาอื่น: หุ่นจำลองกายวิภาค"
           ],
-          "products": "PowerLab, Spirometer, หุ่นจำลองกายวิภาค",
-          "other_channels": "sales@fortistrading.co.th · Line 099-131-0007",
-          "note": "sales@fortistrading.co.th · Line 099-131-0007",
-          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (PowerLab, Spirometer, หุ่นจำลองกายวิภาค)"
+          "products": "ชุดเครื่องบันทึกสัญญาณสรีรวิทยา PowerLab (1 ชุด · 1,402,000 บาท), เครื่องวัดอากาศหายใจ (6 ชุด · 774,000 บาท), หุ่นจำลองกายวิภาค",
+          "other_channels": "ID LINE: ball222333 · โทรสำนักงาน 0-2869-6803, 08-7486-0008 · แฟกซ์ 0-2869-6814 · ผู้อนุมัติ: พินทร์นริน โกมลบุตร",
+          "note": "ใบเสนอราคา FQ69210 (1.402 ล้านบาท) และ FQ69210-1 (774,000 บาท) ลว. 10 ก.ย. 2569 · ID LINE: ball222333 · ผู้อนุมัติ: คุณพินทร์นริน โกมลบุตร",
+          "source_badge": "✉️ ใบเสนอราคา FQ69210 & FQ69210-1 (10 ก.ย. 69)",
+          "product_tags": [
+            "ADInstruments",
+            "PowerLab"
+          ]
         },
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
-          "sales_division": "ผู้แทนขายเครื่องมือวิจัยและสรีรวิทยา (Sales Executive — Fortis Trading)",
-          "rep_name": "คุณยันตนกร มั่นคง (Yantanakorn Mankhong)",
+          "sales_division": "ผู้เชี่ยวชาญฝ่ายขาย (Sales : Specialist — FORTIS TRADING)",
+          "rep_name": "คุณยันทนากร มั่นคง (YANTANAKORN MANKHON)",
           "area_rep_hotline": "099-131-0007",
           "sales_email_direct": "fortis.th@gmail.com",
-          "line_id": "099-131-0007",
-          "protocol": "sales@fortistrading.co.th · Line 099-131-0007"
-        }
+          "line_id": "ball222333",
+          "protocol": "ใบเสนอราคา FQ69210 (ชุดบันทึกสัญญาณสรีรวิทยา 1,402,000 บาท) และ FQ69210-1 (เครื่องวัดอากาศหายใจ 6 ชุด 774,000 บาท) · ID LINE: ball222333"
+        },
+        "fax": "0-2869-6814"
       },
       {
         "id": "prima-sci",
@@ -20747,7 +21333,8 @@
           "products": "Millicell ERS 3.0 (TEER)",
           "other_channels": "Tel/Line 097-959-8255",
           "note": "Tel/Line 097-959-8255",
-          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (Millicell ERS 3.0 (TEER))"
+          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (Millicell ERS 3.0 (TEER))",
+          "product_tags": []
         },
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
@@ -20822,7 +21409,8 @@
           "products": "กล้องจุลทรรศน์ OPTIKA",
           "other_channels": "Line @bettersyndicate",
           "note": "Line @bettersyndicate",
-          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (กล้องจุลทรรศน์ OPTIKA)"
+          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (กล้องจุลทรรศน์ OPTIKA)",
+          "product_tags": []
         },
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
@@ -20897,7 +21485,8 @@
           "products": "เครื่องวัดอากาศหายใจ (Spirometry)",
           "other_channels": "สำนักงาน 02-611-6500 · สายตรง 089-499-1005",
           "note": "สำนักงาน 02-611-6500 · สายตรง 089-499-1005",
-          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (เครื่องวัดอากาศหายใจ (Spirometry))"
+          "source_badge": "✉️ ผู้แทนจากอีเมลใบเสนอราคา CRA Outlook (เครื่องวัดอากาศหายใจ (Spirometry))",
+          "product_tags": []
         },
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
@@ -20906,6 +21495,1378 @@
           "area_rep_hotline": "087-544-9499",
           "sales_email_direct": "natthawan@prapatsorn.co.th",
           "protocol": "สำนักงาน 02-611-6500 · สายตรง 089-499-1005"
+        }
+      },
+      {
+        "id": "upright-simulation",
+        "short_name": "อัพไรท์ ซิมมูเลชั่น (Upright Simulation Co., Ltd.)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "address": "585 หมู่บ้านกรีนวัลเลย์ ซอย 5/6 ถนนเทพรัตน กม.15 ตำบลบางโฉลง อำเภอบางพลี จังหวัดสมุทรปราการ 10540",
+        "tel": "02-130-7671-4",
+        "fax": "02-130-7674",
+        "website": "https://www.uprightsimulation.co.th",
+        "email": "sales_tu@upright-healthcare.co.th",
+        "specialties": "หุ่นจำลองกายวิภาคและระบบกล้ามเนื้อ แบรนด์ 3B Scientific (3B SMART ANATOMY · Musculature Models เช่น Life-Size Male Muscle Figure 37-part รหัส M-1001235 พร้อม NFC App), หุ่นจำลองทางการแพทย์ฝึกทักษะทางคลินิก (IV Arm, CPR/AED)",
+        "brands": [
+          "3B Scientific",
+          "3B SMART ANATOMY",
+          "Kyoto Kagaku",
+          "Gaumard",
+          "Simbionix"
+        ],
+        "name": "บริษัท อัพไรท์ ซิมมูเลชั่น จำกัด",
+        "tax_id": "0115556021987",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายหุ่นจำลองทางการแพทย์ (Sales Representative — Upright Simulation)",
+          "rep_name": "คุณสิทธิเดช พึ่งเดช (Sittidech) / คุณเปา (Pao)",
+          "area_rep_hotline": "092-618-6446",
+          "sales_email_direct": "sales_tu@upright-healthcare.co.th",
+          "line_id": "@uprightsimulation / คุณเปา (ติดต่อทาง Line — ข้อมูลจาก NS)",
+          "protocol": "1) คุณสิทธิเดช พึ่งเดช โทร 092-618-6446 (sales_tu@upright-healthcare.co.th · 3B Scientific) 2) คุณเปา (ติดต่อทาง Line · ข้อมูลจาก NS ลำดับ 35–36: ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานฯ และ หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ)"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคและระบบกล้ามเนื้อขนาดเท่าคนจริง 37 ชิ้นส่วน (3B Scientific Musculature Models)",
+            "item_en": "3B SMART ANATOMY — Life-Size Male Muscle Figure, 37-part (รหัส M-1001235 · สูง 180 cm, 180×110×50 cm, 53 kg พร้อม NFC App)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "3B Scientific (รหัส M-1001235 · Life-Size Male Muscle Figure, 37-part)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อก 3B Scientific (M-1001235)"
+          },
+          {
+            "item_th": "ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ",
+            "item_en": "Basic life saving (CPR, AED, choking) 6 ชุด + (EKG monitor 1 ชุด)",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 35 · NS)",
+            "folder": "204",
+            "brand_model": "ติดต่อผ่านคุณเปา (Line) / คุณสิทธิเดช (092-618-6446)",
+            "budget": "แผนจัดซื้อปี ๗๑ (NS ติดต่อแล้ว)",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 35)"
+          },
+          {
+            "item_th": "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+            "item_en": "Practice IV injection arm",
+            "category": "ตารางติดตามครุภัณฑ์ 71 (ลำดับ 36 · NS)",
+            "folder": "186",
+            "brand_model": "ติดต่อผ่านคุณเปา (Line) / คุณสิทธิเดช (092-618-6446)",
+            "budget": "แผนจัดซื้อปี ๗๑ (NS ติดต่อแล้ว)",
+            "requester": "คณะเภสัชศาสตร์ (NS)",
+            "match_type": "quote",
+            "match_label": "ติดต่อสืบราคาครุภัณฑ์ปี 71 (ลำดับ 36)"
+          }
+        ],
+        "bizcard": {
+          "card_no": 48,
+          "company_th": "บริษัท อัพไรท์ ซิมมูเลชั่น จำกัด",
+          "company_en": "Upright Simulation Company Limited (ISO 9001:2015)",
+          "logo_monogram": "UR",
+          "brand_primary": "#0f295c",
+          "brand_accent": "#dc2626",
+          "brand_guideline": "Upright Simulation Corporate Identity (UR Logo · ISO 9001:2015) — โทนสีน้ำเงินเนวี-แดงตามอัตลักษณ์ UR (Your partner for simulation in healthcare.)",
+          "employee_name": "คุณสิทธิเดช พึ่งเดช (Sittidech) / คุณเปา (Pao)",
+          "job_title": "ผู้แทนขาย (Sales Representative)",
+          "department": "ฝ่ายขายหุ่นจำลองทางการแพทย์ (Simulation in Healthcare · ISO 9001:2015)",
+          "phone_direct": "092-618-6446",
+          "phone_office": "02-130-7671-4",
+          "email_direct": "sales_tu@upright-healthcare.co.th",
+          "email_office": "Mkt-officer@upright-healthcare.co.th",
+          "website": "https://www.uprightsimulation.co.th",
+          "line_id": "@uprightsimulation / คุณเปา (Line · NS)",
+          "address": "585 หมู่บ้านกรีนวัลเลย์ ซอย 5/6 ถนนเทพรัตน กม.15 ตำบลบางโฉลง อำเภอบางพลี จังหวัดสมุทรปราการ 10540",
+          "tax_id": "0115556021987",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Upright Simulation (อัพไรท์ ซิมมูเลชั่น)",
+          "pdf_rows": 4,
+          "pdf_items": [
+            "ลำดับ 35 (NS · คุณเปา ทาง Line): ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ (Basic life saving CPR, AED, choking + EKG monitor)",
+            "ลำดับ 36 (NS · คุณเปา ทาง Line): หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ (Practice IV injection arm)",
+            "แคตตาล็อก 3B Scientific (3B SMART ANATOMY): Musculature Models — Life-Size Male Muscle Figure, 37-part (รหัส M-1001235 · ขนาด 180×110×50 cm, 53 kg พร้อม NFC 3B Smart Anatomy App)",
+            "หุ่นจำลองทางการแพทย์และฝึกทักษะคลินิกแบรนด์ Kyoto Kagaku, Gaumard, 3B Scientific, Simbionix"
+          ],
+          "products": "1) ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ (ลำดับ 35 · NS) 2) หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ (ลำดับ 36 · NS) 3) แคตตาล็อก 3B Scientific / 3B SMART ANATOMY (Musculature Models เช่น รหัส M-1001235), Kyoto Kagaku, Gaumard, Simbionix",
+          "other_channels": "สำนักงาน 02-130-7671-4 · แฟกซ์ 02-130-7674 · Line: @uprightsimulation · FB: Upright Simulation",
+          "note": "1) คุณสิทธิเดช พึ่งเดช โทร 092-618-6446 (sales_tu@upright-healthcare.co.th) 2) คุณเปา (ติดต่อทาง Line · ข้อมูลจาก NS ลำดับ 35–36: ชุดหุ่นฝึกช่วยชีวิตขั้นพื้นฐานฯ และ หุ่นแขนฝึกเจาะเลือดฯ)",
+          "source_badge": "นามบัตรผู้แทนขาย (Sales Representative)",
+          "status_y71": "ลำดับ 35–36 (คุณเปา · NS · ช่องทาง Line): ติดต่อ/ส่งเมลล์แล้ว ✓ (2 รายการ) | รอตอบกลับ | รอรับข้อมูล",
+          "product_tags": [
+            "3B Scientific (3B SMART ANATOMY)",
+            "Musculature Models (M-1001235 · 37 ชิ้นส่วน)",
+            "หุ่นฝึกช่วยชีวิต CPR/AED + EKG (ลำดับ 35)",
+            "หุ่นแขนฝึกเจาะเลือด IV Arm (ลำดับ 36)"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณสิทธิเดช พึ่งเดช (Sittidech Pungdech)",
+            "role": "ผู้แทนขาย (Sales Representative — Upright Simulation Co., Ltd.)",
+            "phone": "092-618-6446",
+            "email": "sales_tu@upright-healthcare.co.th",
+            "pdf_label": "Upright Simulation (อัพไรท์ ซิมมูเลชั่น)",
+            "pdf_rows": 4,
+            "pdf_items": [
+              "ลำดับ 35 (NS · คุณเปา ทาง Line): ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ (Basic life saving CPR, AED, choking + EKG monitor)",
+              "ลำดับ 36 (NS · คุณเปา ทาง Line): หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ (Practice IV injection arm)",
+              "แคตตาล็อก 3B Scientific (3B SMART ANATOMY): Musculature Models — Life-Size Male Muscle Figure, 37-part (รหัส M-1001235 · ขนาด 180×110×50 cm, 53 kg พร้อม NFC 3B Smart Anatomy App)",
+              "หุ่นจำลองทางการแพทย์และฝึกทักษะคลินิกแบรนด์ Kyoto Kagaku, Gaumard, 3B Scientific, Simbionix"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Upright Simulation)",
+            "products": "3B Scientific / 3B SMART ANATOMY (Musculature Models เช่น หุ่นกล้ามเนื้อขนาดเท่าคนจริง 37 ชิ้นส่วน รหัส M-1001235), ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ, หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ (Kyoto Kagaku, Gaumard, Simbionix)",
+            "other_channels": "สำนักงาน 02-130-7671-4 · Line: @uprightsimulation · Facebook: Upright Simulation · อีเมลกลาง: Mkt-officer@upright-healthcare.co.th",
+            "note": "Your partner for simulation in healthcare (ISO 9001:2015) · โทรสายตรง 092-618-6446"
+          },
+          {
+            "name": "คุณเปา (Pao)",
+            "role": "ผู้แทนติดต่อครุภัณฑ์คลินิก (Sales Contact — Upright Simulation · ข้อมูลจาก NS)",
+            "phone": "ติดต่อทาง Line (สำนักงาน 02-130-7671-4)",
+            "email": "sales_tu@upright-healthcare.co.th",
+            "pdf_label": "Upright Simulation (คุณเปา · NS)",
+            "pdf_rows": 2,
+            "pdf_items": [
+              "ลำดับ 35 (NS): ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ",
+              "ลำดับ 36 (NS): หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 35–36 (NS)",
+            "products": "ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานพร้อมเครื่องติดตามคลื่นไฟฟ้าหัวใจ, หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ",
+            "other_channels": "ติดต่อทาง Line · ข้อมูลจาก NS · สถานะครุภัณฑ์ 71: ติดต่อแล้ว TRUE, ตอบกลับ FALSE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 35–36 (NS): ติดต่อคุณเปาทาง Line สำหรับชุดหุ่นฝึกช่วยชีวิตขั้นพื้นฐานฯ และหุ่นแขนฝึกเจาะเลือดฯ"
+          }
+        ],
+        "is_custom_added": true,
+        "is_custom_edited": true,
+        "status_y71": {
+          "table_rows": [
+            35,
+            36
+          ],
+          "coordinators": [
+            "NS"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "ลำดับ 35–36 (คุณเปา | ข้อมูลจาก NS · ช่องทาง Line): ติดต่อแล้ว TRUE · ตอบกลับ FALSE · ได้รับข้อมูล FALSE (ชุดหุ่นฝึกการช่วยชีวิตขั้นพื้นฐานฯ และ หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ)"
+        },
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "bjc-healthcare",
+        "short_name": "บีเจซี เฮลท์แคร์ (BJC Healthcare)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "address": "อาคาร เบอร์ลี่ ยุคเกอร์ 99 ซอยรูเบีย ถนนสุขุมวิท 42 แขวงพระโขนง เขตคลองเตย กรุงเทพฯ 10110",
+        "tel": "02-146-5999",
+        "fax": "02-146-5777",
+        "website": "https://www.bjc.co.th",
+        "email": "Kitiwanl@bjc.co.th",
+        "specialties": "ผู้แทนจำหน่ายครุภัณฑ์การแพทย์และหุ่นจำลองกายวิภาคศาสตร์ แบรนด์ ERLER-ZIMMER (EZ · Anatomical Models และ 3D Printed Anatomy Series: 1.0 Healthy, 1.1 Extended Healthy, 2.0 Rare Pathology cases), หุ่นฝึกการช่วยชีวิตและทักษะคลินิก Laerdal, หุ่นจำลองทางการแพทย์ KYOTO KAGAKU และ GENTHERM",
+        "brands": [
+          "ERLER-ZIMMER (EZ)",
+          "3D Printed Anatomy Series",
+          "Laerdal",
+          "KYOTO KAGAKU",
+          "GENTHERM"
+        ],
+        "name": "บริษัท บีเจซี เฮลท์แคร์ จำกัด (สำนักงานใหญ่)",
+        "tax_id": "0105546029225",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้แทนขายอาวุโส (LCS1)",
+          "sales_division": "ฝ่ายการแพทย์ (LCS1 — Medical Division)",
+          "rep_name": "คุณกิติวรรณ ลีลากร (เฟิร์น)",
+          "area_rep_hotline": "089-666-4076",
+          "sales_email_direct": "Kitiwanl@bjc.co.th",
+          "line_id": "lelakorn (Model_BaiFern)",
+          "protocol": "ติดต่อผู้แทนขายอาวุโส (LCS1) ฝ่ายการแพทย์: คุณกิติวรรณ ลีลากร (เฟิร์น) โทร. 089-666-4076 · Line ID: lelakorn · ดูแลแบรนด์ Laerdal, Kyoto Kagaku, Gentherm"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคมนุษย์ และหุ่นกายวิภาคพิมพ์ 3 มิติ (ERLER-ZIMMER Anatomical Models & 3D Printed Anatomy Series)",
+            "item_en": "ERLER-ZIMMER (EZ) — Anatomical Models & 3D Printed Anatomy Series (1.0 Healthy, 1.1 Extended Series, 2.0 Rare Pathology)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "ERLER-ZIMMER (Anatomical Models & 3D Printed Anatomy Series 1.0 / 1.1 / 2.0)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/พยาธิสรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อก ERLER-ZIMMER (EZ & 3D Printed Series)"
+          },
+          {
+            "item_th": "หุ่นจำลองทางการแพทย์และฝึกการช่วยชีวิต/ทักษะคลินิก (Laerdal, KYOTO KAGAKU, GENTHERM)",
+            "item_en": "Medical Simulation & Clinical Skills Training Models (Laerdal / Kyoto Kagaku / Gentherm)",
+            "category": "ครุภัณฑ์ทักษะคลินิก (Folder 186 / 204)",
+            "folder": "186 / 204",
+            "brand_model": "Laerdal / KYOTO KAGAKU / GENTHERM",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์",
+            "match_type": "quote",
+            "match_label": "แบรนด์ตัวแทนจำหน่ายบนนามบัตร BJC Healthcare"
+          }
+        ],
+        "contact_reps": [
+          {
+            "name": "คุณกิติวรรณ ลีลากร (เฟิร์น)",
+            "role": "ผู้แทนขายอาวุโส (LCS1) · ฝ่ายการแพทย์ (BJC Healthcare)",
+            "phone": "089-666-4076",
+            "email": "Kitiwanl@bjc.co.th",
+            "pdf_label": "BJC Healthcare (บีเจซี เฮลท์แคร์)",
+            "pdf_rows": 3,
+            "pdf_items": [
+              "แคตตาล็อกที่ 1: ERLER-ZIMMER (EZ) — ANATOMICAL MODELS หุ่นจำลองกายวิภาคศาสตร์และอวัยวะมนุษย์",
+              "แคตตาล็อกที่ 2: ERLER-ZIMMER (EZ) — 3D Printed Anatomy Series แบ่งเป็น 3 ซีรีส์: 1.0 Anatomy (Didactically colored - healthy), 1.1 Anatomy (Didactically colored - extended Series healthy), 2.0 Pathology (Rare Pathology cases)",
+              "แบรนด์เครื่องมือแพทย์และหุ่นจำลองบนนามบัตร: Laerdal (หุ่นฝึก CPR/AED และทักษะคลินิก), KYOTO KAGAKU (หุ่นจำลองทางการแพทย์), GENTHERM",
+              "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Line: Model_BaiFern)",
+            "products": "1) ERLER-ZIMMER (EZ): Anatomical Models และ 3D Printed Anatomy Series (1.0 Healthy, 1.1 Extended Healthy, 2.0 Rare Pathology cases) 2) หุ่นจำลองทางการแพทย์และทักษะคลินิกแบรนด์ Laerdal, KYOTO KAGAKU, GENTHERM",
+            "other_channels": "Line ID: lelakorn (Model_BaiFern) · โทรสำนักงาน 02-146-5999 · โทรสาร 02-146-5777",
+            "note": "ผู้แทนขายอาวุโส (LCS1) ฝ่ายการแพทย์ · A member of TCC GROUP"
+          }
+        ],
+        "bizcard": {
+          "card_no": 49,
+          "company_th": "บริษัท บีเจซี เฮลท์แคร์ จำกัด (สำนักงานใหญ่)",
+          "company_en": "บีเจซี เฮลท์แคร์ (BJC Healthcare — A member of TCC GROUP)",
+          "logo_monogram": "BJC",
+          "brand_primary": "#1e293b",
+          "brand_accent": "#0284c7",
+          "brand_guideline": "BJC Healthcare Corporate Identity (A member of TCC GROUP) — โทนสีกรมท่า-ฟ้าเมดิคัล สื่อถึงผู้นำเข้าและจัดจำหน่ายเครื่องมือแพทย์และหุ่นจำลองทางการแพทย์ชั้นนำ (Laerdal, Kyoto Kagaku, Gentherm)",
+          "employee_name": "คุณกิติวรรณ ลีลากร (เฟิร์น)",
+          "job_title": "ผู้แทนขายอาวุโส (LCS1)",
+          "department": "ฝ่ายการแพทย์ (Medical Division)",
+          "phone_direct": "089-666-4076",
+          "phone_office": "02-146-5999",
+          "email_direct": "Kitiwanl@bjc.co.th",
+          "email_office": "Kitiwanl@bjc.co.th",
+          "website": "https://www.bjc.co.th",
+          "line_id": "lelakorn (Model_BaiFern)",
+          "address": "อาคาร เบอร์ลี่ ยุคเกอร์ 99 ซอยรูเบีย ถนนสุขุมวิท 42 แขวงพระโขนง เขตคลองเตย กรุงเทพฯ 10110",
+          "tax_id": "0105546029225",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "BJC Healthcare (บีเจซี เฮลท์แคร์)",
+          "pdf_rows": 3,
+          "pdf_items": [
+            "แคตตาล็อกที่ 1: ERLER-ZIMMER (EZ) — ANATOMICAL MODELS หุ่นจำลองกายวิภาคศาสตร์และอวัยวะมนุษย์",
+            "แคตตาล็อกที่ 2: ERLER-ZIMMER (EZ) — 3D Printed Anatomy Series แบ่งเป็น 3 ซีรีส์: 1.0 Anatomy (Didactically colored - healthy), 1.1 Anatomy (Didactically colored - extended Series healthy), 2.0 Pathology (Rare Pathology cases)",
+            "แบรนด์เครื่องมือแพทย์และหุ่นจำลองบนนามบัตร: Laerdal (หุ่นฝึก CPR/AED และทักษะคลินิก), KYOTO KAGAKU (หุ่นจำลองทางการแพทย์), GENTHERM",
+            "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+          ],
+          "products": "1) แบรนด์ ERLER-ZIMMER (EZ): แคตตาล็อก Anatomical Models และ 3D Printed Anatomy Series (1.0 Healthy, 1.1 Extended Series, 2.0 Rare Pathology cases) 2) หุ่นจำลองทางการแพทย์แบรนด์ Laerdal, KYOTO KAGAKU, GENTHERM",
+          "other_channels": "Line ID: lelakorn (Model_BaiFern) · โทรสาร (Fax): 02-146-5777",
+          "note": "ผู้แทนขายอาวุโส (LCS1) ฝ่ายการแพทย์ · แบรนด์ที่ดูแล: Laerdal, Gentherm, Kyoto Kagaku · A member of TCC GROUP",
+          "source_badge": "นามบัตรผู้แทนขายอาวุโส (LCS1 · ฝ่ายการแพทย์)",
+          "product_tags": [
+            "ERLER-ZIMMER (Anatomical Models)",
+            "EZ 3D Printed Anatomy (1.0 / 1.1 / 2.0 Pathology)",
+            "Laerdal",
+            "KYOTO KAGAKU",
+            "GENTHERM"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+        },
+        "is_custom_added": true,
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "wicer-enterprise",
+        "short_name": "ไวเซอร์ เอ็นเตอร์ไพรส์ (WICER ENTERPRISE Co.,Ltd.)",
+        "category_id": "general",
+        "category_name": "เครื่องมือพื้นฐาน & สภาเภสัชกรรม",
+        "is_authorized_dealer": true,
+        "address": "41 ซอยอ่อนนุช 62 ถนนสุขุมวิท 77 แขวงอ่อนนุช เขตสวนหลวง กรุงเทพฯ 10250",
+        "tel": "091-655-2694, 090-021-7773",
+        "website": "-",
+        "email": "watcharapornkorkerd@gmail.com",
+        "specialties": "ผู้แทนจำหน่าย 1) หุ่นจำลองกายวิภาคแบรนด์ HUAYI (New-Quality & Simulation Anatomical Model), 2) หุ่นกายวิภาคพิมพ์ 3 มิติ DIGIHUMAN (3D Printing Model) และเครื่องจำลองระบบกายวิภาคเสมือนจริงแบบ 3 มิติ, 3) หุ่นจำลองกายวิภาค ENF KOREA, 4) ระบบส่งสัญญาณแจ้งเตือนความผิดปกติของเครื่องมือแล็บ, เครื่องกรองอากาศลดค่า VOC และเฟอร์นิเจอร์ห้องปฏิบัติการ",
+        "brands": [
+          "HUAYI (华亿科教)",
+          "DIGIHUMAN (3D Printing Model)",
+          "ENF KOREA",
+          "Lab Monitoring & VOC Air Purifier",
+          "Lab Furniture"
+        ],
+        "name": "บริษัท ไวเซอร์ เอ็นเตอร์ไพรส์ จำกัด",
+        "tax_id": "0105555128630",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้จัดการฝ่ายขาย (Sale Manager)",
+          "sales_division": "ฝ่ายขาย (Sale Manager — WICER ENTERPRISE)",
+          "rep_name": "คุณวัชราภรณ์ ก่อเกิด (คุณเก่ง / Watcharaporn Korkord)",
+          "area_rep_hotline": "091-655-2694, 090-021-7773",
+          "sales_email_direct": "watcharapornkorkerd@gmail.com",
+          "line_id": "Model_Keng_Private (Line QR)",
+          "protocol": "ติดต่อผู้จัดการฝ่ายขาย: คุณวัชราภรณ์ ก่อเกิด (คุณเก่ง) โทร. 091-655-2694, 090-021-7773 · อีเมล watcharapornkorkerd@gmail.com"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคมนุษย์และหุ่นฝึกจำลองทางการแพทย์ (HUAYI New-Quality & Simulation Anatomical Model)",
+            "item_en": "HUAYI (Zhangjiagang Huayi Science and Education Equipment Co., Ltd.)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "HUAYI (New-Quality Anatomical Model & Simulation Anatomical Model)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อกหุ่นจำลองกายวิภาค (HUAYI)"
+          },
+          {
+            "item_th": "หุ่นจำลองกายวิภาคพิมพ์ 3 มิติ และเครื่องจำลองระบบกายวิภาคเสมือนจริงแบบสามมิติ",
+            "item_en": "DIGIHUMAN (数字人科技 — 3D Printing Model) & ENF KOREA (Anatomy Models New Edition)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "DIGIHUMAN (3D Printing Model) / ENF KOREA",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อก 3D Printing Model (DIGIHUMAN / ENF KOREA)"
+          },
+          {
+            "item_th": "ระบบส่งสัญญาณแจ้งเตือนความผิดปกติของเครื่องมือในห้องปฏิบัติการ, เครื่องกรองอากาศลดค่า VOC และเฟอร์นิเจอร์แล็บ",
+            "item_en": "Lab Equipment Alarm System, VOC Air Purifier & Laboratory Furniture",
+            "category": "ครุภัณฑ์โครงสร้างพื้นฐานและความปลอดภัยห้องปฏิบัติการ",
+            "folder": "-",
+            "brand_model": "WICER ENTERPRISE",
+            "budget": "ติดต่อขอใบเสนอราคา",
+            "requester": "คณะเภสัชศาสตร์",
+            "match_type": "quote",
+            "match_label": "สินค้าความเชี่ยวชาญบนนามบัตรบริษัท"
+          }
+        ],
+        "contact_reps": [
+          {
+            "name": "คุณวัชราภรณ์ ก่อเกิด (คุณเก่ง / Watcharaporn Korkord)",
+            "role": "ผู้จัดการฝ่ายขาย (Sale Manager — WICER ENTERPRISE Co.,Ltd.)",
+            "phone": "091-655-2694, 090-021-7773",
+            "email": "watcharapornkorkerd@gmail.com",
+            "pdf_label": "WICER ENTERPRISE (ไวเซอร์ เอ็นเตอร์ไพรส์)",
+            "pdf_rows": 4,
+            "pdf_items": [
+              "แคตตาล็อกที่ 1: HUAYI (华亿科教 — Zhangjiagang Huayi Science and Education Equipment) — NEW-QUALITY ANATOMICAL MODEL & SIMULATION ANATOMICAL MODEL (ผู้เชี่ยวชาญการผลิตหุ่นจำลองกายวิภาคกว่า 47 ปี)",
+              "แคตตาล็อกที่ 2: DIGIHUMAN (数字人科技) — 3D Printing Model (หุ่นจำลองกายวิภาคพิมพ์ 3 มิติ และเครื่องจำลองระบบกายวิภาคเสมือนจริงแบบสามมิติ)",
+              "แคตตาล็อกที่ 3: ENF KOREA (www.enfkorea.net) — Anatomy Models New Edition",
+              "สินค้าห้องปฏิบัติการ (ระบุบนนามบัตร): ระบบส่งสัญญาณแจ้งเตือนความผิดปกติของเครื่องมือในห้องปฏิบัติการ · เครื่องกรองอากาศสำหรับลดค่า VOC ในห้องปฏิบัติการ · เฟอร์นิเจอร์ห้องปฏิบัติการ",
+              "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Line: Model_Keng_Private)",
+            "products": "1) หุ่นจำลองกายวิภาค HUAYI (New-Quality & Simulation Anatomical Model) 2) หุ่นกายวิภาคพิมพ์ 3 มิติ DIGIHUMAN (3D Printing Model) & เครื่องจำลองกายวิภาค 3 มิติ 3) หุ่นกายวิภาค ENF KOREA 4) ระบบแจ้งเตือนความผิดปกติของเครื่องมือแล็บ, เครื่องกรองอากาศลดค่า VOC, เฟอร์นิเจอร์แล็บ",
+            "other_channels": "มือถือ 091-655-2694, 090-021-7773 · Line: Model_Keng_Private",
+            "note": "เชี่ยวชาญระบบแจ้งเตือนความผิดปกติของเครื่องมือในห้องปฏิบัติการ, เครื่องกรองอากาศลดค่า VOC, เฟอร์นิเจอร์แล็บ และเครื่องจำลองระบบกายวิภาคเสมือนจริงแบบสามมิติ"
+          }
+        ],
+        "bizcard": {
+          "card_no": 50,
+          "company_th": "บริษัท ไวเซอร์ เอ็นเตอร์ไพรส์ จำกัด",
+          "company_en": "WICER ENTERPRISE Co.,Ltd.",
+          "logo_monogram": "WIC",
+          "brand_primary": "#1c1917",
+          "brand_accent": "#d97706",
+          "brand_guideline": "WICER ENTERPRISE Corporate Identity — โทนสีดำกราไฟต์-ทองแอมเบอร์ตามโลโก้ W สื่อถึงผู้เชี่ยวชาญระบบห้องปฏิบัติการอัจฉริยะ เฟอร์นิเจอร์แล็บ และเครื่องจำลองกายวิภาคเสมือนจริง 3 มิติ",
+          "employee_name": "คุณวัชราภรณ์ ก่อเกิด (คุณเก่ง / Watcharaporn Korkord)",
+          "job_title": "ผู้จัดการฝ่ายขาย (Sale Manager)",
+          "department": "ฝ่ายขายและโซลูชันห้องปฏิบัติการ (Laboratory & 3D Anatomy Solutions)",
+          "phone_direct": "091-655-2694, 090-021-7773",
+          "phone_office": "091-655-2694, 090-021-7773",
+          "email_direct": "watcharapornkorkerd@gmail.com",
+          "email_office": "watcharapornkorkerd@gmail.com",
+          "website": "-",
+          "line_id": "Model_Keng_Private",
+          "address": "41 ซอยอ่อนนุช 62 ถนนสุขุมวิท 77 แขวงอ่อนนุช เขตสวนหลวง กรุงเทพฯ 10250",
+          "tax_id": "0105555128630",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "WICER ENTERPRISE (ไวเซอร์ เอ็นเตอร์ไพรส์)",
+          "pdf_rows": 4,
+          "pdf_items": [
+            "แคตตาล็อกที่ 1: HUAYI (华亿科教 — Zhangjiagang Huayi Science and Education Equipment) — NEW-QUALITY ANATOMICAL MODEL & SIMULATION ANATOMICAL MODEL (ผู้เชี่ยวชาญการผลิตหุ่นจำลองกายวิภาคกว่า 47 ปี)",
+            "แคตตาล็อกที่ 2: DIGIHUMAN (数字人科技) — 3D Printing Model (หุ่นจำลองกายวิภาคพิมพ์ 3 มิติ และเครื่องจำลองระบบกายวิภาคเสมือนจริงแบบสามมิติ)",
+            "แคตตาล็อกที่ 3: ENF KOREA (www.enfkorea.net) — Anatomy Models New Edition",
+            "สินค้าห้องปฏิบัติการ (ระบุบนนามบัตร): ระบบส่งสัญญาณแจ้งเตือนความผิดปกติของเครื่องมือในห้องปฏิบัติการ · เครื่องกรองอากาศสำหรับลดค่า VOC ในห้องปฏิบัติการ · เฟอร์นิเจอร์ห้องปฏิบัติการ",
+            "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+          ],
+          "products": "1) หุ่นจำลองกายวิภาค HUAYI (New-Quality & Simulation Anatomical Model) 2) หุ่นกายวิภาคพิมพ์ 3 มิติ DIGIHUMAN (3D Printing Model) & เครื่องจำลองกายวิภาคเสมือนจริง 3 มิติ 3) หุ่นกายวิภาค ENF KOREA (Anatomy Models New Edition) 4) ระบบแจ้งเตือนความผิดปกติของเครื่องมือแล็บ, เครื่องกรองอากาศลดค่า VOC, เฟอร์นิเจอร์ห้องปฏิบัติการ",
+          "other_channels": "มือถือ 091-655-2694 | 090-021-7773 · Line: Model_Keng_Private",
+          "note": "เชี่ยวชาญ: ระบบแจ้งเตือนความผิดปกติของเครื่องมือในแล็บ · เครื่องกรองอากาศลดค่า VOC · เฟอร์นิเจอร์ห้องปฏิบัติการ · เครื่องจำลองระบบกายวิภาคเสมือนจริงแบบสามมิติ",
+          "source_badge": "นามบัตรผู้จัดการฝ่ายขาย (Sale Manager)",
+          "product_tags": [
+            "HUAYI (New-Quality & Simulation Anatomical Model)",
+            "DIGIHUMAN (3D Printing Model)",
+            "ENF KOREA (Anatomy Models)",
+            "ระบบแจ้งเตือนเครื่องมือแล็บ & กรอง VOC",
+            "เฟอร์นิเจอร์แล็บ"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+        },
+        "is_custom_added": true,
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "four-dem",
+        "short_name": "โฟร์ดี อี.เอ็ม. (FOUR D E. M. CO.,LTD.)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "address": "39 ซอยกรุงเทพนนท์ 6 ตำบลบางเขน อำเภอเมืองนนทบุรี จังหวัดนนทบุรี 11000",
+        "tel": "02-965-0523-7",
+        "fax": "02-965-0528",
+        "website": "https://www.fourdem.co.th",
+        "email": "thatchanan.t@fourdem.com",
+        "specialties": "ผู้แทนจำหน่ายหุ่นจำลองกายวิภาคและหุ่นฝึกทักษะทางการแพทย์ แบรนด์ Nasco HEALTHCARE (Anatomical Models พร้อมแอป 3D/AR Interactive เช่น MG22000 Classic Dual-Sex Human Torso), Koken, Adam Rouilly, Erler-Zimmer, Axis Scientific และ Pharmabotics",
+        "brands": [
+          "Nasco HEALTHCARE",
+          "Koken",
+          "Adam, Rouilly",
+          "Erler-Zimmer",
+          "Axis Scientific",
+          "Pharmabotics"
+        ],
+        "name": "บริษัท โฟร์ดี อี.เอ็ม. จำกัด",
+        "tax_id": "0105545083650",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายหุ่นจำลองทางการแพทย์และกายวิภาค (Sale Representative — FOUR D E. M.)",
+          "rep_name": "คุณธัชนันท์ ธรฤทธิ์ (เกตุ) / Thatchanan Thorarit (Kate)",
+          "area_rep_hotline": "080-154-5396",
+          "sales_email_direct": "thatchanan.t@fourdem.com",
+          "line_id": "0801545396 (Model_Kate 4D E.M.)",
+          "protocol": "ติดต่อผู้แทนขายสายตรง: คุณธัชนันท์ ธรฤทธิ์ (เกตุ / Kate) โทร. 080-154-5396 · Line ID: 0801545396 · อีเมล thatchanan.t@fourdem.com · สำนักงาน 02-965-0523-7"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคมนุษย์พร้อมระบบ 3D/AR Interactive (Nasco HEALTHCARE Anatomical Models)",
+            "item_en": "Nasco HEALTHCARE — Anatomical Models (เช่น MG22000 | Classic Dual-Sex Human Torso พร้อมระบบ 3D / AR)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "Nasco HEALTHCARE (MG22000 Classic Dual-Sex Human Torso & Anatomical Models)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อกหุ่นจำลองกายวิภาค (Nasco HEALTHCARE)"
+          },
+          {
+            "item_th": "หุ่นจำลองทางการแพทย์และฝึกทักษะคลินิก (Clinical & Medical Simulators)",
+            "item_en": "Koken, Adam Rouilly, Erler-Zimmer, Axis Scientific, Pharmabotics",
+            "category": "ครุภัณฑ์ทักษะคลินิกและกายวิภาคศาสตร์",
+            "folder": "28 / 186 / 204",
+            "brand_model": "Nasco Healthcare / Koken / Adam, Rouilly",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์",
+            "match_type": "quote",
+            "match_label": "ตัวแทนจำหน่ายหุ่นจำลองทางการแพทย์"
+          }
+        ],
+        "contact_reps": [
+          {
+            "name": "คุณธัชนันท์ ธรฤทธิ์ (เกตุ) / Thatchanan Thorarit (Kate)",
+            "role": "ผู้แทนขาย (Sale Representative — FOUR D E. M. CO.,LTD.)",
+            "phone": "080-154-5396",
+            "email": "thatchanan.t@fourdem.com",
+            "pdf_label": "FOUR D E. M. (โฟร์ดี อี.เอ็ม.)",
+            "pdf_rows": 2,
+            "pdf_items": [
+              "แคตตาล็อกหลัก: Nasco HEALTHCARE — Anatomical Models หุ่นจำลองกายวิภาคมนุษย์พร้อมระบบสแกนดูโมเดล 3D / AR บนสมาร์ตโฟนและแท็บเล็ต (เช่น รหัส MG22000 | Classic Dual-Sex Human Torso)",
+              "แบรนด์หุ่นจำลองทางการแพทย์อื่นที่ดูแล: Koken, Adam Rouilly, Erler-Zimmer, Axis Scientific, Pharmabotics",
+              "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Line: Model_Kate 4D E.M.)",
+            "products": "หุ่นจำลองกายวิภาคและหุ่นฝึกทางการแพทย์: แบรนด์ Nasco HEALTHCARE (Anatomical Models พร้อมระบบ 3D/AR เช่น MG22000 Classic Dual-Sex Human Torso), Koken, Adam Rouilly, Erler-Zimmer, Axis Scientific, Pharmabotics",
+            "other_channels": "Line ID: 0801545396 (Model_Kate 4D E.M.) · โทรสำนักงาน 02-965-0523-7 · แฟกซ์ 02-965-0528",
+            "note": "ผู้แทนขาย (Sale Representative) · 39 Soi KrungThepnon 6, Bangkhen, Mueang, Nontaburi 11000"
+          }
+        ],
+        "bizcard": {
+          "card_no": 51,
+          "company_th": "บริษัท โฟร์ดี อี.เอ็ม. จำกัด",
+          "company_en": "FOUR D E. M. CO.,LTD.",
+          "logo_monogram": "4Dem",
+          "brand_primary": "#14532d",
+          "brand_accent": "#db2777",
+          "brand_guideline": "FOUR D E. M. Corporate Identity (4Dem Logo) — โทนสีเขียว-ชมพูมาเจนต้าตามโลโก้ 4Dem สื่อถึงผู้นำเข้าหุ่นจำลองทางการแพทย์ ทักษะคลินิก และหุ่นกายวิภาคระดับสากล (Koken, Adam Rouilly, Erler-Zimmer)",
+          "employee_name": "คุณธัชนันท์ ธรฤทธิ์ (เกตุ) / Thatchanan Thorarit (Kate)",
+          "job_title": "ผู้แทนขาย (Sale Representative)",
+          "department": "ฝ่ายขายหุ่นจำลองทางการแพทย์และสื่อการสอนวิทยาศาสตร์สุขภาพ (Medical Simulation & Anatomical Models)",
+          "phone_direct": "080-154-5396",
+          "phone_office": "02-965-0523-7",
+          "email_direct": "thatchanan.t@fourdem.com",
+          "email_office": "thatchanan.t@fourdem.com",
+          "website": "https://www.fourdem.co.th",
+          "line_id": "0801545396 (Model_Kate 4D E.M.)",
+          "address": "39 ซอยกรุงเทพนนท์ 6 ตำบลบางเขน อำเภอเมืองนนทบุรี จังหวัดนนทบุรี 11000 (39 Soi KrungThepnon 6, Bangkhen, Mueang, Nontaburi 11000)",
+          "tax_id": "0105545083650",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "FOUR D E. M. (โฟร์ดี อี.เอ็ม.)",
+          "pdf_rows": 2,
+          "pdf_items": [
+            "แคตตาล็อกหลัก: Nasco HEALTHCARE — Anatomical Models หุ่นจำลองกายวิภาคมนุษย์พร้อมระบบสแกนดูโมเดล 3D / AR บนสมาร์ตโฟนและแท็บเล็ต (เช่น รหัส MG22000 | Classic Dual-Sex Human Torso)",
+            "แบรนด์หุ่นจำลองทางการแพทย์อื่นที่ดูแล: Koken, Adam Rouilly, Erler-Zimmer, Axis Scientific, Pharmabotics",
+            "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+          ],
+          "products": "หุ่นจำลองกายวิภาคและหุ่นฝึกทางการแพทย์: แบรนด์ Nasco HEALTHCARE (Anatomical Models พร้อมระบบ 3D/AR เช่น MG22000 Classic Dual-Sex Human Torso), Koken, Adam Rouilly, Erler-Zimmer, Axis Scientific, Pharmabotics",
+          "other_channels": "Line ID: 0801545396 (Model_Kate 4D E.M.) · โทรสาร (Fax): 02-965-0528",
+          "note": "ผู้แทนขาย: คุณธัชนันท์ ธรฤทธิ์ (เกตุ / Kate) โทร. 080-154-5396 · Line ID: 0801545396 · สำนักงาน 02-965-0523-7 · Fax: 02-965-0528",
+          "source_badge": "นามบัตรผู้แทนขาย (Sale Representative · 4D E.M.)",
+          "product_tags": [
+            "หุ่นจำลองกายวิภาค",
+            "Nasco HEALTHCARE (Anatomical Models 3D/AR)",
+            "MG22000 Human Torso",
+            "Koken / Adam Rouilly"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+        },
+        "is_custom_added": true,
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "gold-med-plus",
+        "short_name": "โกลด์ เมด พลัส เซอร์วิส (GOLD MED PLUS SERVICE CO., LTD.)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "address": "219/8 หมู่ที่ 1 ตำบลบางรักพัฒนา อำเภอบางบัวทอง จังหวัดนนทบุรี 11110 (219/8 Moo.1 Bangrakpattana, Bangbuathong, Nonthaburi 11110, THAILAND)",
+        "tel": "02-077-4936",
+        "website": "https://www.goldmedplus-service.com",
+        "email": "goldmedplus.intl@gmail.com",
+        "specialties": "ผู้แทนจำหน่าย 1) 3D Organon Anatomy for Desktop (ชุดจอสัมผัสขนาด 65 นิ้ว มาพร้อม Anatomy Software License ถาวร ราคา 499,000 บาท รวม VAT) และ 2) แบรนด์ EISCO (www.eiscolabs.com) หุ่นจำลองกายวิภาคมนุษย์ เครื่องแก้ว และอุปกรณ์วิทยาศาสตร์เพื่อการศึกษา",
+        "brands": [
+          "3D Organon Anatomy",
+          "EISCO (www.eiscolabs.com)",
+          "Touchscreen 65\" Anatomy",
+          "Human Anatomy Models"
+        ],
+        "name": "บริษัท โกลด์ เมด พลัส เซอร์วิส จำกัด",
+        "tax_id": "0135562006544",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้ประสานงานและผู้แทนติดต่อตรง",
+          "sales_division": "Overseas Coordinator & Medical Simulation Division (GOLD MED PLUS SERVICE)",
+          "rep_name": "คุณวิภาวดี ปัททุม (Viphavadee Patthum)",
+          "area_rep_hotline": "091-057-7830",
+          "sales_email_direct": "goldmedplus.intl@gmail.com",
+          "line_id": "Model_VIPHAVADEE GM",
+          "protocol": "ติดต่อคุณวิภาวดี ปัททุม (Viphavadee Patthum — Overseas Coordinator) โทร. 091-057-7830 · สำนักงาน 02-077-4936 · อีเมล goldmedplus.intl@gmail.com · Line: Model_VIPHAVADEE GM"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดจอสัมผัสขนาด 65\" มาพร้อมโปรแกรมกายวิภาคศาสตร์ 3 มิติ (3D Organon Anatomy for Desktop)",
+            "item_en": "3D Organon Anatomy (English) — 65\" Touchscreen + Perpetual Anatomy Software License",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 / สื่อการสอนกายวิภาค 3D",
+            "folder": "28 / 117",
+            "brand_model": "3D Organon Anatomy for Desktop (จอสัมผัส 65\" + License ถาวร)",
+            "budget": "499,000 บาท (รวม Vat) · ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "ระบุราคาในแคตตาล็อก 499,000 บาท (รวม Vat)"
+          },
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคมนุษย์และอุปกรณ์วิทยาศาสตร์ (EISCO Anatomical Models & Labware)",
+            "item_en": "EISCO (Trust | Deliver | Learn — www.eiscolabs.com)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "EISCO (Human Torso & Anatomical Models / Lab Equipment)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อกหุ่นจำลองกายวิภาคและอุปกรณ์แล็บ (EISCO)"
+          }
+        ],
+        "contact_reps": [
+          {
+            "name": "คุณวิภาวดี ปัททุม (Viphavadee Patthum)",
+            "role": "Overseas Coordinator (GOLD MED PLUS SERVICE CO., LTD.)",
+            "phone": "091-057-7830",
+            "email": "goldmedplus.intl@gmail.com",
+            "pdf_label": "GOLD MED PLUS SERVICE (โกลด์ เมด พลัส เซอร์วิส)",
+            "pdf_rows": 2,
+            "pdf_items": [
+              "รายการที่ 1: 3D Organon Anatomy (User Manual for Desktop - English) — ชุดจอสัมผัสขนาด 65\" มาพร้อม Anatomy Software License ถาวร · ราคา 499,000 บาท (รวม Vat)",
+              "รายการที่ 2: แคตตาล็อกแบรนด์ EISCO (www.eiscolabs.com · Trust | Deliver | Learn) — หุ่นจำลองกายวิภาคมนุษย์ครึ่งตัว (Human Torso Model) อุปกรณ์วิทยาศาสตร์และเครื่องแก้วห้องปฏิบัติการ",
+              "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ (มีราคาชุดจอ 65\" 3D Organon = 499,000 บาท รวม Vat)"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Line: Model_VIPHAVADEE GM)",
+            "products": "1) 3D Organon Anatomy for Desktop: ชุดจอสัมผัสขนาด 65\" พร้อม Anatomy Software License ถาวร (499,000 บาท รวม Vat) 2) แบรนด์ EISCO (www.eiscolabs.com): หุ่นจำลองกายวิภาคมนุษย์และอุปกรณ์วิทยาศาสตร์",
+            "other_channels": "มือถือ +66 9 1057 7830 (091-057-7830) · โทรสำนักงาน +66 2 0774936 (02-077-4936) · Line: Model_VIPHAVADEE GM",
+            "note": "Overseas Coordinator · 219/8 Moo.1 Bangrakpattana, Bangbuathong, Nonthaburi 11110 · www.goldmedplus-service.com"
+          }
+        ],
+        "bizcard": {
+          "card_no": 52,
+          "company_th": "บริษัท โกลด์ เมด พลัส เซอร์วิส จำกัด",
+          "company_en": "GOLD MED PLUS SERVICE CO., LTD.",
+          "logo_monogram": "GMP",
+          "brand_primary": "#78350f",
+          "brand_accent": "#d97706",
+          "brand_guideline": "GOLD MED PLUS SERVICE Corporate Identity — โทนสีทองเมทัลลิก-แอมเบอร์ตามอัตลักษณ์นามบัตร สื่อถึงผู้นำเข้าและจัดจำหน่ายหุ่นฝึกทักษะทางการแพทย์ การพยาบาล และเครื่องมือแพทย์มาตรฐานสากล",
+          "employee_name": "คุณวิภาวดี ปัททุม (Viphavadee Patthum)",
+          "job_title": "Overseas Coordinator",
+          "department": "ฝ่ายประสานงานต่างประเทศและหุ่นฝึกทักษะทางการแพทย์ (Overseas & Medical Simulation Division)",
+          "phone_direct": "091-057-7830 (+66 9 1057 7830)",
+          "phone_office": "02-077-4936 (+66 2 0774936)",
+          "email_direct": "goldmedplus.intl@gmail.com",
+          "email_office": "goldmedplus.intl@gmail.com",
+          "website": "https://www.goldmedplus-service.com",
+          "line_id": "Model_VIPHAVADEE GM",
+          "address": "219/8 หมู่ที่ 1 ตำบลบางรักพัฒนา อำเภอบางบัวทอง จังหวัดนนทบุรี 11110 (219/8 Moo.1 Bangrakpattana, Bangbuathong, Nonthaburi 11110, THAILAND)",
+          "tax_id": "0135562006544",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "GOLD MED PLUS SERVICE (โกลด์ เมด พลัส เซอร์วิส)",
+          "pdf_rows": 2,
+          "pdf_items": [
+            "รายการที่ 1: 3D Organon Anatomy (User Manual for Desktop - English) — ชุดจอสัมผัสขนาด 65\" มาพร้อม Anatomy Software License ถาวร · ราคา 499,000 บาท (รวม Vat)",
+            "รายการที่ 2: แคตตาล็อกแบรนด์ EISCO (www.eiscolabs.com · Trust | Deliver | Learn) — หุ่นจำลองกายวิภาคมนุษย์ครึ่งตัว (Human Torso Model) อุปกรณ์วิทยาศาสตร์และเครื่องแก้วห้องปฏิบัติการ",
+            "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ (มีราคาชุดจอ 65\" 3D Organon = 499,000 บาท รวม Vat)"
+          ],
+          "products": "1) 3D Organon Anatomy for Desktop: ชุดจอสัมผัสขนาด 65\" มาพร้อม Anatomy Software License ถาวร (ราคา 499,000 บาท รวม Vat) 2) แบรนด์ EISCO (www.eiscolabs.com): หุ่นจำลองกายวิภาคมนุษย์และอุปกรณ์วิทยาศาสตร์",
+          "other_channels": "Phone: +66 2 0774936 · Mobile: +66 9 1057 7830 · Line: Model_VIPHAVADEE GM",
+          "note": "Overseas Coordinator: Viphavadee Patthum · โทรสายตรง 091-057-7830 · สำนักงาน 02-077-4936 · อีเมล goldmedplus.intl@gmail.com",
+          "source_badge": "นามบัตร Overseas Coordinator (GOLD MED PLUS)",
+          "product_tags": [
+            "3D Organon Anatomy จอสัมผัส 65\" (499,000 บ. รวม Vat)",
+            "License ถาวร",
+            "EISCO (www.eiscolabs.com)",
+            "หุ่นจำลองกายวิภาค & อุปกรณ์แล็บ"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ · ★ ราคาชุดจอ 65\" 3D Organon: 499,000 บาท (รวม Vat)"
+        },
+        "is_custom_added": true,
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "m-medi",
+        "short_name": "เอ็มเมดิ (M MEDI Co., Ltd.)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "address": "63/27 ถนนกาญจนาภิเษก แขวงทับช้าง เขตสะพานสูง กรุงเทพมหานคร 10250",
+        "tel": "02-126-0332 (+66 2126-0332)",
+        "website": "https://www.m-medi.com",
+        "email": "minmunta_t@m-medi.com",
+        "specialties": "ผู้แทนจำหน่ายหุ่นจำลองกายวิภาคศาสตร์และอวัยวะมนุษย์เพื่อการเรียนการสอนทางการแพทย์และเภสัชศาสตร์ แบรนด์ ENF KOREA (www.enfkorea.net · Anatomy Models New Edition) และแบรนด์ ERLER-ZIMMER (EZ · Anatomical Models มาตรฐานเยอรมนี)",
+        "brands": [
+          "ENF KOREA",
+          "ERLER-ZIMMER (EZ)",
+          "Anatomy Models New Edition",
+          "Anatomical Models"
+        ],
+        "name": "บริษัท เอ็มเมดิ จำกัด (สำนักงานใหญ่)",
+        "tax_id": "0125559003114",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้จัดการฝ่ายขายระดับประเทศ",
+          "sales_division": "ฝ่ายขายระดับประเทศ (National Sales Manager — M MEDI)",
+          "rep_name": "คุณมินท์มันตา ฐิติกุลธีรากรณ์ (Minmunta Thitikulteerakorn)",
+          "area_rep_hotline": "099-889-8694",
+          "sales_email_direct": "minmunta_t@m-medi.com",
+          "line_id": "Model_Min Min",
+          "protocol": "ติดต่อผู้จัดการฝ่ายขายระดับประเทศ: คุณมินท์มันตา ฐิติกุลธีรากรณ์ โทร. 099-889-8694 (+669 9889-8694) · สำนักงาน 02-126-0332 · อีเมล minmunta_t@m-medi.com · Line: Model_Min Min"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคมนุษย์ (Human body anatomy model set)",
+            "item_en": "ENF KOREA — Anatomy Models New Edition (www.enfkorea.net)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "ENF KOREA (Anatomy Models New Edition — Best Quality, Best Value and Best Service)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อกหุ่นจำลองกายวิภาค (ENF KOREA)"
+          },
+          {
+            "item_th": "หุ่นจำลองอวัยวะและโครงสร้างกายวิภาคมนุษย์ (Anatomical Models)",
+            "item_en": "ERLER-ZIMMER (EZ) — Anatomical Models",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "ERLER-ZIMMER (EZ · Germany)",
+            "budget": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อกหุ่นจำลองกายวิภาค (ERLER-ZIMMER)"
+          }
+        ],
+        "contact_reps": [
+          {
+            "name": "คุณมินท์มันตา ฐิติกุลธีรากรณ์ (Minmunta Thitikulteerakorn)",
+            "role": "ผู้จัดการฝ่ายขายระดับประเทศ (National Sales Manager — M MEDI)",
+            "phone": "099-889-8694 (+669 9889-8694)",
+            "email": "minmunta_t@m-medi.com",
+            "pdf_label": "M MEDI (เอ็มเมดิ)",
+            "pdf_rows": 2,
+            "pdf_items": [
+              "แคตตาล็อกที่ 1: ENF KOREA (www.enfkorea.net) — Anatomy Models New Edition (Best Quality, Best Value and Best Service) หุ่นจำลองกายวิภาคศาสตร์คุณภาพสูงจากเกาหลี",
+              "แคตตาล็อกที่ 2: ERLER-ZIMMER (EZ) — ANATOMICAL MODELS หุ่นจำลองกายวิภาคและอวัยวะภายในมนุษย์มาตรฐานเยอรมนี",
+              "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Line: Model_Min Min)",
+            "products": "หุ่นจำลองกายวิภาคมนุษย์ (Anatomical Models): 1) แบรนด์ ENF KOREA (Anatomy Models New Edition · www.enfkorea.net) 2) แบรนด์ ERLER-ZIMMER (EZ · Anatomical Models)",
+            "other_channels": "มือถือ +669 9889-8694 (099-889-8694) · โทรสำนักงาน +66 2126-0332 (02-126-0332) · Line: Model_Min Min",
+            "note": "M MEDI — Digital enhancement of Medical Science · เลขผู้เสียภาษี 0125559003114"
+          }
+        ],
+        "bizcard": {
+          "card_no": 53,
+          "company_th": "บริษัท เอ็มเมดิ จำกัด (สำนักงานใหญ่)",
+          "company_en": "M MEDI (Digital enhancement of Medical Science)",
+          "logo_monogram": "MMD",
+          "brand_primary": "#1e293b",
+          "brand_accent": "#334155",
+          "brand_guideline": "M MEDI Corporate Identity — โทนสีเนวี-ซิลเวอร์ตามโลโก้ M MEDI (Digital enhancement of Medical Science) สื่อถึงเทคโนโลยีดิจิทัลทางการแพทย์ หุ่นจำลองคลินิก และระบบผู้ป่วยเสมือนจริง",
+          "employee_name": "คุณมินท์มันตา ฐิติกุลธีรากรณ์ (Minmunta Thitikulteerakorn)",
+          "job_title": "ผู้จัดการฝ่ายขายระดับประเทศ (National Sales Manager)",
+          "department": "ฝ่ายขายเทคโนโลยีการศึกษาทางการแพทย์และหุ่นจำลองคลินิก (Medical Science & Simulation Division)",
+          "phone_direct": "099-889-8694 (+669 9889-8694)",
+          "phone_office": "02-126-0332 (+66 2126-0332)",
+          "email_direct": "minmunta_t@m-medi.com",
+          "email_office": "minmunta_t@m-medi.com",
+          "website": "https://www.m-medi.com",
+          "line_id": "Model_Min Min",
+          "address": "63/27 ถนนกาญจนาภิเษก แขวงทับช้าง เขตสะพานสูง กรุงเทพมหานคร 10250",
+          "tax_id": "0125559003114",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "M MEDI (เอ็มเมดิ)",
+          "pdf_rows": 2,
+          "pdf_items": [
+            "แคตตาล็อกที่ 1: ENF KOREA (www.enfkorea.net) — Anatomy Models New Edition (Best Quality, Best Value and Best Service) หุ่นจำลองกายวิภาคศาสตร์คุณภาพสูงจากเกาหลี",
+            "แคตตาล็อกที่ 2: ERLER-ZIMMER (EZ) — ANATOMICAL MODELS หุ่นจำลองกายวิภาคและอวัยวะภายในมนุษย์มาตรฐานเยอรมนี",
+            "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+          ],
+          "products": "หุ่นจำลองกายวิภาคมนุษย์ (Anatomical Models): 1) แบรนด์ ENF KOREA (Anatomy Models New Edition · www.enfkorea.net) 2) แบรนด์ ERLER-ZIMMER (EZ · Anatomical Models)",
+          "other_channels": "มือถือ +669 9889-8694 · โทรสำนักงาน +66 2126-0332 · Line: Model_Min Min",
+          "note": "M MEDI (Digital enhancement of Medical Science) · ผู้จัดการฝ่ายขายระดับประเทศ: คุณมินท์มันตา ฐิติกุลธีรากรณ์ · โทร 099-889-8694 / 02-126-0332",
+          "source_badge": "นามบัตรผู้จัดการฝ่ายขายระดับประเทศ (M MEDI)",
+          "product_tags": [
+            "หุ่นจำลองกายวิภาค",
+            "ENF KOREA (Anatomy Models New Edition)",
+            "ERLER-ZIMMER (EZ Anatomical Models)"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ"
+        },
+        "is_custom_added": true,
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "prime-medical",
+        "short_name": "ไพรม์ เมดิคอล (Prime Medical Company Limited)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "address": "111 ซอยลาดพร้าว 126 ถนนลาดพร้าว แขวงพลับพลา เขตวังทองหลาง กรุงเทพฯ 10310",
+        "tel": "02-934-2160-75 (02 934 2160 - 75)",
+        "fax": "02-934-2177-79 (02 934 2177 - 79)",
+        "website": "https://www.prime.co.th",
+        "email": "Chainarong@prime.co.th",
+        "specialties": "ผู้แทนจำหน่ายหุ่นจำลองกายวิภาคและหุ่นฝึกทางการแพทย์แบรนด์ ERLER-ZIMMER (EZ — Experts in medical education since 1950 · มีราคาแสดงในเล่ม) ครอบคลุม Anatomical Models, Medical Simulators, 3D Printed Anatomy, Medical Imaging, Anatomical Charts, Physiotherapy, Veterinary Medicine และ Customized Products",
+        "brands": [
+          "ERLER-ZIMMER (EZ · มีราคาแสดงในเล่ม)",
+          "Anatomical Models",
+          "Medical Simulators",
+          "3D Printed Anatomy",
+          "Anatomical Charts"
+        ],
+        "name": "บริษัท ไพรม์ เมดิคอล จำกัด (สำนักงานใหญ่)",
+        "tax_id": "0105533030751",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ / สถาบันการแพทย์และเภสัชศาสตร์ — ผู้เชี่ยวชาญผลิตภัณฑ์",
+          "sales_division": "ฝ่ายผลิตภัณฑ์เครื่องมือแพทย์และหุ่นจำลองการศึกษา (Product Specialist — Prime Medical)",
+          "rep_name": "คุณชัยณรงค์ ข่าวดี (Chainarong Khawdee)",
+          "area_rep_hotline": "094-790-6919",
+          "sales_email_direct": "Chainarong@prime.co.th",
+          "line_id": "Model_ChainarongP...",
+          "protocol": "ติดต่อผู้เชี่ยวชาญผลิตภัณฑ์: คุณชัยณรงค์ ข่าวดี (Chainarong Khawdee) โทร. 094-790-6919 (09 4790 6919) · อีเมล Chainarong@prime.co.th · สำนักงาน 02-934-2160-75 · แคตตาล็อก ERLER-ZIMMER (มีราคาแสดงในเล่ม)"
+        },
+        "matched_items": [
+          {
+            "item_th": "ชุดหุ่นจำลองกายวิภาคมนุษย์และหุ่นฝึกทางการแพทย์ (ERLER-ZIMMER — มีราคาแสดงในเล่ม)",
+            "item_en": "ERLER-ZIMMER (EZ — Experts in medical education since 1950 · We ♡ Anatomy)",
+            "category": "เกณฑ์สภาเภสัชกรรม ข้อ 28 (Folder 28)",
+            "folder": "28",
+            "brand_model": "ERLER-ZIMMER (Anatomical Models, Medical Simulators, 3D Printed Anatomy, Charts)",
+            "budget": "มีราคาแสดงในเล่ม · ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ",
+            "requester": "คณะเภสัชศาสตร์ (กายวิภาคศาสตร์/สรีรวิทยา/คลินิก)",
+            "match_type": "quote",
+            "match_label": "แคตตาล็อก ERLER-ZIMMER (มีราคาแสดงในเล่ม)"
+          }
+        ],
+        "contact_reps": [
+          {
+            "name": "คุณชัยณรงค์ ข่าวดี (Chainarong Khawdee)",
+            "role": "ผู้เชี่ยวชาญผลิตภัณฑ์ (Product Specialist — Prime Medical Company Limited)",
+            "phone": "094-790-6919 (09 4790 6919)",
+            "email": "Chainarong@prime.co.th",
+            "pdf_label": "Prime Medical (ไพรม์ เมดิคอล)",
+            "pdf_rows": 2,
+            "pdf_items": [
+              "แคตตาล็อกหลัก: ERLER-ZIMMER (EZ — Experts in medical education since 1950 · We ♡ Anatomy) — ★ มีราคาแสดงในเล่ม",
+              "ครอบคลุม 8 หมวดสินค้าในแคตตาล็อก: 1) Anatomical Models (หุ่นจำลองกายวิภาค) 2) Medical Simulators (หุ่นฝึกทักษะการแพทย์) 3) 3D Printed Anatomy (หุ่นกายวิภาคพิมพ์ 3 มิติ) 4) Medical Imaging 5) Anatomical Charts (แผ่นภาพกายวิภาค) 6) Physiotherapy (กายภาพบำบัด) 7) Veterinary Medicine 8) Customized Products",
+              "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ (★ มีราคาแสดงในเล่ม)"
+            ],
+            "source": "นามบัตรผู้แทนจำหน่าย (Line: Model_ChainarongP...)",
+            "products": "ERLER-ZIMMER (EZ — ★ มีราคาแสดงในเล่ม): 1) Anatomical Models 2) Medical Simulators 3) 3D Printed Anatomy 4) Medical Imaging 5) Anatomical Charts 6) Physiotherapy 7) Veterinary Medicine 8) Customized Products",
+            "other_channels": "มือถือ 09 4790 6919 (094-790-6919) · โทรสำนักงาน 02 934 2160 - 75 · แฟกซ์ 02 934 2177 - 79 · Line: Model_ChainarongP...",
+            "note": "Prime Medical Company Limited (ISO 9001 / ISO 13485) · แคตตาล็อก ERLER-ZIMMER มีราคาแสดงในเล่ม"
+          }
+        ],
+        "bizcard": {
+          "card_no": 54,
+          "company_th": "บริษัท ไพรม์ เมดิคอล จำกัด (สำนักงานใหญ่)",
+          "company_en": "Prime Medical Company Limited (ISO 9001 / ISO 13485)",
+          "logo_monogram": "PRM",
+          "brand_primary": "#0f4c81",
+          "brand_accent": "#0d9488",
+          "brand_guideline": "Prime Medical Corporate Identity (ISO 9001 / ISO 13485) — โทนสีน้ำเงินเมดิคัล-เขียวมรกต EZ สื่อถึงผู้เชี่ยวชาญเครื่องมือแพทย์และหุ่นจำลองการศึกษาแบรนด์ ERLER-ZIMMER",
+          "employee_name": "คุณชัยณรงค์ ข่าวดี (Chainarong Khawdee)",
+          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์ (Product Specialist)",
+          "department": "ฝ่ายผลิตภัณฑ์เครื่องมือแพทย์และหุ่นจำลองการศึกษา (Medical Education & Simulation)",
+          "phone_direct": "094-790-6919 (09 4790 6919)",
+          "phone_office": "02-934-2160-75 (02 934 2160 - 75)",
+          "email_direct": "Chainarong@prime.co.th",
+          "email_office": "Chainarong@prime.co.th",
+          "website": "https://www.prime.co.th",
+          "line_id": "Model_ChainarongP...",
+          "address": "111 ซอยลาดพร้าว 126 ถนนลาดพร้าว แขวงพลับพลา เขตวังทองหลาง กรุงเทพฯ 10310",
+          "tax_id": "0105533030751",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Prime Medical (ไพรม์ เมดิคอล)",
+          "pdf_rows": 2,
+          "pdf_items": [
+            "แคตตาล็อกหลัก: ERLER-ZIMMER (EZ — Experts in medical education since 1950 · We ♡ Anatomy) — ★ มีราคาแสดงในเล่ม",
+            "ครอบคลุม 8 หมวดสินค้าในแคตตาล็อก: 1) Anatomical Models (หุ่นจำลองกายวิภาค) 2) Medical Simulators (หุ่นฝึกทักษะการแพทย์) 3) 3D Printed Anatomy (หุ่นกายวิภาคพิมพ์ 3 มิติ) 4) Medical Imaging 5) Anatomical Charts (แผ่นภาพกายวิภาค) 6) Physiotherapy (กายภาพบำบัด) 7) Veterinary Medicine 8) Customized Products",
+            "สถานะเอกสารสืบราคา: ☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ (★ มีราคาแสดงในเล่ม)"
+          ],
+          "products": "แบรนด์ ERLER-ZIMMER (EZ — ★ มีราคาแสดงในเล่ม): Anatomical Models (หุ่นจำลองกายวิภาค), Medical Simulators (หุ่นฝึกทางการแพทย์), 3D Printed Anatomy, Medical Imaging, Anatomical Charts, Physiotherapy, Veterinary Medicine, Customized Products",
+          "other_channels": "มือถือ 09 4790 6919 · โทรสำนักงาน 02 934 2160 - 75 · แฟกซ์ 02 934 2177 - 79 · Line: Model_ChainarongP...",
+          "note": "ผู้เชี่ยวชาญผลิตภัณฑ์: คุณชัยณรงค์ ข่าวดี · โทร 094-790-6919 · แคตตาล็อก ERLER-ZIMMER (EZ) มีราคาแสดงในเล่ม",
+          "source_badge": "นามบัตรผู้เชี่ยวชาญผลิตภัณฑ์ (Prime Medical · EZ)",
+          "product_tags": [
+            "ERLER-ZIMMER (★ มีราคาแสดงในเล่ม)",
+            "Anatomical Models",
+            "Medical Simulators",
+            "3D Printed Anatomy",
+            "Anatomical Charts & Physiotherapy"
+          ],
+          "doc_checklist": "☐ กำหนดราคา · ☐ ใบเสนอราคา · ☐ คู่เทียบ · ★ มีราคาแสดงในเล่ม"
+        },
+        "is_custom_added": true,
+        "is_anatomy_model_vendor": true
+      },
+      {
+        "id": "winnergy",
+        "short_name": "วินเนอร์ยี่ เมดิคอล (Winnergy Medical PCL)",
+        "category_id": "molecular",
+        "category_name": "ชีววิทยาโมเลกุล & Cell Imaging",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "634/4 ซอยรามคำแหง 39 (เทพลีลา 1) ถนนประชาอุทิศ แขวงวังทองหลาง เขตวังทองหลาง กรุงเทพมหานคร 10310",
+        "tel": "02-725-0888",
+        "fax": "02-725-0880",
+        "website": "https://www.winmed.com",
+        "email": "yanisa.san@winnergy.co.th",
+        "specialties": "ตัวแทนจำหน่ายเครื่องมือวิทยาศาสตร์ ชีววิทยาโมเลกุล เพาะเลี้ยงเซลล์ ตู้แช่เยือกแข็งทางการแพทย์ และอุปกรณ์ห้องปฏิบัติการแบรนด์ชั้นนำ: GenScript, Thermo Fisher Scientific, OriGen, Midea, Yamato Scientific และอื่นๆ",
+        "brands": [
+          "GenScript",
+          "Thermo Fisher Scientific",
+          "OriGen",
+          "Midea Biomedical",
+          "Yamato Scientific"
+        ],
+        "name": "บริษัท วินเนอร์ยี่ เมดิคอล จำกัด (มหาชน) (Winnergy Medical Public Company Limited)",
+        "tax_id": "0107563000240",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว (บริษัทมหาชน WINMED)",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [
+            1
+          ],
+          "coordinators": [
+            "PL"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 1 (คุณญานิศา แซนเดอร์สัน - แตงโม | ข้อมูลจาก PL): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมือวิทยาศาสตร์และเทคโนโลยีชีวภาพ (Biomedical & Life Sciences — WINMED)",
+          "rep_name": "คุณญานิศา แซนเดอร์สัน (แตงโม)",
+          "area_rep_hotline": "088-751-7224",
+          "sales_email_direct": "yanisa.san@winnergy.co.th",
+          "line_id": "0887517224 (คุณแตงโม ญานิศา)",
+          "protocol": "ติดต่อคุณญานิศา แซนเดอร์สัน (แตงโม) โทร 088-751-7224 · อีเมล yanisa.san@winnergy.co.th · ดูแล GenScript, Thermo Fisher Scientific, OriGen, Midea, Yamato Scientific (ข้อมูลจาก PL)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณญานิศา แซนเดอร์สัน (แตงโม)",
+            "role": "ผู้แทนขาย (Sales Representative — Winnergy Medical PCL · ข้อมูลจาก PL)",
+            "phone": "088-751-7224",
+            "email": "yanisa.san@winnergy.co.th",
+            "pdf_label": "Winnergy Medical (WINMED)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ลำดับ 1 (PL): ครุภัณฑ์และวัสดุวิทยาศาสตร์แบรนด์ GenScript, Thermo Fisher Scientific, OriGen, Midea, Yamato Scientific และอื่นๆ"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 1 (PL)",
+            "products": "GenScript, Thermo Fisher Scientific, OriGen, Midea, Yamato Scientific และอื่นๆ",
+            "other_channels": "โทรสำนักงาน 02-725-0888 · ข้อมูลจาก PL · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 1 (PL): คุณญานิศา แซนเดอร์สัน (แตงโม) โทร 088-751-7224 · ส่งเมลล์และตอบกลับแล้ว"
+          }
+        ],
+        "bizcard": {
+          "card_no": 55,
+          "company_th": "บริษัท วินเนอร์ยี่ เมดิคอล จำกัด (มหาชน)",
+          "company_en": "Winnergy Medical Public Company Limited (WINMED)",
+          "logo_monogram": "WIN",
+          "brand_primary": "#0f2e5a",
+          "brand_accent": "#e11d48",
+          "brand_guideline": "Winnergy Medical (WINMED) Corporate Identity — โทนสีน้ำเงิน-แดงเมดิคัล สื่อถึงผู้นำนวัตกรรมทางการแพทย์ ชีววิทยาโมเลกุล และเทคโนโลยีเซลล์บำบัดระดับสากล",
+          "employee_name": "คุณญานิศา แซนเดอร์สัน (แตงโม)",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก PL)",
+          "department": "ฝ่ายเครื่องมือวิทยาศาสตร์และเทคโนโลยีชีวภาพ (Life Sciences & Biomedical Division)",
+          "phone_direct": "088-751-7224",
+          "phone_office": "02-725-0888",
+          "email_direct": "yanisa.san@winnergy.co.th",
+          "email_office": "info@winnergy.co.th",
+          "website": "https://www.winmed.com",
+          "line_id": "0887517224 (คุณแตงโม ญานิศา)",
+          "address": "634/4 ซอยรามคำแหง 39 (เทพลีลา 1) ถนนประชาอุทิศ แขวงวังทองหลาง เขตวังทองหลาง กรุงเทพมหานคร 10310",
+          "tax_id": "0107563000240",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Winnergy Medical (WINMED)",
+          "pdf_rows": 1,
+          "pdf_items": [
+            "ลำดับ 1 (PL): ครุภัณฑ์และวัสดุวิทยาศาสตร์แบรนด์ GenScript, Thermo Fisher Scientific, OriGen, Midea, Yamato Scientific และอื่นๆ"
+          ],
+          "products": "GenScript, Thermo Fisher Scientific, OriGen, Midea, Yamato Scientific และอื่นๆ",
+          "status_y71": "ลำดับ 1 (คุณแตงโม ญานิศา · PL): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล",
+          "other_channels": "มือถือ 088-751-7224 · สำนักงาน 02-725-0888 · แฟกซ์ 02-725-0880",
+          "note": "คุณญานิศา แซนเดอร์สัน (แตงโม) โทร 088-751-7224 · yanisa.san@winnergy.co.th · ข้อมูลจาก PL (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 1 (PL)",
+          "product_tags": [
+            "GenScript",
+            "Thermo Fisher Scientific",
+            "OriGen",
+            "Midea Biomedical",
+            "Yamato Scientific"
+          ]
+        }
+      },
+      {
+        "id": "nexbio",
+        "short_name": "เน็กซ์ไบโอ (Nexbio Thailand Co., Ltd.)",
+        "category_id": "molecular",
+        "category_name": "ชีววิทยาโมเลกุล & Cell Imaging",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "600/15 หมู่บ้านบี สแควร์ พระราม 9-เหม่งจ๋าย ซอยรามคำแหง 39 (เทพลีลา 1) แขวงวังทองหลาง เขตวังทองหลาง กรุงเทพมหานคร 10310",
+        "tel": "02-530-7833, 02-530-7839",
+        "fax": "02-530-7110",
+        "website": "https://www.nexbio.co.th",
+        "email": "walanpat@nexbio.asia",
+        "specialties": "ตัวแทนจำหน่ายเครื่องมือวิทยาศาสตร์ ครุภัณฑ์ชีววิทยาโมเลกุล (Molecular Biology) พันธุศาสตร์ และอุปกรณ์ห้องปฏิบัติการเทคโนโลยีชีวภาพ",
+        "brands": [
+          "Molecular Biology Instruments",
+          "Life Science & Genomics",
+          "PCR & Nucleic Acid Extraction"
+        ],
+        "name": "บริษัท เน็กซ์ไบโอ (ประเทศไทย) จำกัด (Nexbio (Thailand) Co., Ltd.)",
+        "tax_id": "0125558004494",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [
+            2
+          ],
+          "coordinators": [
+            "PL"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 2 (คุณวลัญช์พัชร์ สวัสดิกุล - หญิง | ข้อมูลจาก PL): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมือชีววิทยาโมเลกุล (Molecular & Life Sciences — Nexbio)",
+          "rep_name": "คุณวลัญช์พัชร์ สวัสดิกุล (หญิง)",
+          "area_rep_hotline": "096-165-6242",
+          "sales_email_direct": "walanpat@nexbio.asia",
+          "line_id": "0961656242 (คุณหญิง วลัญช์พัชร์)",
+          "protocol": "ติดต่อคุณวลัญช์พัชร์ สวัสดิกุล (หญิง) โทร 096-165-6242 · อีเมล walanpat@nexbio.asia · ข้อมูลจาก PL (ส่งเมลล์และตอบกลับแล้ว)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณวลัญช์พัชร์ สวัสดิกุล (หญิง)",
+            "role": "ผู้แทนขาย (Sales Representative — Nexbio (Thailand) Co., Ltd. · ข้อมูลจาก PL)",
+            "phone": "096-165-6242",
+            "email": "walanpat@nexbio.asia",
+            "pdf_label": "Nexbio (เน็กซ์ไบโอ)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ลำดับ 2 (PL): ครุภัณฑ์กลุ่มชีววิทยาโมเลกุลและเทคโนโลยีชีวภาพ (Molecular Related Equipment)"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 2 (PL)",
+            "products": "ครุภัณฑ์และน้ำยาด้านชีววิทยาโมเลกุล (Molecular Biology), พันธุศาสตร์ และเทคโนโลยีชีวภาพ",
+            "other_channels": "โทรสำนักงาน 02-530-7833 · ข้อมูลจาก PL · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 2 (PL): คุณวลัญช์พัชร์ สวัสดิกุล (หญิง) โทร 096-165-6242 · ส่งเมลล์และตอบกลับแล้ว"
+          }
+        ],
+        "bizcard": {
+          "card_no": 56,
+          "company_th": "บริษัท เน็กซ์ไบโอ (ประเทศไทย) จำกัด",
+          "company_en": "Nexbio (Thailand) Co., Ltd.",
+          "logo_monogram": "NXB",
+          "brand_primary": "#1e3a8a",
+          "brand_accent": "#0284c7",
+          "brand_guideline": "Nexbio Corporate Identity — โทนสีน้ำเงินไบโอเทค-ฟ้าสด สื่อถึงนวัตกรรมอณูชีววิทยาและเทคโนโลยีชีวภาพสมัยใหม่",
+          "employee_name": "คุณวลัญช์พัชร์ สวัสดิกุล (หญิง)",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก PL)",
+          "department": "ฝ่ายขายครุภัณฑ์ชีววิทยาโมเลกุล (Molecular & Life Sciences Division)",
+          "phone_direct": "096-165-6242",
+          "phone_office": "02-530-7833, 02-530-7839",
+          "email_direct": "walanpat@nexbio.asia",
+          "email_office": "info@nexbio.co.th",
+          "website": "https://www.nexbio.co.th",
+          "line_id": "0961656242 (คุณหญิง วลัญช์พัชร์)",
+          "address": "600/15 หมู่บ้านบี สแควร์ พระราม 9-เหม่งจ๋าย ซอยรามคำแหง 39 (เทพลีลา 1) แขวงวังทองหลาง เขตวังทองหลาง กรุงเทพมหานคร 10310",
+          "tax_id": "0125558004494",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Nexbio (เน็กซ์ไบโอ)",
+          "pdf_rows": 1,
+          "pdf_items": [
+            "ลำดับ 2 (PL): ครุภัณฑ์กลุ่มชีววิทยาโมเลกุลและเทคโนโลยีชีวภาพ (Molecular Related Equipment)"
+          ],
+          "products": "ครุภัณฑ์และน้ำยาด้านชีววิทยาโมเลกุล (Molecular Biology), พันธุศาสตร์ และเทคโนโลยีชีวภาพ",
+          "status_y71": "ลำดับ 2 (คุณหญิง วลัญช์พัชร์ · PL): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล",
+          "other_channels": "มือถือ 096-165-6242 · สำนักงาน 02-530-7833, 02-530-7839 · แฟกซ์ 02-530-7110",
+          "note": "คุณวลัญช์พัชร์ สวัสดิกุล (หญิง) โทร 096-165-6242 · walanpat@nexbio.asia · ข้อมูลจาก PL (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 2 (PL)",
+          "product_tags": [
+            "Molecular Biology Instruments",
+            "Life Science & Genomics",
+            "PCR & Nucleic Acid Extraction"
+          ]
+        }
+      },
+      {
+        "id": "geneplus",
+        "short_name": "ยีนพลัส (GenePlus Co., Ltd.)",
+        "category_id": "molecular",
+        "category_name": "ชีววิทยาโมเลกุล & Cell Imaging",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "240/56, 240/58 อาคารอโยธยา ทาวเวอร์ ชั้น 24 ถนนรัชดาภิเษก แขวงห้วยขวาง เขตห้วยขวาง กรุงเทพมหานคร 10310",
+        "tel": "086-669-8997",
+        "website": "http://www.gene-plus.com",
+        "email": "arthit@gene-plus.com",
+        "specialties": "ผู้แทนจำหน่ายครุภัณฑ์ชีววิทยาโมเลกุล พันธุศาสตร์ เครื่องเพิ่มปริมาณสารพันธุกรรม (PCR / qPCR) เครื่องวิเคราะห์ลำดับเบส (NGS) และระบบวิเคราะห์กรดนิวคลีอิกอัตโนมัติ แบรนด์ MGI, BIO-GENER, Roche, BiOptic",
+        "brands": [
+          "MGI",
+          "BIO-GENER",
+          "Roche",
+          "BiOptic"
+        ],
+        "name": "บริษัท ยีนพลัส จำกัด (GenePlus Co., Ltd.)",
+        "tax_id": "0105547090530",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [
+            9
+          ],
+          "coordinators": [
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": true,
+          "summary": "ลำดับ 9 (คุณอาทิตย์ ศิริธีราเจษฎ์ - นม | ข้อมูลจาก SA): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูลแล้ว TRUE (MGI, BIO-GENER, Roche, Bioptic)"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมืออณูชีววิทยาและจีโนมิกส์ (Molecular & Genomics Division — GenePlus)",
+          "rep_name": "คุณอาทิตย์ ศิริธีราเจษฎ์ (นม)",
+          "area_rep_hotline": "086-669-8997",
+          "sales_email_direct": "arthit@gene-plus.com",
+          "line_id": "0866698997 (คุณนม อาทิตย์)",
+          "protocol": "ติดต่อคุณอาทิตย์ ศิริธีราเจษฎ์ (นม) โทร 086-669-8997 · อีเมล arthit@gene-plus.com · ดูแลแบรนด์ MGI, BIO-GENER, Roche, BiOptic (ข้อมูลจาก SA · ได้รับข้อมูลแล้ว ✓)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณอาทิตย์ ศิริธีราเจษฎ์ (นม)",
+            "role": "ผู้แทนขาย (Sales Representative — GenePlus Co., Ltd. · ข้อมูลจาก SA)",
+            "phone": "086-669-8997",
+            "email": "arthit@gene-plus.com",
+            "pdf_label": "GenePlus (ยีนพลัส)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ลำดับ 9 (SA): ครุภัณฑ์ชีววิทยาโมเลกุลและพันธุศาสตร์แบรนด์ MGI, BIO-GENER, Roche, BiOptic (ได้รับข้อมูลแล้ว ✓)"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 9 (SA — ได้รับข้อมูลแล้ว)",
+            "products": "MGI, BIO-GENER, Roche, BiOptic",
+            "other_channels": "ข้อมูลจาก SA · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล TRUE",
+            "note": "ลำดับ 9 (SA): คุณอาทิตย์ ศิริธีราเจษฎ์ (นม) โทร 086-669-8997 · ดูแล MGI, BIO-GENER, Roche, BiOptic · ได้รับข้อมูลแล้ว ✓"
+          }
+        ],
+        "bizcard": {
+          "card_no": 57,
+          "company_th": "บริษัท ยีนพลัส จำกัด",
+          "company_en": "GenePlus Co., Ltd.",
+          "logo_monogram": "GPL",
+          "brand_primary": "#065f46",
+          "brand_accent": "#10b981",
+          "brand_guideline": "GenePlus Genomics Identity — โทนสีเขียวมรกต-ไบโอเทค สื่อถึงเทคโนโลยีจีโนมิกส์ การถอดรหัสพันธุกรรม และอณูชีววิทยาความแม่นยำสูง",
+          "employee_name": "คุณอาทิตย์ ศิริธีราเจษฎ์ (นม)",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก SA)",
+          "department": "ฝ่ายขายเครื่องมืออณูชีววิทยาและจีโนมิกส์ (Molecular & Genomics Division)",
+          "phone_direct": "086-669-8997",
+          "phone_office": "086-669-8997",
+          "email_direct": "arthit@gene-plus.com",
+          "email_office": "arthit@gene-plus.com",
+          "website": "http://www.gene-plus.com",
+          "line_id": "0866698997 (คุณนม อาทิตย์)",
+          "address": "240/56, 240/58 อาคารอโยธยา ทาวเวอร์ ชั้น 24 ถนนรัชดาภิเษก แขวงห้วยขวาง เขตห้วยขวาง กรุงเทพมหานคร 10310",
+          "tax_id": "0105547090530",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "GenePlus (ยีนพลัส)",
+          "pdf_rows": 1,
+          "pdf_items": [
+            "ลำดับ 9 (SA): ครุภัณฑ์ชีววิทยาโมเลกุลและพันธุศาสตร์แบรนด์ MGI, BIO-GENER, Roche, BiOptic (ได้รับข้อมูลแล้ว ✓)"
+          ],
+          "products": "MGI, BIO-GENER, Roche, BiOptic (ครุภัณฑ์ชีววิทยาโมเลกุล, PCR/qPCR, NGS และ Capillary Electrophoresis)",
+          "status_y71": "ลำดับ 9 (คุณนม อาทิตย์ · SA): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | ได้รับข้อมูลแล้ว ✓",
+          "other_channels": "มือถือ 086-669-8997 · อีเมล arthit@gene-plus.com",
+          "note": "คุณอาทิตย์ ศิริธีราเจษฎ์ (นม) โทร 086-669-8997 · MGI, BIO-GENER, Roche, BiOptic · ข้อมูลจาก SA (ได้รับข้อมูลแล้ว ✓)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 9 (SA · ได้รับข้อมูลแล้ว)",
+          "product_tags": [
+            "MGI",
+            "BIO-GENER",
+            "Roche",
+            "BiOptic"
+          ]
+        }
+      },
+      {
+        "id": "scitrader",
+        "short_name": "ไซ เทรดเดอร์ (Sci Trader Co., Ltd.)",
+        "category_id": "general",
+        "category_name": "เครื่องมือพื้นฐาน & สภาเภสัชกรรม",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "559/115 หมู่บ้านธนาพัฒน์ เฮ้าส์ ถนนนนทรี แขวงช่องนนทรี เขตยานนาวา กรุงเทพมหานคร 10120",
+        "tel": "083-468-0960",
+        "website": "https://www.scitrader.co.th",
+        "email": "sale@scitrader.co.th",
+        "specialties": "ตัวแทนจำหน่ายเครื่องมือวิทยาศาสตร์พื้นฐาน ครุภัณฑ์ห้องปฏิบัติการทางเภสัชศาสตร์และเคมีวิเคราะห์ เครื่องแก้ว และวัสดุวิทยาศาสตร์",
+        "brands": [
+          "Laboratory Equipment",
+          "Scientific Instruments",
+          "General Labware"
+        ],
+        "name": "บริษัท ไซ เทรดเดอร์ จำกัด (Sci Trader Co., Ltd.)",
+        "tax_id": "0105556025532",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [
+            10
+          ],
+          "coordinators": [
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 10 (คุณธีรพงษ์ | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมือวิทยาศาสตร์ (Sales Division — Sci Trader)",
+          "rep_name": "คุณธีรพงษ์",
+          "area_rep_hotline": "083-468-0960",
+          "sales_email_direct": "sale@scitrader.co.th",
+          "line_id": "0834680960 (คุณธีรพงษ์)",
+          "protocol": "ติดต่อคุณธีรพงษ์ โทร 083-468-0960 · อีเมล sale@scitrader.co.th · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณธีรพงษ์",
+            "role": "ผู้แทนขาย (Sales Representative — Sci Trader Co., Ltd. · ข้อมูลจาก JM)",
+            "phone": "083-468-0960",
+            "email": "sale@scitrader.co.th",
+            "pdf_label": "Sci Trader (ไซ เทรดเดอร์)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ลำดับ 10 (JM): ครุภัณฑ์และเครื่องมือวิทยาศาสตร์ห้องปฏิบัติการ"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 10 (JM)",
+            "products": "เครื่องมือวิทยาศาสตร์พื้นฐานและครุภัณฑ์ห้องปฏิบัติการ",
+            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 10 (JM): คุณธีรพงษ์ โทร 083-468-0960 · sale@scitrader.co.th · ส่งเมลล์และตอบกลับแล้ว"
+          }
+        ],
+        "bizcard": {
+          "card_no": 58,
+          "company_th": "บริษัท ไซ เทรดเดอร์ จำกัด",
+          "company_en": "Sci Trader Co., Ltd.",
+          "logo_monogram": "SCT",
+          "brand_primary": "#1e293b",
+          "brand_accent": "#2563eb",
+          "brand_guideline": "Sci Trader Corporate Identity — โทนสีกรมท่า-น้ำเงิน สื่อถึงความน่าเชื่อถือด้านการจัดหาเครื่องมือและอุปกรณ์ห้องปฏิบัติการวิทยาศาสตร์",
+          "employee_name": "คุณธีรพงษ์",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก JM)",
+          "department": "ฝ่ายขายเครื่องมือวิทยาศาสตร์ (Scientific Instrument Sales)",
+          "phone_direct": "083-468-0960",
+          "phone_office": "083-468-0960",
+          "email_direct": "sale@scitrader.co.th",
+          "email_office": "sale@scitrader.co.th",
+          "website": "https://www.scitrader.co.th",
+          "line_id": "0834680960 (คุณธีรพงษ์)",
+          "address": "559/115 หมู่บ้านธนาพัฒน์ เฮ้าส์ ถนนนนทรี แขวงช่องนนทรี เขตยานนาวา กรุงเทพมหานคร 10120",
+          "tax_id": "0105556025532",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Sci Trader (ไซ เทรดเดอร์)",
+          "pdf_rows": 1,
+          "pdf_items": [
+            "ลำดับ 10 (JM): ครุภัณฑ์และเครื่องมือวิทยาศาสตร์ห้องปฏิบัติการ"
+          ],
+          "products": "เครื่องมือวิทยาศาสตร์พื้นฐาน ครุภัณฑ์ห้องปฏิบัติการ และวัสดุวิทยาศาสตร์",
+          "status_y71": "ลำดับ 10 (คุณธีรพงษ์ · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล",
+          "other_channels": "มือถือ 083-468-0960 · อีเมล sale@scitrader.co.th",
+          "note": "คุณธีรพงษ์ โทร 083-468-0960 · sale@scitrader.co.th · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 10 (JM)",
+          "product_tags": [
+            "Laboratory Equipment",
+            "Scientific Instruments",
+            "General Labware"
+          ]
+        }
+      },
+      {
+        "id": "biomed-diagnostics",
+        "short_name": "ไบโอเมด ไดแอกนอสติกส์ (Biomed Diagnostics Thailand)",
+        "category_id": "molecular",
+        "category_name": "ชีววิทยาโมเลกุล & Cell Imaging",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "1518/4 อาคารเก่งรุ่งเรืองชัย ชั้น 7 ถนนประชาราษฎร์ 1 แขวงวงศ์สว่าง เขตบางซื่อ กรุงเทพมหานคร 10800",
+        "tel": "02-587-0256",
+        "website": "https://www.biomedthai.com",
+        "email": "sales@biomedthai.com",
+        "specialties": "ตัวแทนจำหน่ายเครื่องมือแพทย์และวิทยาศาสตร์การวินิจฉัยระดับโมเลกุล จุลชีววิทยา อิมมูโนวิทยา และอุปกรณ์ห้องปฏิบัติการชีวเวชศาสตร์",
+        "brands": [
+          "Molecular & Clinical Diagnostics",
+          "Microbiology & Immunology",
+          "Biomedical Lab Instruments"
+        ],
+        "name": "บริษัท ไบโอเมด ไดแอกนอสติกส์ (ประเทศไทย) จำกัด (Biomed Diagnostics (Thailand) Co., Ltd.)",
+        "tax_id": "0125546003765",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [
+            11
+          ],
+          "coordinators": [
+            "JM"
+          ],
+          "email_sent": true,
+          "replied": true,
+          "data_received": false,
+          "summary": "ลำดับ 11 (คุณธนินท์ตรา ช่วงชัย - โบว์ | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมือวิทยาศาสตร์และวินิจฉัย (Sales Division — Biomed Diagnostics)",
+          "rep_name": "คุณธนินท์ตรา ช่วงชัย (โบว์)",
+          "area_rep_hotline": "02-587-0256 ต่อ 58",
+          "sales_email_direct": "sales@biomedthai.com",
+          "line_id": "ติดต่อผ่าน 02-587-0256 ต่อ 58 (คุณโบว์)",
+          "protocol": "ติดต่อคุณธนินท์ตรา ช่วงชัย (โบว์) โทร 02-587-0256 ต่อ 58 · อีเมล sales@biomedthai.com · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณธนินท์ตรา ช่วงชัย (โบว์)",
+            "role": "ผู้แทนขาย (Sales Representative — Biomed Diagnostics Thailand · ข้อมูลจาก JM)",
+            "phone": "02-587-0256 ต่อ 58",
+            "email": "sales@biomedthai.com",
+            "pdf_label": "Biomed Diagnostics (ไบโอเมด ไดแอกนอสติกส์)",
+            "pdf_rows": 1,
+            "pdf_items": [
+              "ลำดับ 11 (JM): ครุภัณฑ์วิทยาศาสตร์ จุลชีววิทยา และชีววิทยาโมเลกุล"
+            ],
+            "source": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 11 (JM)",
+            "products": "เครื่องมือวิทยาศาสตร์การวินิจฉัยระดับโมเลกุล จุลชีววิทยา และอุปกรณ์ห้องปฏิบัติการ",
+            "other_channels": "โทร 02-587-0256 ต่อ 58 · ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
+            "note": "ลำดับ 11 (JM): คุณธนินท์ตรา ช่วงชัย (โบว์) โทร 02-587-0256 ต่อ 58 · sales@biomedthai.com · ส่งเมลล์และตอบกลับแล้ว"
+          }
+        ],
+        "bizcard": {
+          "card_no": 59,
+          "company_th": "บริษัท ไบโอเมด ไดแอกนอสติกส์ (ประเทศไทย) จำกัด",
+          "company_en": "Biomed Diagnostics (Thailand) Co., Ltd.",
+          "logo_monogram": "BMDX",
+          "brand_primary": "#7c2d12",
+          "brand_accent": "#ea580c",
+          "brand_guideline": "Biomed Diagnostics Identity — โทนสีน้ำตาลแดง-ส้มไบโอเมด สื่อถึงความเชี่ยวชาญด้านเทคโนโลยีการวินิจฉัยทางชีวเวชศาสตร์และจุลชีววิทยา",
+          "employee_name": "คุณธนินท์ตรา ช่วงชัย (โบว์)",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก JM)",
+          "department": "ฝ่ายขายเครื่องมือวิทยาศาสตร์และชีวเวชศาสตร์ (Diagnostic & Scientific Sales)",
+          "phone_direct": "02-587-0256 ต่อ 58",
+          "phone_office": "02-587-0256",
+          "email_direct": "sales@biomedthai.com",
+          "email_office": "sales@biomedthai.com",
+          "website": "https://www.biomedthai.com",
+          "line_id": "02-587-0256 ต่อ 58 (คุณโบว์ ธนินท์ตรา)",
+          "address": "1518/4 อาคารเก่งรุ่งเรืองชัย ชั้น 7 ถนนประชาราษฎร์ 1 แขวงวงศ์สว่าง เขตบางซื่อ กรุงเทพมหานคร 10800",
+          "tax_id": "0125546003765",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Biomed Diagnostics (ไบโอเมดฯ)",
+          "pdf_rows": 1,
+          "pdf_items": [
+            "ลำดับ 11 (JM): ครุภัณฑ์วิทยาศาสตร์ จุลชีววิทยา และชีววิทยาโมเลกุล"
+          ],
+          "products": "เครื่องมือวิทยาศาสตร์การวินิจฉัยระดับโมเลกุล จุลชีววิทยา อิมมูโนวิทยา และอุปกรณ์ห้องปฏิบัติการ",
+          "status_y71": "ลำดับ 11 (คุณโบว์ ธนินท์ตรา · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล",
+          "other_channels": "โทร 02-587-0256 ต่อ 58 · อีเมล sales@biomedthai.com",
+          "note": "คุณธนินท์ตรา ช่วงชัย (โบว์) โทร 02-587-0256 ต่อ 58 · sales@biomedthai.com · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)",
+          "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 11 (JM)",
+          "product_tags": [
+            "Molecular & Clinical Diagnostics",
+            "Microbiology & Immunology",
+            "Biomedical Lab Instruments"
+          ]
         }
       }
     ],
