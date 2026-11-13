@@ -1,5 +1,5 @@
 {
-  "generated_at": "ปรับปรุงล่าสุด 12 พ.ย. 2569 (รวมไฟล์ส่ง vendor, ไฟล์ SA ฉบับส่ง vendor, นามบัตรผู้แทนจำหน่าย 59 บริษัท, แคตตาล็อกหุ่นจำลองกายวิภาค 7 บริษัท และตารางติดตามสถานะครุภัณฑ์ปี 71)",
+  "generated_at": "ปรับปรุงล่าสุด 13 พ.ย. 2569 (รวมคำขอ NK 29 รายการ, รายการส่ง vendor, ไฟล์ SA ฉบับส่ง vendor, นามบัตรผู้แทนจำหน่าย 60 บริษัท, แคตตาล็อกหุ่นจำลองกายวิภาค 7 บริษัท และตารางติดตามสถานะครุภัณฑ์ปี 71)",
   "title": "เปรียบเทียบครุภัณฑ์คณะเภสัชศาสตร์: ปี 71, รายการตามความเชี่ยวชาญ และประกาศสภาเภสัชกรรม 7/2558",
   "metrics": {
     "research_total": {
@@ -15882,17 +15882,17 @@
   },
   "distributors_data": {
     "summary": {
-      "total_companies": 59,
+      "total_companies": 60,
       "total_55_items": 56,
       "total_matched_equipment": 56,
-      "authorized_dealers_count": 54,
+      "authorized_dealers_count": 55,
       "quote_vendors_count": 29,
       "genz_items_count": 26,
       "year71_items_count": 101,
-      "rep_contacts_count": 30,
+      "rep_contacts_count": 31,
       "pdf_reps_count": 10,
       "email_reps_count": 5,
-      "direct_reps_total": 30
+      "direct_reps_total": 31
     },
     "companies": [
       {
@@ -22866,6 +22866,99 @@
             "Molecular & Clinical Diagnostics",
             "Microbiology & Immunology",
             "Biomedical Lab Instruments"
+          ]
+        }
+      },
+      {
+        "id": "mac",
+        "short_name": "เมดิคอล แอพพลายแอนซ์ เซ็นเตอร์ (Medical Appliance Center / MAC)",
+        "category_id": "pharma",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "680/3 ซอยพัฒนาการ 38 ถนนพัฒนาการ แขวงสวนหลวง เขตสวนหลวง กรุงเทพฯ 10250",
+        "tel": "0 2318 8288-89",
+        "fax": "0 2318 8255",
+        "website": "",
+        "email": "rak_anurak@yahoo.com",
+        "specialties": "จัดจำหน่ายและให้บริการเครื่องมือ อุปกรณ์ทางการแพทย์ เวชภัณฑ์ และวัสดุอุปกรณ์วิทยาศาสตร์",
+        "brands": [
+          "MAC",
+          "Medical & Clinical Appliances",
+          "Laboratory Equipment",
+          "Scientific Supplies"
+        ],
+        "name": "บริษัท เมดิคอล แอพพลายแอนซ์ เซ็นเตอร์ จำกัด",
+        "tax_id": "0105549074914",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": false,
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [],
+          "email_sent": false,
+          "replied": false,
+          "data_received": false,
+          "summary": "ผู้แทนจำหน่ายเครื่องมือแพทย์และอุปกรณ์วิทยาศาสตร์ (ข้อมูลจากนามบัตร)"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายดูแลลูกค้าสัมพันธ์ (Customer Relations — Medical Appliance Center)",
+          "rep_name": "คุณกฤษดาพงษ์ กุลปะละ",
+          "area_rep_hotline": "08 5936 0839",
+          "sales_email_direct": "krisadapong3011@gmail.com",
+          "line_id": "0859360839 (ค้นหาด้วยเบอร์โทร)",
+          "protocol": "ติดต่อคุณกฤษดาพงษ์ กุลปะละ (พนักงานดูแลลูกค้าสัมพันธ์) โทร 08 5936 0839 · อีเมล krisadapong3011@gmail.com / rak_anurak@yahoo.com · สำนักงาน 0 2318 8288-89"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณกฤษดาพงษ์ กุลปะละ",
+            "role": "พนักงานดูแลลูกค้าสัมพันธ์ (Customer Relations — Medical Appliance Center Co., Ltd.)",
+            "phone": "08 5936 0839",
+            "email": "krisadapong3011@gmail.com",
+            "pdf_label": "MAC (เมดิคอล แอพพลายแอนซ์ เซ็นเตอร์)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "นามบัตรผู้แทนจำหน่าย (Medical Appliance Center Co., Ltd.)",
+            "products": "เครื่องมือ อุปกรณ์ทางการแพทย์ เวชภัณฑ์ และวัสดุอุปกรณ์วิทยาศาสตร์",
+            "other_channels": "โทรสำนักงาน 0 2318 8288-89 · แฟกซ์ 0 2318 8255 · อีเมลสำนักงาน rak_anurak@yahoo.com",
+            "note": "คุณกฤษดาพงษ์ กุลปะละ โทร 08 5936 0839 · krisadapong3011@gmail.com · พนักงานดูแลลูกค้าสัมพันธ์"
+          }
+        ],
+        "bizcard": {
+          "card_no": 60,
+          "company_th": "บริษัท เมดิคอล แอพพลายแอนซ์ เซ็นเตอร์ จำกัด",
+          "company_en": "Medical Appliance Center Co., Ltd. (MAC)",
+          "logo_monogram": "MAC",
+          "brand_primary": "#166534",
+          "brand_accent": "#dc2626",
+          "brand_guideline": "Medical Appliance Center Identity — โทนสีเขียวการแพทย์-แดง MAC สื่อถึงความเชี่ยวชาญด้านเครื่องมือ อุปกรณ์ทางการแพทย์ และวัสดุอุปกรณ์วิทยาศาสตร์",
+          "employee_name": "คุณกฤษดาพงษ์ กุลปะละ",
+          "job_title": "พนักงานดูแลลูกค้าสัมพันธ์ (Customer Relations Officer)",
+          "department": "ฝ่ายดูแลลูกค้าสัมพันธ์ (Customer Relations Department)",
+          "phone_direct": "08 5936 0839",
+          "phone_office": "0 2318 8288-89",
+          "email_direct": "krisadapong3011@gmail.com",
+          "email_office": "rak_anurak@yahoo.com",
+          "website": "",
+          "line_id": "0859360839 (ค้นหาด้วยเบอร์โทร)",
+          "address": "680/3 ซอยพัฒนาการ 38 ถนนพัฒนาการ แขวงสวนหลวง เขตสวนหลวง กรุงเทพฯ 10250",
+          "tax_id": "0105549074914",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "MAC (เมดิคอล แอพพลายแอนซ์ เซ็นเตอร์)",
+          "pdf_rows": 0,
+          "pdf_items": [],
+          "products": "เครื่องมือ อุปกรณ์ทางการแพทย์ เวชภัณฑ์ และวัสดุอุปกรณ์วิทยาศาสตร์",
+          "status_y71": "เพิ่มจากนามบัตรผู้แทนจำหน่าย (MAC) · พนักงานดูแลลูกค้าสัมพันธ์",
+          "other_channels": "แฟกซ์ 0 2318 8255 · อีเมลสำนักงาน rak_anurak@yahoo.com",
+          "note": "คุณกฤษดาพงษ์ กุลปะละ (พนักงานดูแลลูกค้าสัมพันธ์) โทร 08 5936 0839 · krisadapong3011@gmail.com · สำนักงาน 0 2318 8288-89",
+          "source_badge": "นามบัตรผู้แทนจำหน่าย (Medical Appliance Center)",
+          "product_tags": [
+            "MAC",
+            "Medical Appliance Center",
+            "อุปกรณ์การแพทย์",
+            "เครื่องมือวิทยาศาสตร์"
           ]
         }
       }
