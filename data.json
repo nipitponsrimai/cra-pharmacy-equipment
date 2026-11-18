@@ -1,5 +1,5 @@
 {
-  "generated_at": "ปรับปรุงล่าสุด 13 พ.ย. 2569 (รวมคำขอ NK 29 รายการ, รายการส่ง vendor, ไฟล์ SA ฉบับส่ง vendor, นามบัตรผู้แทนจำหน่าย 60 บริษัท, แคตตาล็อกหุ่นจำลองกายวิภาค 7 บริษัท และตารางติดตามสถานะครุภัณฑ์ปี 71)",
+  "generated_at": "ปรับปรุงล่าสุด 18 พ.ย. 2569 (รวมคำขอ NK 29 รายการ, รายการส่ง vendor, ไฟล์ SA ฉบับส่ง vendor, นามบัตรผู้แทนจำหน่าย 63 บริษัท [รวมรายชื่อ อ.สัญญา SA 11 บริษัท], แคตตาล็อกหุ่นจำลองกายวิภาค 7 บริษัท และตารางติดตามสถานะครุภัณฑ์ปี 71)",
   "title": "เปรียบเทียบครุภัณฑ์คณะเภสัชศาสตร์: ปี 71, รายการตามความเชี่ยวชาญ และประกาศสภาเภสัชกรรม 7/2558",
   "metrics": {
     "research_total": {
@@ -15882,17 +15882,17 @@
   },
   "distributors_data": {
     "summary": {
-      "total_companies": 60,
+      "total_companies": 63,
       "total_55_items": 56,
       "total_matched_equipment": 56,
-      "authorized_dealers_count": 55,
+      "authorized_dealers_count": 58,
       "quote_vendors_count": 29,
       "genz_items_count": 26,
       "year71_items_count": 101,
-      "rep_contacts_count": 31,
+      "rep_contacts_count": 38,
       "pdf_reps_count": 10,
       "email_reps_count": 5,
-      "direct_reps_total": 31
+      "direct_reps_total": 38
     },
     "companies": [
       {
@@ -15905,7 +15905,7 @@
         "tel": "0-2318-8740, 0-2718-0500",
         "website": "http://www.becthai.com",
         "email": "sales@becthai.com",
-        "specialties": "เครื่องแก้ว, สารเคมี, ตู้ดูดควัน (Fume Hood), หม้อนึ่งฆ่าเชื้อ (Autoclave), เครื่องชั่ง, เครื่องมือวิเคราะห์ทั่วไป",
+        "specialties": "Scientific & Analytical Instruments, HPLC, UV-Vis, FTIR, Raman, NMR, Mass Spectrometers, SEM/TEM, เครื่องทดสอบยา (Dissolution, Disintegration, Tapped Density), Flow Cytometer, Centrifuge, Autoclave, Freeze Dryer, ตู้บ่ม, Fume Hood, เครื่องแก้ว",
         "brands": [
           "Yamato",
           "Hirayama",
@@ -16196,7 +16196,7 @@
           "other_channels": "",
           "note": "ดูแลกล้องจุลทรรศน์ Olympus, ตู้บ่ม/ตู้อบ Memmert และอ่างน้ำควบคุมอุณหภูมิ รวม 6 รายการ · ข้อมูลจาก JM (ส่งเมลล์และตอบกลับแล้ว)",
           "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (Becthai (เบคไทย) · 6 รายการ)",
-          "status_y71": "ลำดับ 8 (คุณสุพรรณิกา · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล",
+          "status_y71": "ติดต่อแล้ว ตอบกลับแล้ว ✓ (ข้อมูลตรงกับรายชื่อ อ.สัญญา SA)",
           "product_tags": [
             "Yamato",
             "Hirayama",
@@ -16217,7 +16217,7 @@
           "email_sent": true,
           "replied": true,
           "data_received": false,
-          "summary": "ลำดับ 8 (คุณสุพรรณิกา | ข้อมูลจาก JM): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+          "summary": "ติดต่อแล้ว ตอบกลับแล้ว ✓ (ข้อมูลตรงกับรายชื่อ อ.สัญญา SA 12/11/2026)"
         }
       },
       {
@@ -16249,11 +16249,11 @@
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
           "sales_division": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
-          "rep_name": "คุณยุวันดา สุรัสวดี (จูน) / คุณฐานิษ (Thanit)",
+          "rep_name": "คุณยุวันดา สุรัสวดี (จูน) / คุณฐานิต / คุณ Samonwan",
           "area_rep_hotline": "097-042-5141 (คุณจูน), 088-343-9657 (คุณฐานิษ)",
           "sales_email_direct": "yuwanda@sithiphorn.com, thanit@sithiphorn.com",
           "line_id": "@sithiphorn",
-          "protocol": "1) คุณยุวันดา (จูน) โทร 097-042-5141 (yuwanda@sithiphorn.com · ดูแล MEMMERT, OHAUS, EYELA · ได้รับข้อมูลแล้ว) 2) คุณฐานิษ โทร 088-343-9657 (thanit@sithiphorn.com · ดูแลเครื่องทดสอบยา Erweka)"
+          "protocol": "ติดต่อคุณฐานิต / คุณ Samonwan โทร 088-343-9657 · thanit@sithiphorn.com · สถานะ: ติดต่อแล้ว ตอบกลับแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)"
         },
         "matched_items": [
           {
@@ -16488,7 +16488,7 @@
           "brand_primary": "#0b3b2e",
           "brand_accent": "#059669",
           "brand_guideline": "Sithiphorn Associates (STP) Brand — โทนสีเขียวมรกต-กรมท่า สื่อถึงความแม่นยำด้านเครื่องมือวิเคราะห์และเทคโนโลยีการผลิตยาตามมาตรฐานเภสัชตำรับ (USP/BP)",
-          "employee_name": "คุณยุวันดา สุรัสวดี (จูน) / คุณฐานิษ",
+          "employee_name": "คุณยุวันดา (จูน) / คุณฐานิต / คุณ Samonwan",
           "job_title": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
           "department": "ผู้แทนขายสายตรง (Direct Sales Representative — STP)",
           "phone_direct": "097-042-5141 (คุณจูน), 088-343-9657 (คุณฐานิษ)",
@@ -16512,7 +16512,7 @@
           "other_channels": "",
           "note": "1) คุณยุวันดา สุรัสวดี (จูน) โทร 097-042-5141 (yuwanda@sithiphorn.com · MEMMERT, OHAUS, EYELA · SA ได้รับข้อมูลแล้ว ✓) 2) คุณฐานิษ โทร 088-343-9657 (thanit@sithiphorn.com · JM)",
           "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (STP (สิทธิพรแอสโซซิเอส) · 3 รายการ)",
-          "status_y71": "ลำดับ 6 (คุณจูน · SA): ส่งเมลล์ ✓ | ตอบกลับ ✓ | ได้รับข้อมูลแล้ว ✓ · ลำดับ 7 (คุณฐานิษ · JM): ส่งเมลล์ ✓ | รอตอบกลับ",
+          "status_y71": "ติดต่อแล้ว ตอบกลับแล้ว ✓ (ข้อมูลตรงกับรายชื่อ อ.สัญญา SA 12/11/2026)",
           "product_tags": [
             "Buchi",
             "Electrolab",
@@ -16546,7 +16546,7 @@
         "is_authorized_dealer": true,
         "address": "2533 ถ.สุขุมวิท แขวงบางจาก เขตพระโขนง กรุงเทพฯ 10260",
         "tel": "0-2790-4000, 0-2790-4444",
-        "website": "https://www.dksh.com/th-th/home/technology",
+        "website": "https://scientific.dksh.co.th",
         "email": "heth.thailand@dksh.com",
         "specialties": "เครื่องมือวิเคราะห์ขั้นสูง, การวัดขนาดอนุภาค (DLS/Zeta), XRPD, เครื่องชั่งความละเอียดสูง, Rheometer, กล้องจุลทรรศน์อิเล็กตรอน",
         "brands": [
@@ -16564,11 +16564,11 @@
         "cra_territory": {
           "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
           "sales_division": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
-          "rep_name": "คุณนวพร (มีน) / คุณอัครเดช นิทำ (เจมส์ - โมเลค)",
+          "rep_name": "คุณนวพร (มีน) / คุณรุ่งนภา / คุณอัครเดช (เจมส์)",
           "area_rep_hotline": "064-003-2685 (คุณมีน), 090-678-2611 (คุณเจมส์)",
           "sales_email_direct": "navaporn.c@dksh.com, akkhadej.nitam@dksh.com",
           "line_id": "0640032685 (คุณมีน) / 0906782611 (คุณเจมส์) / @dkshthailand",
-          "protocol": "ดูแลครุภัณฑ์วิเคราะห์ เครื่องชั่ง เครื่องระเหยสาร และเครื่องทดสอบยา รวม 14 รายการ"
+          "protocol": "ติดต่อคุณนวพร / คุณรุ่งนภา โทร 064-003-2685 · navaporn.c@dksh.com · สถานะ: ติดต่อแล้ว ตอบกลับแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)"
         },
         "matched_items": [
           {
@@ -16779,14 +16779,14 @@
           "brand_primary": "#8b1d2c",
           "brand_accent": "#e11d48",
           "brand_guideline": "DKSH Swiss Corporate Identity — โทนสีแดงเข้ม-กรมท่า สื่อถึงมาตรฐานผู้เชี่ยวชาญการขยายตลาดและวิศวกรรมเครื่องมือวิทยาศาสตร์ระดับสากล",
-          "employee_name": "คุณนวพร (มีน) / คุณอัครเดช นิทำ (เจมส์ - โมเลค)",
+          "employee_name": "คุณนวพร (มีน) / คุณรุ่งนภา / คุณอัครเดช (เจมส์)",
           "job_title": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
           "department": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology)",
           "phone_direct": "064-003-2685 (คุณมีน), 090-678-2611 (คุณเจมส์)",
           "phone_office": "0-2790-4000, 0-2790-4444",
           "email_direct": "navaporn.c@dksh.com, akkhadej.nitam@dksh.com",
           "email_office": "heth.thailand@dksh.com",
-          "website": "https://www.dksh.com/th-th/home/technology",
+          "website": "https://scientific.dksh.co.th",
           "line_id": "0640032685 (คุณนวพร) / @dkshthailand",
           "address": "2533 ถ.สุขุมวิท แขวงบางจาก เขตพระโขนง กรุงเทพฯ 10260",
           "tax_id": "0105523002118",
@@ -16814,7 +16814,7 @@
           "other_channels": "",
           "note": "ผู้แทน 2 ท่าน: 1) คุณนวพร (มีน) โทร 064-003-2685 (navaporn.c@dksh.com · JM · ตอบกลับแล้ว) 2) คุณอัครเดช นิทำ (เจมส์ - โมเลค) โทร 090-678-2611 (akkhadej.nitam@dksh.com · PL · ส่งเมลล์แล้ว)",
           "source_badge": "★ ข้อมูลผู้แทนจากไฟล์ ข้อมูลติดต่อ บ.pdf (DKSH Technology · 14 รายการ)",
-          "status_y71": "ลำดับ 3 (คุณเจมส์ · PL): ส่งเมลล์ ✓ | รอตอบกลับ | รอข้อมูล · ลำดับ 4 (คุณมีน · JM): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอข้อมูล",
+          "status_y71": "ติดต่อแล้ว ตอบกลับแล้ว ✓ (ข้อมูลตรงกับรายชื่อ อ.สัญญา SA 12/11/2026)",
           "product_tags": [
             "Malvern Panalytical",
             "Beckman Coulter",
@@ -17282,7 +17282,7 @@
         "tel": "0-2246-8800",
         "website": "https://www.gibthai.com",
         "email": "sales@gibthai.com",
-        "specialties": "อุปกรณ์เพาะเลี้ยงเซลล์, สารชีวภาพ, Ussing Chamber, ตู้บ่มเซลล์, เครื่องชั่ง, หลอดทดลองและพลาสติกแล็บเกรดวิจัย",
+        "specialties": "Life Science & Biotechnology Products, Cell Culture Equipment & Reagents, Molecular & Synthetic Biology, PCR/Real-time PCR, DNA/RNA Extraction, NGS, Protein Analysis & Purification, Flow Cytometry, Bioreactors, Biosafety Cabinets, Centrifuges, Pipettes",
         "brands": [
           "Corning",
           "Thermo Fisher",
@@ -17419,9 +17419,9 @@
           "pdf_items": [],
           "products": "อุปกรณ์เพาะเลี้ยงเซลล์, ครุภัณฑ์ชีววิทยาโมเลกุล (Corning, Thermo Fisher, Physiologic Instruments, Nalgene, Costar)",
           "other_channels": "",
-          "note": "ผู้แทน: คุณไข่มุก (ploychanok-ls@gibthai.com) · ติดต่อทาง LINE · ข้อมูลจาก PL (ส่งเมลล์และตอบกลับแล้ว)",
+          "note": "คุณพลอยชนก (ไข่มุก) · ploychanok-ls@gibthai.com · ข้อมูลจาก อ.สัญญา SA / PL (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: PL ติดต่อแล้ว)",
           "source_badge": "ตารางติดตามครุภัณฑ์ 71 ลำดับ 5 (PL)",
-          "status_y71": "ลำดับ 5 (คุณไข่มุก · PL): ส่งเมลล์ ✓ | ตอบกลับแล้ว ✓ | รอรับข้อมูล (ติดต่อทาง LINE)",
+          "status_y71": "สถานะปี 71: PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)",
           "product_tags": [
             "Corning",
             "Thermo Fisher",
@@ -17442,7 +17442,7 @@
           "email_sent": true,
           "replied": true,
           "data_received": false,
-          "summary": "ลำดับ 5 (คุณไข่มุก | ข้อมูลจาก PL): ส่งเมลล์ TRUE · ตอบกลับ TRUE · ได้รับข้อมูล FALSE"
+          "summary": "PL ติดต่อแล้ว · ข้อมูลจาก อ.สัญญา SA 12/11/2026 (ส่งเมลล์ TRUE · ตอบกลับ TRUE)"
         },
         "contact_reps": [
           {
@@ -17997,9 +17997,9 @@
         "is_authorized_dealer": true,
         "address": "55/12 ม.1 ถ.ราชพฤกษ์ ต.บางขนุน อ.บางกรวย จ.นนทบุรี 11130",
         "tel": "0-2447-6888",
-        "website": "http://www.scienelution.com",
+        "website": "http://www.scilution.co.th",
         "email": "sales@scienelution.com",
-        "specialties": "ภาชนะทำแห้ง Desiccator, Friabilator, เครื่องกวนสารละลาย, ตู้ควบคุมอุณหภูมิและความชื้น",
+        "specialties": "Pharmaceutical Testing Equipment, Dissolution Tester, Disintegration Tester, Tablet Hardness/Friability Tester, Environmental Testing Equipment, Water Quality Testing, General Laboratory Equipment",
         "brands": [
           "Jeio Tech",
           "Daihan",
@@ -18013,9 +18013,10 @@
           "territory_name": "เขตกรุงเทพฯ ตอนเหนือ / มหาวิทยาลัยและโรงพยาบาล (ราชวิทยาลัยจุฬาภรณ์)",
           "sales_division": "ฝ่ายขายเครื่องมือห้องปฏิบัติการและการศึกษา (Lab Equipment & Education)",
           "area_rep_hotline": "0-2361-9252, 0-2361-9253 (ฝ่ายขายสถาบัน)",
-          "sales_email_direct": "sales@scisolution.co.th",
+          "sales_email_direct": "watusiri@scilution.com",
           "line_id": "@scisolution",
-          "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายประจำเขตราชวิทยาลัยจุฬาภรณ์ สำหรับ Vortex, Shaker, Water Bath, Hotplate Stirrer'"
+          "protocol": "ติดต่อคุณวทูศิริ อีเมล watusiri@scilution.com · ข้อมูลจาก อ.สัญญา SA (สถานะ: PL ติดต่อแล้ว)",
+          "rep_name": "คุณวทูศิริ"
         },
         "matched_items": [
           {
@@ -18071,14 +18072,14 @@
           "brand_primary": "#0f172a",
           "brand_accent": "#b45309",
           "brand_guideline": "Scientific Infrastructure & Laboratory Brand — โทนสีกรมท่า-ทองคลาสสิก สื่อถึงความน่าเชื่อถือและมาตรฐานครุภัณฑ์ห้องปฏิบัติการเภสัชศาสตร์",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
+          "employee_name": "คุณวทูศิริ",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก อ.สัญญา SA)",
           "department": "ฝ่ายขายเครื่องมือห้องปฏิบัติการและการศึกษา (Lab Equipment & Education)",
           "phone_direct": "0-2361-9252, 0-2361-9253 (ฝ่ายขายสถาบัน)",
           "phone_office": "0-2447-6888",
-          "email_direct": "sales@scisolution.co.th",
+          "email_direct": "watusiri@scilution.com",
           "email_office": "sales@scienelution.com",
-          "website": "http://www.scienelution.com",
+          "website": "http://www.scilution.co.th",
           "line_id": "@scisolution",
           "address": "55/12 ม.1 ถ.ราชพฤกษ์ ต.บางขนุน อ.บางกรวย จ.นนทบุรี 11130",
           "tax_id": "0105547051917",
@@ -18089,8 +18090,8 @@
           "pdf_items": [],
           "products": "แบรนด์: Jeio Tech, Daihan, Lab Companion — ภาชนะทำแห้ง Desiccator, Friabilator, เครื่องกวนสารละลาย, ตู้ควบคุมอุณหภูมิและความชื้น",
           "other_channels": "",
-          "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "note": "คุณวทูศิริ · watusiri@scilution.com · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: PL ติดต่อแล้ว)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
           "product_tags": [
             "Jeio Tech",
             "Daihan",
@@ -18098,8 +18099,35 @@
             "อ่างน้ำควบคุมอุณหภูมิ",
             "ตู้ควบคุมอุณหภูมิบ่มเชื้อพร้อมเขย่า",
             "เครื่องอุ่นหลอดทดลอง"
-          ]
-        }
+          ],
+          "status_y71": "สถานะปี 71: PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)"
+        },
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "PL",
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณวทูศิริ",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representative — Scilution · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "0-2447-6888",
+            "email": "watusiri@scilution.com",
+            "pdf_label": "Scilution (ซายน์ลูชั่น)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "Pharmaceutical Testing Equipment, Dissolution Tester, Disintegration Tester, Tablet Hardness/Friability Tester, Environmental Testing",
+            "other_channels": "โทรสำนักงาน 0-2447-6888 · เว็บไซต์ scilution.co.th",
+            "note": "คุณวทูศิริ · watusiri@scilution.com · สถานะปี 71: PL ติดต่อแล้ว"
+          }
+        ]
       },
       {
         "id": "multilab",
@@ -18552,7 +18580,7 @@
         "tel": "0-2632-4300",
         "website": "http://www.barascientific.com",
         "email": "bsc@barascientific.com",
-        "specialties": "โครมาโทกราฟี HPLC/GC Shimadzu, สเปกโตรสโกปี FTIR/UV-Vis, เครื่องชั่งวิเคราะห์, เครื่องวิเคราะห์อนุภาค",
+        "specialties": "Analytical Instruments, HPLC/UHPLC, GC, LC-MS/MS, GC-MS/MS, UV-Vis, FTIR, Fluorescence, AAS, ICP-OES, XRD, XRF, Particle Size Analyzer, Thermal Analysis, Centrifuges, Rotary Evaporators, Columns & Consumables",
         "brands": [
           "Shimadzu",
           "Rigaku",
@@ -18566,9 +18594,10 @@
           "territory_name": "เขตมหาวิทยาลัยและสถาบันวิจัยเคมี (ราชวิทยาลัยจุฬาภรณ์)",
           "sales_division": "ฝ่ายเคมีวิเคราะห์และเครื่องมือทดสอบสมบัติทางกายภาพ",
           "area_rep_hotline": "0-2285-4500, 0-2285-4501",
-          "sales_email_direct": "sales@barascientific.com",
+          "sales_email_direct": "praewpen@barascientific.com",
           "line_id": "@barascientific",
-          "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายประจำเขตราชวิทยาลัยจุฬาภรณ์ สำหรับเครื่องมือโครมาโทกราฟีและอุปกรณ์เตรียมตัวอย่าง'"
+          "protocol": "ติดต่อคุณแพรวเพ็ญ อีเมล praewpen@barascientific.com · ข้อมูลจาก อ.สัญญา SA (สถานะ: อาจไม่ได้ใช้)",
+          "rep_name": "คุณแพรวเพ็ญ"
         },
         "matched_items": [
           {
@@ -18613,12 +18642,12 @@
           "brand_primary": "#0c4a6e",
           "brand_accent": "#0284c7",
           "brand_guideline": "Analytical & Chromatography Brand — โทนสีน้ำเงินโอเชียนบลู-ฟ้า สื่อถึงความแม่นยำด้านเคมีวิเคราะห์ โครมาโทกราฟี และสเปกโทรสโกปี",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
+          "employee_name": "คุณแพรวเพ็ญ",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก อ.สัญญา SA)",
           "department": "ฝ่ายเคมีวิเคราะห์และเครื่องมือทดสอบสมบัติทางกายภาพ",
           "phone_direct": "0-2285-4500, 0-2285-4501",
           "phone_office": "0-2632-4300",
-          "email_direct": "sales@barascientific.com",
+          "email_direct": "praewpen@barascientific.com",
           "email_office": "bsc@barascientific.com",
           "website": "http://www.barascientific.com",
           "line_id": "@barascientific",
@@ -18631,15 +18660,41 @@
           "pdf_items": [],
           "products": "แบรนด์: Shimadzu, Rigaku, Erlab — โครมาโทกราฟี HPLC/GC Shimadzu, สเปกโตรสโกปี FTIR/UV-Vis, เครื่องชั่งวิเคราะห์, เครื่องวิเคราะห์อนุภาค",
           "other_channels": "",
-          "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "note": "คุณแพรวเพ็ญ · praewpen@barascientific.com · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: อาจไม่ได้ใช้)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
           "product_tags": [
             "Shimadzu",
             "Rigaku",
             "Erlab",
             "เครื่องดูดจ่ายสารละลายอัตโนมัติ"
-          ]
-        }
+          ],
+          "status_y71": "สถานะปี 71: อาจไม่ได้ใช้ (ข้อมูลจาก อ.สัญญา SA 12/11/2026)"
+        },
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "SA"
+          ],
+          "email_sent": false,
+          "replied": false,
+          "data_received": false,
+          "summary": "อาจไม่ได้ใช้ (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณแพรวเพ็ญ",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representative — Bara Scientific · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "0-2632-4300",
+            "email": "praewpen@barascientific.com",
+            "pdf_label": "Bara Scientific (บาราไซแอนติฟิค)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "Analytical Instruments, HPLC/UHPLC, GC, LC-MS/MS, GC-MS/MS, UV-Vis, FTIR, AAS, ICP-OES, XRD, XRF, Particle Size Analyzer",
+            "other_channels": "โทรสำนักงาน 0-2632-4300 · เว็บไซต์ barascientific.com",
+            "note": "คุณแพรวเพ็ญ · praewpen@barascientific.com · สถานะปี 71: อาจไม่ได้ใช้"
+          }
+        ]
       },
       {
         "id": "innovatech",
@@ -18751,9 +18806,9 @@
         "is_authorized_dealer": true,
         "address": "48/1 ถ.รามคำแหง แขวงสะพานสูง เขตสะพานสูง กรุงเทพฯ 10240",
         "tel": "0-2729-4500",
-        "website": "http://www.snpscientific.com",
+        "website": "http://www.snp-scientific.com",
         "email": "sales@snpscientific.com",
-        "specialties": "ไมโครปิเปต Eppendorf, ตู้แช่แข็ง -20°C/-80°C, แก๊สโครมาโทกราฟี GC, HPLC, ตู้บ่มเพาะเชื้อ",
+        "specialties": "Scientific & Analytical Instruments, HPLC, GC, GC-MS/MS, PCR & Real-time PCR, Molecular Biology Equipment, Gel Doc, Autoclaves, Centrifuges, Microscopes, Rotary Evaporators, Homogenizers, Shakers, Glassware, Plasticware, Chemicals",
         "brands": [
           "Eppendorf",
           "YMC",
@@ -18768,9 +18823,10 @@
           "territory_name": "เขตกรุงเทพฯ / สถาบันการศึกษา (ราชวิทยาลัยจุฬาภรณ์)",
           "sales_division": "ฝ่ายเครื่องมือวิทยาศาสตร์ทั่วไปและเครื่องแก้วห้องปฏิบัติการ",
           "area_rep_hotline": "0-2736-2210, 0-2736-2211",
-          "sales_email_direct": "sales@snpscientific.com",
+          "sales_email_direct": "tadsanee@snp-scientific.com",
           "line_id": "@snpscientific",
-          "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายประจำเขตราชวิทยาลัยจุฬาภรณ์ สำหรับเครื่องปั่นเหวี่ยง, ตู้บ่มเพาะเชื้อ, และเครื่องมือพื้นฐาน'"
+          "protocol": "ติดต่อคุณทัศนีย์ / คุณธนาภรณ์ อีเมล tadsanee@snp-scientific.com · ข้อมูลจาก อ.สัญญา SA (สถานะ: PL ติดต่อแล้ว)",
+          "rep_name": "คุณทัศนีย์ / คุณธนาภรณ์"
         },
         "matched_items": [
           {
@@ -18826,12 +18882,12 @@
           "brand_primary": "#0f172a",
           "brand_accent": "#b45309",
           "brand_guideline": "Scientific Infrastructure & Laboratory Brand — โทนสีกรมท่า-ทองคลาสสิก สื่อถึงความน่าเชื่อถือและมาตรฐานครุภัณฑ์ห้องปฏิบัติการเภสัชศาสตร์",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
+          "employee_name": "คุณทัศนีย์ / คุณธนาภรณ์",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representatives — ข้อมูลจาก อ.สัญญา SA)",
           "department": "ฝ่ายเครื่องมือวิทยาศาสตร์ทั่วไปและเครื่องแก้วห้องปฏิบัติการ",
           "phone_direct": "0-2736-2210, 0-2736-2211",
           "phone_office": "0-2729-4500",
-          "email_direct": "sales@snpscientific.com",
+          "email_direct": "tadsanee@snp-scientific.com",
           "email_office": "sales@snpscientific.com",
           "website": "http://www.snpscientific.com",
           "line_id": "@snpscientific",
@@ -18844,8 +18900,8 @@
           "pdf_items": [],
           "products": "แบรนด์: Eppendorf, YMC, NuAire, Research Plus — ไมโครปิเปต Eppendorf, ตู้แช่แข็ง -20°C/-80°C, แก๊สโครมาโทกราฟี GC, HPLC, ตู้บ่มเพาะเชื้อ",
           "other_channels": "",
-          "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "note": "คุณทัศนีย์ / คุณธนาภรณ์ · tadsanee@snp-scientific.com · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: PL ติดต่อแล้ว)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
           "product_tags": [
             "Eppendorf",
             "YMC",
@@ -18853,8 +18909,35 @@
             "Research Plus",
             "ไมโครปิเปตแบบปรับปริมาตรได้",
             "เครื่องดูดจ่ายสารละลายอัตโนมัติ"
-          ]
-        }
+          ],
+          "status_y71": "สถานะปี 71: PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)"
+        },
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "PL",
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณทัศนีย์ / คุณธนาภรณ์",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representatives — SNP Scientific · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "0-2729-4500",
+            "email": "tadsanee@snp-scientific.com",
+            "pdf_label": "SNP Scientific (เอสเอ็นพี)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "Scientific & Analytical Instruments, HPLC, GC, PCR, Gel Doc, Centrifuges, Rotary Evaporators, Lab Consumables",
+            "other_channels": "โทรสำนักงาน 0-2729-4500 · เว็บไซต์ snp-scientific.com",
+            "note": "คุณทัศนีย์ / คุณธนาภรณ์ · tadsanee@snp-scientific.com · สถานะปี 71: PL ติดต่อแล้ว"
+          }
+        ]
       },
       {
         "id": "waters",
@@ -19348,9 +19431,9 @@
         "is_authorized_dealer": true,
         "address": "11/24 ม.3 ถ.แจ้งวัฒนะ ต.คลองเกลือ อ.ปากเกร็ด จ.นนทบุรี 11120",
         "tel": "0-2962-6300",
-        "website": "http://www.mittechnology.com",
-        "email": "sales@mittechnology.com",
-        "specialties": "เครื่องวิเคราะห์ความชื้นและเถ้าอัตโนมัติ, ตู้แช่แข็งชีวการแพทย์, เครื่องวัดการละลายตัวยา",
+        "website": "http://www.mitscitech.com",
+        "email": "sale@mitscitech.com",
+        "specialties": "Laboratory Equipment, Life Science, Pharmaceutical Testing Equipment, Water Purification System, Stability Chamber, Biosafety Cabinet, UV-Vis Spectrophotometer, Analytical Balance, Glassware",
         "brands": [
           "LECO",
           "Panasonic/PHCbi",
@@ -19364,9 +19447,10 @@
           "territory_name": "เขตกรุงเทพฯ ตอนเหนือ / มหาวิทยาลัยวิจัย (ราชวิทยาลัยจุฬาภรณ์)",
           "sales_division": "ฝ่ายขายระบบน้ำบริสุทธิ์และเครื่องมือวิทยาศาสตร์พื้นฐาน (Pure & Ultrapure Water Systems)",
           "area_rep_hotline": "0-2652-0700, 0-2652-0800 ต่อ ฝ่ายขายสถาบัน",
-          "sales_email_direct": "sales@mythtechnology.com",
+          "sales_email_direct": "sale@mitscitech.com",
           "line_id": "@mythtechnology",
-          "protocol": "แจ้งเจ้าหน้าที่รับสาย: 'ขอติดต่อผู้แทนขายเขตราชวิทยาลัยจุฬาภรณ์ สำหรับระบบผลิตน้ำบริสุทธิ์สูง Type 1 (Milli-Q alternative) และ Autoclave'"
+          "protocol": "ติดต่อคุณวรรณี อีเมล sale@mitscitech.com · ข้อมูลจาก อ.สัญญา SA (สถานะ: PL ติดต่อแล้ว)",
+          "rep_name": "คุณวรรณี"
         },
         "matched_items": [
           {
@@ -19411,14 +19495,14 @@
           "brand_primary": "#0f172a",
           "brand_accent": "#b45309",
           "brand_guideline": "Scientific Infrastructure & Laboratory Brand — โทนสีกรมท่า-ทองคลาสสิก สื่อถึงความน่าเชื่อถือและมาตรฐานครุภัณฑ์ห้องปฏิบัติการเภสัชศาสตร์",
-          "employee_name": "ผู้แทนดูแลบัญชีราชวิทยาลัยจุฬาภรณ์ (Key Account Executive)",
-          "job_title": "ผู้เชี่ยวชาญผลิตภัณฑ์และดูแลบัญชีสถาบันการศึกษา (Academic & Government Account Specialist)",
+          "employee_name": "คุณวรรณี",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก อ.สัญญา SA)",
           "department": "ฝ่ายขายระบบน้ำบริสุทธิ์และเครื่องมือวิทยาศาสตร์พื้นฐาน (Pure & Ultrapure Water Systems)",
           "phone_direct": "0-2652-0700, 0-2652-0800 ต่อ ฝ่ายขายสถาบัน",
           "phone_office": "0-2962-6300",
-          "email_direct": "sales@mythtechnology.com",
+          "email_direct": "sale@mitscitech.com",
           "email_office": "sales@mittechnology.com",
-          "website": "http://www.mittechnology.com",
+          "website": "http://www.mitscitech.com",
           "line_id": "@mythtechnology",
           "address": "11/24 ม.3 ถ.แจ้งวัฒนะ ต.คลองเกลือ อ.ปากเกร็ด จ.นนทบุรี 11120",
           "tax_id": "0105534080182",
@@ -19429,14 +19513,41 @@
           "pdf_items": [],
           "products": "แบรนด์: LECO, Panasonic/PHCbi, Hanson — เครื่องวิเคราะห์ความชื้นและเถ้าอัตโนมัติ, ตู้แช่แข็งชีวการแพทย์, เครื่องวัดการละลายตัวยา",
           "other_channels": "",
-          "note": "",
-          "source_badge": "ตัวแทนจำหน่ายในระบบ e-GP กรมบัญชีกลาง (CRA Key Account)",
+          "note": "คุณวรรณี · sale@mitscitech.com · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: PL ติดต่อแล้ว)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
           "product_tags": [
             "LECO",
             "Panasonic/PHCbi",
             "Hanson"
-          ]
-        }
+          ],
+          "status_y71": "สถานะปี 71: PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)"
+        },
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "PL",
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "contact_reps": [
+          {
+            "name": "คุณวรรณี",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representative — MIT Technology · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "0-2962-6300",
+            "email": "sale@mitscitech.com",
+            "pdf_label": "MIT Technology (มิท เทคโนโลยี)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "Laboratory Equipment, Life Science, Pharmaceutical Testing, Stability Chamber, Biosafety Cabinet, UV-Vis, Analytical Balance",
+            "other_channels": "โทรสำนักงาน 0-2962-6300 · เว็บไซต์ mitscitech.com",
+            "note": "คุณวรรณี · sale@mitscitech.com · สถานะปี 71: PL ติดต่อแล้ว"
+          }
+        ]
       },
       {
         "id": "bio-active",
@@ -22959,6 +23070,296 @@
             "Medical Appliance Center",
             "อุปกรณ์การแพทย์",
             "เครื่องมือวิทยาศาสตร์"
+          ]
+        }
+      },
+      {
+        "id": "bang-trading",
+        "short_name": "แบงเทรดดิ้ง 1992 (Bang Trading 1992 Co., Ltd.)",
+        "category_id": "molecular",
+        "category_name": "ชีววิทยาโมเลกุล & Cell Imaging",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "999/99 ชั้น 4 อาคารแบงเทรดดิ้ง กรุ๊ป ถนนพระราม 9 แขวงสวนหลวง เขตสวนหลวง กรุงเทพมหานคร 10250",
+        "tel": "02-718-3333, 02-050-3333",
+        "fax": "02-718-3330",
+        "website": "https://www.bangtradingstore.com",
+        "email": "peeraya.p@bangtrading.com",
+        "specialties": "Scientific & Analytical Instruments, Chromatography, Bioprocess Equipment, Bioreactors, Surface Plasmon Resonance (SPR), Cell Culture Equipment, CO₂ Incubators, Centrifuges, Water Purification Systems, Homogenizers, Filtration Systems, Media & Consumables",
+        "brands": [
+          "Bioprocess Systems",
+          "Chromatography & SPR",
+          "Cell Culture & Incubators",
+          "Filtration & Consumables"
+        ],
+        "name": "บริษัท แบงเทรดดิ้ง 1992 จำกัด (Bang Trading 1992 Co., Ltd.)",
+        "tax_id": "0105535041822",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "PL",
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมือชีววิทยาและชีวกระบวนการ (Bioprocess & Life Science Sales)",
+          "rep_name": "คุณ Peeraya (เพียรยา)",
+          "area_rep_hotline": "02-718-3333 ต่อ LCA / 02-050-3333",
+          "sales_email_direct": "peeraya.p@bangtrading.com",
+          "line_id": "@bangtrading",
+          "protocol": "ติดต่อคุณ Peeraya อีเมล peeraya.p@bangtrading.com · สำนักงาน 02-718-3333 · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อปี 70 · สถานะ: PL ติดต่อแล้ว)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณ Peeraya (เพียรยา)",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representative — Bang Trading 1992 · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "02-718-3333, 02-050-3333",
+            "email": "peeraya.p@bangtrading.com",
+            "pdf_label": "Bang Trading (แบงเทรดดิ้ง 1992)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "Scientific & Analytical Instruments, Chromatography Systems, Bioprocess Equipment, Bioreactors, SPR, Cell Culture, Incubators, Filtration, Lab Consumables",
+            "other_channels": "โทรสำนักงาน 02-718-3333, 02-050-3333 · เว็บไซต์ bangtradingstore.com",
+            "note": "คุณ Peeraya · peeraya.p@bangtrading.com · สถานะปี 71: PL ติดต่อแล้ว"
+          }
+        ],
+        "bizcard": {
+          "card_no": 61,
+          "company_th": "บริษัท แบงเทรดดิ้ง 1992 จำกัด",
+          "company_en": "Bang Trading 1992 Co., Ltd.",
+          "logo_monogram": "BANG",
+          "brand_primary": "#1e3a8a",
+          "brand_accent": "#f59e0b",
+          "brand_guideline": "Bang Trading Corporate Identity — โทนสีน้ำเงินกรมท่า-ทอง สื่อถึงความเป็นผู้นำด้านเทคโนโลยีชีวกระบวนการ โครมาโทกราฟี และเครื่องมือวิทยาศาสตร์ครบวงจร",
+          "employee_name": "คุณ Peeraya (เพียรยา)",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก อ.สัญญา SA)",
+          "department": "ฝ่ายขายเครื่องมือชีววิทยาและชีวกระบวนการ (Bioprocess & Life Science)",
+          "phone_direct": "02-718-3333 ต่อ LCA",
+          "phone_office": "02-718-3333, 02-050-3333",
+          "email_direct": "peeraya.p@bangtrading.com",
+          "email_office": "cslca@bangtrading.com",
+          "website": "https://www.bangtradingstore.com",
+          "line_id": "@bangtrading",
+          "address": "999/99 ชั้น 4 อาคารแบงเทรดดิ้ง กรุ๊ป ถนนพระราม 9 แขวงสวนหลวง เขตสวนหลวง กรุงเทพมหานคร 10250",
+          "tax_id": "0105535041822",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Bang Trading (แบงเทรดดิ้ง 1992)",
+          "pdf_rows": 0,
+          "pdf_items": [],
+          "products": "Scientific & Analytical Instruments, Chromatography, Bioprocess Equipment, Bioreactors, SPR, Cell Culture, Incubators, Centrifuges, Filtration",
+          "status_y71": "สถานะปี 71: PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)",
+          "other_channels": "โทร 02-718-3333, 02-050-3333 · แฟกซ์ 02-718-3330",
+          "note": "คุณ Peeraya · peeraya.p@bangtrading.com · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: PL ติดต่อแล้ว)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
+          "product_tags": [
+            "Bioprocess",
+            "SPR",
+            "Chromatography",
+            "Cell Culture",
+            "Filtration"
+          ]
+        }
+      },
+      {
+        "id": "phoenix-scientific",
+        "short_name": "ฟินิกซ์ ไซแอนติฟิค (Phoenix Scientific Co., Ltd.)",
+        "category_id": "analytical",
+        "category_name": "โครมาโทกราฟี & เคมีวิเคราะห์ (HPLC/MS)",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "50/93-94 หมู่ 8 ถนนพหลโยธิน แขวงอนุสาวรีย์ เขตบางเขน กรุงเทพมหานคร 10220",
+        "tel": "02-970-3666",
+        "fax": "02-970-3636",
+        "website": "https://www.phoenix-sci.com",
+        "email": "c_nicha@phoenix-sci.com",
+        "specialties": "HPLC/UHPLC Columns, GC Columns, SPE (Solid Phase Extraction), Sample Preparation Products, Analytical Instruments, Reference Standards, LIMS (Laboratory Information Management System) และ Laboratory Automation",
+        "brands": [
+          "HPLC/UHPLC Columns",
+          "GC Columns & SPE",
+          "Reference Standards",
+          "LIMS & Lab Automation"
+        ],
+        "name": "บริษัท ฟินิกซ์ ไซแอนติฟิค จำกัด (Phoenix Scientific Co., Ltd.)",
+        "tax_id": "0125538002984",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "SA"
+          ],
+          "email_sent": false,
+          "replied": false,
+          "data_received": false,
+          "summary": "อาจไม่ได้ใช้ (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายคอลัมน์โครมาโทกราฟีและสารมาตรฐาน (Chromatography & Standards)",
+          "rep_name": "คุณณิชา",
+          "area_rep_hotline": "02-970-3666",
+          "sales_email_direct": "c_nicha@phoenix-sci.com",
+          "line_id": "@phoenix-sci",
+          "protocol": "ติดต่อคุณณิชา อีเมล c_nicha@phoenix-sci.com · โทร 02-970-3666 · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อปี 70 · สถานะ: อาจไม่ได้ใช้)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณณิชา",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representative — Phoenix Scientific · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "02-970-3666",
+            "email": "c_nicha@phoenix-sci.com",
+            "pdf_label": "Phoenix Scientific (ฟินิกซ์ ไซแอนติฟิค)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "HPLC/UHPLC Columns, GC Columns, SPE, Sample Preparation, Analytical Instruments, Reference Standards, LIMS",
+            "other_channels": "โทรสำนักงาน 02-970-3666 · แฟกซ์ 02-970-3636 · เว็บไซต์ phoenix-sci.com",
+            "note": "คุณณิชา · c_nicha@phoenix-sci.com · สถานะปี 71: อาจไม่ได้ใช้"
+          }
+        ],
+        "bizcard": {
+          "card_no": 62,
+          "company_th": "บริษัท ฟินิกซ์ ไซแอนติฟิค จำกัด",
+          "company_en": "Phoenix Scientific Co., Ltd.",
+          "logo_monogram": "PHX",
+          "brand_primary": "#b91c1c",
+          "brand_accent": "#d97706",
+          "brand_guideline": "Phoenix Scientific Identity — โทนสีแดงฟีนิกซ์-ส้มอำพัน สื่อถึงความเชี่ยวชาญด้านคอลัมน์โครมาโทกราฟี สารมาตรฐาน USP/EP และระบบจัดการห้องปฏิบัติการ",
+          "employee_name": "คุณณิชา",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก อ.สัญญา SA)",
+          "department": "ฝ่ายขายคอลัมน์โครมาโทกราฟีและสารมาตรฐาน (Chromatography & Standards)",
+          "phone_direct": "02-970-3666",
+          "phone_office": "02-970-3666",
+          "email_direct": "c_nicha@phoenix-sci.com",
+          "email_office": "info@phoenix-sci.com",
+          "website": "https://www.phoenix-sci.com",
+          "line_id": "@phoenix-sci",
+          "address": "50/93-94 หมู่ 8 ถนนพหลโยธิน แขวงอนุสาวรีย์ เขตบางเขน กรุงเทพมหานคร 10220",
+          "tax_id": "0125538002984",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "Phoenix Scientific (ฟินิกซ์ ไซแอนติฟิค)",
+          "pdf_rows": 0,
+          "pdf_items": [],
+          "products": "HPLC/UHPLC Columns, GC Columns, SPE, Sample Preparation Products, Reference Standards, LIMS, Lab Automation",
+          "status_y71": "สถานะปี 71: อาจไม่ได้ใช้ (ข้อมูลจาก อ.สัญญา SA 12/11/2026)",
+          "other_channels": "โทร 02-970-3666 · แฟกซ์ 02-970-3636",
+          "note": "คุณณิชา · c_nicha@phoenix-sci.com · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: อาจไม่ได้ใช้)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
+          "product_tags": [
+            "HPLC Columns",
+            "GC Columns",
+            "SPE",
+            "Reference Standards",
+            "LIMS"
+          ]
+        }
+      },
+      {
+        "id": "cleverlab",
+        "short_name": "เคลฟเวอร์แลบ (CleverLab Co., Ltd.)",
+        "category_id": "general",
+        "category_name": "เครื่องมือพื้นฐาน & สภาเภสัชกรรม",
+        "is_authorized_dealer": true,
+        "is_custom_added": true,
+        "address": "200 ถนนสวนผัก แขวงศาลาธรรมสพน์ เขตทวีวัฒนา กรุงเทพมหานคร 10170",
+        "tel": "02-449-0375",
+        "fax": "02-449-0376",
+        "website": "https://www.cleverlab.co.th",
+        "email": "prapat@cleverlab.co.th",
+        "specialties": "Laboratory Equipment, Analytical Instruments, Chromatography Systems, Sample Preparation Equipment, Biopharmaceutical & Biotechnology Equipment, Fermentation Systems, Centrifuges, Incubators, Autoclaves, Freeze Dryers, Laboratory Refrigerators & Freezers, Protein/Nitrogen Analyzers และ General Laboratory Equipment",
+        "brands": [
+          "Analytical Instruments",
+          "Biopharm & Fermentation",
+          "Centrifuges & Autoclaves",
+          "Freeze Dryers & Incubators"
+        ],
+        "name": "บริษัท เคลฟเวอร์แลบ จำกัด (CleverLab Co., Ltd.)",
+        "tax_id": "0125551005011",
+        "egp_status": "ลงทะเบียนผู้ค้าภาครัฐในระบบ e-GP กรมบัญชีกลางแล้ว",
+        "has_quote_history": true,
+        "status_y71": {
+          "table_rows": [],
+          "coordinators": [
+            "PL",
+            "SA"
+          ],
+          "email_sent": true,
+          "replied": false,
+          "data_received": false,
+          "summary": "PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026 · เคยจัดซื้อปี 70)"
+        },
+        "cra_territory": {
+          "territory_name": "เขตราชวิทยาลัยจุฬาภรณ์ (หลักสี่ / แจ้งวัฒนะ) — ผู้แทนขายสายตรง",
+          "sales_division": "ฝ่ายขายเครื่องมือวิทยาศาสตร์และชีวเภสัชภัณฑ์ (Scientific & Biopharm Sales)",
+          "rep_name": "คุณประพัฒน์ (Prapat)",
+          "area_rep_hotline": "092-824-5661 / สำนักงาน 02-449-0375",
+          "sales_email_direct": "prapat@cleverlab.co.th",
+          "line_id": "0928245661 (คุณประพัฒน์)",
+          "protocol": "ติดต่อคุณประพัฒน์ โทร 092-824-5661 · prapat@cleverlab.co.th · สำนักงาน 02-449-0375 · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อปี 70 · สถานะ: PL ติดต่อแล้ว)"
+        },
+        "matched_items": [],
+        "contact_reps": [
+          {
+            "name": "คุณประพัฒน์ (Prapat)",
+            "role": "ผู้แทนฝ่ายขาย (Sales Representative — CleverLab · ข้อมูลจาก อ.สัญญา SA)",
+            "phone": "092-824-5661, 02-449-0375",
+            "email": "prapat@cleverlab.co.th",
+            "pdf_label": "CleverLab (เคลฟเวอร์แลบ)",
+            "pdf_rows": 0,
+            "pdf_items": [],
+            "source": "รายชื่อ Vendor จาก อ.สัญญา SA (เคยใช้จัดซื้อครุภัณฑ์ 70)",
+            "products": "Laboratory Equipment, Analytical Instruments, Chromatography, Biopharm Equipment, Fermentation, Centrifuges, Incubators, Autoclaves, Freeze Dryers",
+            "other_channels": "มือถือ 092-824-5661 · สำนักงาน 02-449-0375 · เว็บไซต์ cleverlab.co.th",
+            "note": "คุณประพัฒน์ · prapat@cleverlab.co.th · สถานะปี 71: PL ติดต่อแล้ว"
+          }
+        ],
+        "bizcard": {
+          "card_no": 63,
+          "company_th": "บริษัท เคลฟเวอร์แลบ จำกัด",
+          "company_en": "CleverLab Co., Ltd.",
+          "logo_monogram": "CLV",
+          "brand_primary": "#047857",
+          "brand_accent": "#0284c7",
+          "brand_guideline": "CleverLab Corporate Identity — โทนสีเขียวมรกต-ฟ้าสด สื่อถึงนวัตกรรมห้องปฏิบัติการและวิศวกรรมเครื่องมือวิทยาศาสตร์ครบวงจร",
+          "employee_name": "คุณประพัฒน์ (Prapat)",
+          "job_title": "ผู้แทนขายสายตรง (Sales Representative — ข้อมูลจาก อ.สัญญา SA)",
+          "department": "ฝ่ายขายเครื่องมือวิทยาศาสตร์และวิศวกรรมห้องปฏิบัติการ (Scientific & Lab Engineering)",
+          "phone_direct": "092-824-5661",
+          "phone_office": "02-449-0375",
+          "email_direct": "prapat@cleverlab.co.th",
+          "email_office": "sales@cleverlab.co.th",
+          "website": "https://www.cleverlab.co.th",
+          "line_id": "0928245661 (คุณประพัฒน์)",
+          "address": "200 ถนนสวนผัก แขวงศาลาธรรมสพน์ เขตทวีวัฒนา กรุงเทพมหานคร 10170",
+          "tax_id": "0125551005011",
+          "is_pdf_rep": false,
+          "is_email_rep": false,
+          "pdf_label": "CleverLab (เคลฟเวอร์แลบ)",
+          "pdf_rows": 0,
+          "pdf_items": [],
+          "products": "Laboratory Equipment, Analytical Instruments, Chromatography Systems, Biopharmaceutical Equipment, Fermentation, Centrifuges, Autoclaves, Freeze Dryers",
+          "status_y71": "สถานะปี 71: PL ติดต่อแล้ว (ข้อมูลจาก อ.สัญญา SA 12/11/2026)",
+          "other_channels": "มือถือ 092-824-5661 · สำนักงาน 02-449-0375",
+          "note": "คุณประพัฒน์ · prapat@cleverlab.co.th · ข้อมูลจาก อ.สัญญา SA (เคยจัดซื้อครุภัณฑ์ 70 · สถานะ: PL ติดต่อแล้ว)",
+          "source_badge": "ผู้แทนจากรายชื่อ อ.สัญญา SA (เคยจัดซื้อปี 70)",
+          "product_tags": [
+            "Analytical Instruments",
+            "Fermentation",
+            "Autoclaves",
+            "Freeze Dryers",
+            "Centrifuges"
           ]
         }
       }
