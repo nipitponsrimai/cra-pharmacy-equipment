@@ -15886,7 +15886,7 @@
       "total_55_items": 56,
       "total_matched_equipment": 56,
       "authorized_dealers_count": 58,
-      "quote_vendors_count": 29,
+      "quote_vendors_count": 32,
       "genz_items_count": 26,
       "year71_items_count": 101,
       "rep_contacts_count": 38,
@@ -16463,7 +16463,7 @@
             "note": "ลำดับ 6 (SA): ดูแล MEMMERT, OHAUS, EYELA · ส่งเมลล์แล้ว · ตอบกลับแล้ว · ได้รับข้อมูลแล้ว ✓"
           },
           {
-            "name": "คุณฐานิษ (Thanit)",
+            "name": "คุณฐานิษ (Thanit) / คุณ Samonwan",
             "role": "ผู้แทนขายสายตรง (Direct Sales Representative — STP · ข้อมูลจาก JM)",
             "phone": "088-343-9657 (08-8343-9657)",
             "email": "thanit@sithiphorn.com",
@@ -16476,8 +16476,8 @@
             ],
             "source": "ข้อมูลติดต่อ บ.pdf & ตารางติดตามครุภัณฑ์ 71 ลำดับ 7 (JM)",
             "products": "เครื่องมือทดสอบคุณภาพยาและเภสัชอุตสาหการ (Erweka, Buchi, Electrolab, Sotax, Copley)",
-            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ FALSE, ได้รับข้อมูล FALSE",
-            "note": "ลำดับ 7 (JM): โทร 088-343-9657 · ดูแลเครื่องมือทดสอบคุณภาพยา Erweka 3 รายการหลัก"
+            "other_channels": "ข้อมูลจาก JM & อ.สัญญา SA · สถานะครุภัณฑ์ 71: ติดต่อแล้ว ตอบกลับแล้ว ✓",
+            "note": "ลำดับ 7 (JM) & รายชื่อ อ.สัญญา SA: โทร 088-343-9657 · ติดต่อแล้ว ตอบกลับแล้ว · ดูแลเครื่องมือทดสอบคุณภาพยา Erweka 3 รายการหลัก"
           }
         ],
         "bizcard": {
@@ -16728,7 +16728,7 @@
         ],
         "contact_reps": [
           {
-            "name": "คุณนวพร (มีน / Navaporn)",
+            "name": "คุณนวพร (มีน / Navaporn) / คุณรุ่งนภา",
             "role": "ผู้แทนขายสายตรง (Direct Sales Representative — DKSH Technology · ข้อมูลจาก JM)",
             "phone": "064-003-2685",
             "email": "navaporn.c@dksh.com",
@@ -16752,8 +16752,8 @@
             ],
             "source": "ข้อมูลติดต่อ บ.pdf & ตารางติดตามครุภัณฑ์ 71 ลำดับ 4 (JM)",
             "products": "ครุภัณฑ์วิเคราะห์ เครื่องชั่ง Mettler Toledo เครื่องระเหยสาร Buchi และเครื่องทดสอบยา รวม 14 รายการ",
-            "other_channels": "ข้อมูลจาก JM · สถานะครุภัณฑ์ 71: ส่งเมลล์ TRUE, ตอบกลับ TRUE, ได้รับข้อมูล FALSE",
-            "note": "ลำดับ 4 (JM): ส่งเมลล์แล้ว · ตอบกลับแล้ว · รอรับข้อมูล"
+            "other_channels": "ข้อมูลจาก JM & อ.สัญญา SA · สถานะครุภัณฑ์ 71: ติดต่อแล้ว ตอบกลับแล้ว ✓",
+            "note": "ลำดับ 4 (JM) & รายชื่อ อ.สัญญา SA: ส่งเมลล์แล้ว · ตอบกลับแล้ว · รอรับข้อมูล"
           },
           {
             "name": "คุณอัครเดช นิทำ / Akkhadej Nitam (เจมส์ - โมเลค)",
