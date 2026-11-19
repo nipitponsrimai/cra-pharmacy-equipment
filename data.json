@@ -17096,7 +17096,8 @@
             "NanoDrop",
             "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "bio-rad",
@@ -17603,7 +17604,8 @@
             "Vilber",
             "เครื่องเพิ่มปริมาณสารพันธุกรรมแบบเรียลไทม์"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "mettler-toledo",
@@ -17739,7 +17741,8 @@
             "XPR",
             "เครื่องไตเตรทคาร์ลฟิชเชอร์"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "eppendorf",
@@ -17862,7 +17865,8 @@
             "Innova",
             "ไมโครปิเปตแบบปรับปริมาตรได้"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "coax-group",
@@ -17987,7 +17991,8 @@
             "Qsonica",
             "เครื่องปั๊มสารละลายแบบกระบอกฉีดยา"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "scienelution",
@@ -18239,7 +18244,8 @@
             "ชุดทดสอบความหนาแน่นของผงยา",
             "เครื่องโพลารีมิเตอร์"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "meditop",
@@ -18352,7 +18358,8 @@
             "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ",
             "หุ่นแขนฝึกเจาะเลือดและให้สารน้ำ"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "agilent",
@@ -18455,7 +18462,8 @@
             "Synergy H1",
             "เครื่องอ่านปฏิกิริยาบนไมโครเพลท"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "revvity",
@@ -18568,7 +18576,8 @@
             "Tri-Carb",
             "Spectrum Two"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "bara-scientific",
@@ -18796,7 +18805,8 @@
             "เครื่องทดสอบการไหลของผงและแกรนูล",
             "ชุดทดสอบความหนาแน่นของผงยา"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "snp-scientific",
@@ -19030,7 +19040,8 @@
             "Oasis",
             "โครมาโทกราฟีแบบของเหลวสมรรถนะสูงพิเศษ"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "carl-zeiss",
@@ -19120,7 +19131,8 @@
             "ZEN Software",
             "กล้องจุลทรรศน์หัวกลับ"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "hollywood-intl",
@@ -19330,7 +19342,8 @@
             "Netzsch",
             "เครื่องวิเคราะห์ศักย์ซีตาและขนาดอนุภาค"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "sartorius",
@@ -19421,7 +19434,8 @@
             "เครื่องชั่งวิเคราะห์ (ทศนิยม 6 ตำแหน่ง)",
             "เครื่องหาปริมาณความชื้น"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "mit-technology",
@@ -19629,7 +19643,8 @@
             "Lonza",
             "เครื่องนับจำนวนเซลล์อัตโนมัติ"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "bd-biosciences",
@@ -19708,7 +19723,8 @@
             "BD FACSDiva",
             "เครื่องตรวจวิเคราะห์เซลล์แบบอัตโนมัติ"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "sm-chemical",
@@ -19787,7 +19803,8 @@
             "ÄKTA",
             "เครื่องปั๊มสารละลายแบบกระบอกฉีดยา"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "nanotech-inter",
@@ -19864,7 +19881,8 @@
             "Hirayama",
             "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "maep-engineering",
@@ -19941,7 +19959,8 @@
             "Yamato",
             "ตู้ชีวภาพนิรภัย ระดับ 2 ขนาด 4 ฟุต"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "inbody",
@@ -20132,7 +20151,8 @@
             "Lt",
             "ชุดเครื่องตรวจคลื่นไฟฟ้าหัวใจ"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "merck",
@@ -20200,7 +20220,8 @@
             "Supelco",
             "Millicell"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "danpratiph",
@@ -20264,7 +20285,8 @@
             "RM2255",
             "Tungsten Carbide Blades"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "analytical-lab-science",
@@ -20328,7 +20350,8 @@
             "Jasco",
             "Cecil"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "develop-science",
@@ -20392,7 +20415,8 @@
             "Justrite",
             "Haws"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "crystal-calibration",
@@ -20456,7 +20480,8 @@
             "A&D",
             "Kern"
           ]
-        }
+        },
+        "contact_reps": []
       },
       {
         "id": "npchem",
@@ -20662,7 +20687,7 @@
         "id": "bestmedical",
         "short_name": "เบสท เมดิคอล (Best Medical Co., Ltd.)",
         "category_id": "pharma",
-        "category_name": "เภสัชวิทยา & ทดสอบยา",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
         "is_authorized_dealer": true,
         "address": "กรุงเทพมหานคร (ตัวแทนจำหน่ายครุภัณฑ์การแพทย์และหุ่นฝึกปฏิบัติการคลินิก)",
         "tel": "099-478-2641",
@@ -21298,7 +21323,7 @@
         "id": "fortis",
         "short_name": "FORTIS TRADING CO., LTD.",
         "category_id": "pharma",
-        "category_name": "เภสัชวิทยา & ทดสอบยา",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
         "is_authorized_dealer": false,
         "address": "9, 11 ซอยเพชรเกษม 48 แยก 4-7 แขวงบางด้วน เขตภาษีเจริญ กรุงเทพฯ 10160 (9,11 Soi Phetkasem 48 Yaek 4-7 Bangduan Pasricharoen Bangkok 10160)",
         "tel": "0-2869-6803, 08-7486-0008",
@@ -21537,7 +21562,7 @@
         "id": "prapatsorn",
         "short_name": "Prapatsorn Engineering Supply",
         "category_id": "pharma",
-        "category_name": "เภสัชวิทยา & ทดสอบยา",
+        "category_name": "เภสัชวิทยา & ทดสอบยา (Pharma Testing)",
         "is_authorized_dealer": false,
         "address": "25 ซ.พระราม 6 ซอย 4 แขวงรองเมือง เขตปทุมวัน กรุงเทพฯ 10330",
         "tel": "02-611-6500, 087-544-9499",
